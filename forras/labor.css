@@ -1,0 +1,20 @@
+#elab{--peach:#ffca9e;--ice:#91e7dd;background:radial-gradient(ellipse at 85% 0,#562a48,transparent 58%),#181528;color:#fff4ed;padding:clamp(14px,3vw,42px);border-radius:26px;margin:1rem auto 5rem;line-height:1.6;overflow-wrap:anywhere}
+#elab :is(h1,h2,h3,p,strong){color:inherit;margin:.65rem 0}
+#elab h1{font:clamp(2rem,6vw,4.4rem)/1.1 Georgia,serif;letter-spacing:-.04em}
+#elab h2{font:2rem Georgia,serif}
+#elab small,#elab a{color:var(--peach)}
+#elab button{background:#ffffff0b;color:inherit;border:1px solid #ffffff44;font:inherit;line-height:1.25;border-radius:19px;padding:.65rem .9rem;min-height:44px;cursor:pointer;margin:3px 3px 3px 0}
+#elab button:hover{border-color:var(--ice)}
+#elab button[aria-pressed=true],#elab button.primary{background:var(--peach);color:#24162a}
+#elab :focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+#labnav{margin:1rem 0 1.5rem;display:flex;flex-wrap:wrap}
+#labview{border-top:1px solid #ffffff30;padding-top:1rem}
+#elab .split{display:grid;grid-template-columns:1.25fr 1fr;gap:1.3rem;align-items:center}
+#elab .plate{background:radial-gradient(ellipse,#503047,#211b34 70%);border-radius:22px;margin:.8rem 0;border:1px solid #ffffff20;overflow:hidden}
+#elab :is(canvas,svg){display:block;width:100%;height:auto}
+#elab canvas{touch-action:pan-y;cursor:grab}
+#elab .note{border-left:3px solid var(--ice);padding:.8rem 1rem;background:#98e9e70d;margin:1rem 0}
+#elab label{display:block}
+#elab input,#elab progress{width:100%;accent-color:var(--ice)}
+#elab footer{color:#ebdbe5;background:none;border-top:1px solid #ffffff24;margin-top:1.4rem;padding:1rem 0;font-size:.92em}
+@media(max-width:780px){#elab .split{display:block}#labnav button{flex:1 1 43%;font-size:.92rem}}

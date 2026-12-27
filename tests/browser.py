@@ -16,6 +16,45 @@ with sync_playwright() as w:
         p.on('pageerror',lambda e: errors.append(str(e)))
         p.goto(url)
         p.click('[data-kapu-igen]')
+        p.set_viewport_size({"width":375,"height":812})
+        p.goto(url+'eszkozok/labor.html')
+        p.set_default_timeout(10000)
+        def click(selector,i=0):
+            p.locator('#elab '+selector).nth(i).evaluate('b=>b.click()')
+        def fits():
+            assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        for model in range(2):
+            click('#models button',model)
+            for part in range(4):
+                click('#parts button',part)
+                assert p.locator('#desc h2').inner_text()
+                fits()
+        before=p.evaluate("JSON.stringify(localStorage)")
+        click('#labnav button',1)
+        for who in range(2):
+            click('#actions button')
+            for j in range(10):
+                click('#actions button',0 if j==0 else (who+j)%4)
+        click('#actions button')
+        assert p.locator('#labview .note').count()==1
+        assert p.evaluate("JSON.stringify(localStorage)")==before
+        click('#wipe')
+        click('#labnav button',2)
+        for j in range(4):
+            click('#phase button',j)
+            click('summary')
+            fits()
+        click('#labnav button',3)
+        for j in range(3):
+            click('#scene button',j)
+            click('#play')
+            p.wait_for_function("document.querySelector('#labview input').value>0")
+            click('#play')
+            click('#reset')
+            fits()
+        assert not errors,errors
+        p.set_viewport_size({"width":1280,"height":800})
+        p.goto(url)
         p.goto(url+'beallitasok.html')
         p.select_option('#tema','sotet')
         p.reload()
@@ -60,7 +99,9 @@ with sync_playwright() as w:
                 field.evaluate('el=>el.click()')
                 p.reload()
                 assert field.is_checked()
-            if f.parent.name=='eszkozok' and f.stem!='index':
+            if f.as_posix()=='eszkozok/labor.html':
+                assert p.locator('#labnav button').count()==4
+            elif f.parent.name=='eszkozok' and f.stem!='index':
                 assert p.locator('#eszkoz').inner_text().strip(),f
             for width in (320,390,768,1440):
                 p.set_viewport_size({'width':width,'height':820})

@@ -619,6 +619,7 @@ def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
                  f'<a class="kartya p-smaragd" href="ajanlo.html"><span class="cimke p">{ikon("csillag")} {len(ajanlo)} ajánlás</span><h3>Ajánló</h3>'
                  '<p>Könyvek, videók, podcastok, weboldalak és magyar segítő helyek, linkkel.</p></a></div>')
     if eszkozok:
+        r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#231637,#64243e);color:#fff4ea;border-radius:22px;text-decoration:none" href="eszkozok/labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · Páros vágyfelmérő · Orgazmusélettan · Mozgó ábrák</a>')
         r.append(f'<div class="szakaszfej"><h2>Eszközök</h2><a href="eszkozok/index.html">Mind a {len(eszkozok)}</a></div><div class="racs harom">'
                  + "".join(eszkozkartya(x, "") for x in eszkozok[:3]) + "</div>")
     if programok:
@@ -872,6 +873,7 @@ def kereses_oldal():
 
 def eszkoz_index(eszkozok):
     r = ['<h1>Eszközök</h1><p class="osszefoglalo" style="max-width:44rem">Interaktív segédeszközök a leckékhez. Amit beírsz, csak ezen az eszközön tárolódik.</p>']
+    r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#231637,#64243e);color:#fff4ea;border-radius:22px;text-decoration:none" href="labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · Páros vágyfelmérő · Orgazmusélettan · Mozgó ábrák</a>')
     for tip, cim in (("paros", "Páros eszközök"), ("egyeni", "Egyéni eszközök")):
         lista = [x for x in eszkozok if x["tipus"] == tip]
         if lista:
@@ -1005,6 +1007,12 @@ def general():
     ir("menu.html", menu_oldal())
     ir("ismetles.html", ismetles_oldal())
     ir("kereses.html", kereses_oldal())
+    lab = '<div id="elab"><small>ÉRINTŐ　 /　 FELFEDEZŐMŰHELY</small><h1>A test belülről</h1><div id="labnav"></div><section id="labview"></section></div>'
+    lab_page = oldal("A test belülről", lab, "../", "eszkozok")
+    for tag, name in (("style", "labor.css"), ("script", "labor.js")):
+        end = "</head>" if tag == "style" else "</body>"
+        lab_page = lab_page.replace(end, f"<{tag}>" + (F / name).read_text(encoding="utf-8") + f"</{tag}>" + end)
+    ir("eszkozok/labor.html", lab_page)
     ir("eszkozok/index.html", eszkoz_index(eszkozok))
     for es in eszkozok:
         ir(f"eszkozok/{es['id']}.html", eszkoz_oldal(es, L))
