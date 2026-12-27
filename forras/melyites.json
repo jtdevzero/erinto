@@ -440,6 +440,11 @@
         "hivatkozas": "Erectile dysfunction (impotence) - NHS",
         "url": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/",
         "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "AUA • Erectile Dysfunction Guideline",
+        "url": "https://www.auanet.org/Documents/Guidelines/PDF/ED%20Website%20Final.pdf#page=9",
+        "statusz": "Szakmai útmutató"
       }
     ],
     "cim": "Mit jelezhet egy változás?",
@@ -486,6 +491,11 @@
         "hivatkozas": "Pelvic pain - NHS",
         "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
         "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "NHS • Vaginismus",
+        "url": "https://www.nhs.uk/conditions/vaginismus/",
+        "statusz": "Szakmai útmutató"
       }
     ],
     "cim": "Fájdalom és elővételezés",
@@ -511,6 +521,16 @@
       {
         "hivatkozas": "CDC • Preventing HIV with PEP",
         "url": "https://www.cdc.gov/hiv/prevention/pep.html",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "NHS • Testicle pain",
+        "url": "https://www.nhs.uk/symptoms/testicle-pain/",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "NHS • Priapism",
+        "url": "https://www.nhs.uk/symptoms/priapism-painful-erections/",
         "statusz": "Szakmai útmutató"
       }
     ],

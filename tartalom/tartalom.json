@@ -3957,8 +3957,8 @@
    "perc": 4,
    "osszefoglalo": "A merevedési zavar gyakori, minden életkorban előfordul, és jól kezelhető. Érdemes kivizsgáltatni, mert az érrendszer állapotáról is árulkodik.",
    "kulcspontok": [
-    "Az alkalmi kudarc természetes. Zavarról akkor beszélünk, ha a gond hónapok óta, az alkalmak többségében fennáll.",
-    "Az újonnan diagnosztizált betegek negyede 40 évnél fiatalabb.",
+    "Az alkalmi nehézség gyakori. Visszatérő, zavaró változással érdemes segítséget kérni.",
+    "Egy olasz klinikai mintában az első alkalommal jelentkezők körülbelül negyede legfeljebb 40 éves volt.",
     "A merevedési zavar évekkel megelőzheti a szívbetegség tüneteit.",
     "A kezelés lépcsői: életmód, medencefenék-torna, gyógyszer, szexuálterápia."
    ],
@@ -3966,19 +3966,19 @@
     {
      "cim": "Mikor zavar, és mi okozza",
      "bekezdesek": [
-      "Mindenkivel előfordul, hogy nem jön létre vagy nem marad meg a merevedés. A diagnózis feltétele, hogy ez legalább hat hónapja, az alkalmak nagy többségében így legyen, és szenvedést okozzon.",
+      "Előfordulhat, hogy a merevedés nem jön létre vagy nem marad meg. A kivizsgáláskor az időtartam, a gyakoriság, a körülmények és a megélt nehézség is számít. Nem kell hónapokat várni a segítségkéréssel.",
       "Az okok három csoportba sorolhatók. Testi okok: az erek állapota (cukorbetegség, magas vérnyomás, magas koleszterinszint, dohányzás), hormonális eltérések, idegrendszeri betegségek, gyógyszerek. Lelki okok: teljesítményszorongás, depresszió, stressz, kapcsolati feszültség. A legtöbb esetben a kettő keveredik: egy enyhe testi ok mellé szorongás társul, és felerősíti.",
-      "Lelki eredetre utal, ha a gond hirtelen kezdődött, helyzetfüggő, a reggeli merevedés megvan, és önkielégítéskor minden rendben. Testi eredetre, ha fokozatosan romlott, és minden helyzetben fennáll."
+      "A helyzetfüggő nehézség és a megmaradt reggeli merevedés felvetheti pszichés tényezők szerepét. Ez önmagában nem zárja ki a testi okokat. A változás kezdete és az egyéb tünetek is fontosak."
      ],
      "kiemeles": {
       "tipus": "kutatas",
-      "szoveg": "Egy olasz klinika adatai szerint a merevedési zavarral először jelentkező férfiak 26%-a 40 évnél fiatalabb volt (Capogrosso és mtsai, 2013)."
+      "szoveg": "Az első ízben merevedési panasszal jelentkezők 26%-a legfeljebb 40 éves volt egy olasz klinikán. Ez a rendelésen megjelent férfiak aránya, nem a fiatal férfiak körében mért gyakoriság (Capogrosso és mtsai, 2013)."
      }
     },
     {
      "cim": "Miért érdemes orvoshoz menni",
      "bekezdesek": [
-      "A pénisz artériái vékonyabbak a szív koszorúereinél, ezért az érelmeszesedés itt okoz először tünetet. Egy közel tízezer férfit követő vizsgálatban a merevedési zavar ugyanolyan erősen jelezte előre a későbbi szív- és érrendszeri eseményeket, mint a dohányzás vagy a családi halmozódás. A merevedési gond ezért korai figyelmeztetés lehet, amellyel éveket nyersz.",
+      "A merevedési nehézség és a szív-érrendszeri betegségek több kockázati tényezője közös. Thompson és munkatársai vizsgálatában a merevedési panasz összefüggött a későbbi szív-érrendszeri eseményekkel. Az egyéni kockázatról az orvosi vizsgálat adhat pontosabb képet.",
       "A kivizsgálás egyszerű: beszélgetés, vérnyomásmérés, vérvétel (vércukor, koleszterin, reggeli tesztoszteron). Az urológusok naponta találkoznak ezzel a panasszal."
      ]
     },
@@ -4017,7 +4017,7 @@
     {
      "id": "L21-K3",
      "kerdes": "Fiatal vagyok, mégis előfordul. Normális ez?",
-     "valasz": "Igen, gyakori. Fiatalon a leggyakoribb ok a szorongás, az alkohol, a kialvatlanság és az új partnerrel járó feszültség. Ha a reggeli merevedésed megvan, az erek rendben vannak. Ha a gond hónapok óta tart, egy kivizsgálás megnyugtat."
+     "valasz": "Igen. A szorongás, az alkohol és az alváshiány is közrejátszhat. A reggeli merevedés megléte nem zárja ki a testi okot. Visszatérő panasz esetén beszélj orvossal."
     }
    ],
    "gyakorlat": {
@@ -4036,12 +4036,12 @@
      "id": "L21-Q1",
      "kerdes": "Mire utal, ha a reggeli merevedés megvan, partnerrel viszont nem megy?",
      "valaszok": [
-      "Inkább lelki eredetre",
+      "Felmerülhet helyzetfüggő vagy pszichés tényező is",
       "Súlyos érbetegségre",
       "Alacsony tesztoszteronszintre"
      ],
      "helyes": 0,
-     "magyarazat": "A reggeli merevedés azt mutatja, hogy az erek és az idegek működnek."
+     "magyarazat": "A reggeli merevedés hasznos információ, de nem igazolja önmagában az erek és az idegek egészségét."
     },
     {
      "id": "L21-Q2",
@@ -4126,6 +4126,11 @@
      "hivatkozas": "Erectile dysfunction (impotence) - NHS",
      "url": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/",
      "statusz": "Szakmai útmutató"
+    },
+    {
+     "hivatkozas": "AUA • Erectile Dysfunction Guideline",
+     "url": "https://www.auanet.org/Documents/Guidelines/PDF/ED%20Website%20Final.pdf#page=9",
+     "statusz": "Szakmai útmutató"
     }
    ],
    "melyites": {
@@ -4148,9 +4153,9 @@
    "perc": 4,
    "osszefoglalo": "A legtöbb férfi, aki túl gyorsnak tartja magát, az átlagos tartományba esik. A valódi korai magömlés tanulható technikákkal és gyógyszerrel is kezelhető.",
    "kulcspontok": [
-    "A behatolástól a magömlésig eltelő idő mediánja 5,4 perc.",
-    "Korai magömlésről akkor beszélünk, ha ez tartósan egy perc körüli vagy rövidebb, nincs felette kontroll, és szenvedést okoz.",
-    "A stop–start módszer és a medencefenék-tréning mérhető javulást hoz.",
+    "Egy öt országban végzett vizsgálatban a hüvelyi behatolástól a magömlésig eltelt idő mediánja 5,4 perc volt. Ez nem teljesítménycél.",
+    "A kontroll, a megélt nehézség és a változás kezdete együtt számít. Az időbeli ismérvek eltérnek a kezdettől jelen lévő és a később kialakuló panasz esetén.",
+    "A kezelési lehetőségeket az okok és az érintett igényei alapján érdemes szakemberrel mérlegelni.",
     "A behatolás hossza keveset számít a partner kielégülésében."
    ],
    "szakaszok": [
@@ -4343,8 +4348,8 @@
    "osszefoglalo": "A fájdalmas szex mindig jelzés, amelyet komolyan kell venni. Szinte minden oka kezelhető, és az első lépés az, hogy fájdalom esetén megálltok.",
    "kulcspontok": [
     "A szex közbeni fájdalom gyakori, de eltűrni soha nem kell.",
-    "A leggyakoribb, könnyen orvosolható ok a kevés izgalom és a szárazság.",
-    "A vaginizmus akaratlan izomgörcs, amely gyógytornával és terápiával jól kezelhető.",
+    "A szárazság a fájdalom egyik lehetséges oka. A tartós panasz kivizsgálást igényelhet.",
+    "A vaginizmus akaratlan izomfeszüléssel járhat. A kezelésben gyógytorna és pszichológiai támogatás is segíthet.",
     "A fájdalom eltűrése félelmet épít, és a következő alkalommal erősebb izomfeszülést okoz."
    ],
    "szakaszok": [
@@ -4515,6 +4520,11 @@
      "hivatkozas": "Pelvic pain - NHS",
      "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
      "statusz": "Szakmai útmutató"
+    },
+    {
+     "hivatkozas": "NHS • Vaginismus",
+     "url": "https://www.nhs.uk/conditions/vaginismus/",
+     "statusz": "Szakmai útmutató"
     }
    ],
    "melyites": {
@@ -4538,7 +4548,7 @@
    "osszefoglalo": "A szexuális gondok mögött testi és lelki okok egyaránt állhatnak, ezért az első lépés többnyire az orvosi kivizsgálás. Néhány helyzetben órák számítanak.",
    "kulcspontok": [
     "A négy óránál tovább tartó merevedés és a hirtelen herefájdalom sürgősségi eset.",
-    "Három hónapnál tovább tartó, szenvedést okozó gonddal érdemes szakemberhez menni.",
+    "Zavaró vagy visszatérő panasszal bármikor kérhetsz segítséget. Sürgős tünetekkel ne várj.",
     "Urológushoz, nőgyógyászhoz és bőr- és nemibeteg-gondozóba beutaló nélkül mehetsz.",
     "A szexuálterápia beszélgetés és otthoni gyakorlatok sora. A rendelőben nincs vetkőzés és nincs érintés."
    ],
@@ -4547,9 +4557,9 @@
      "cim": "Amikor órák számítanak",
      "bekezdesek": [
       "Négy óránál tovább tartó, fájdalmas merevedés. A pangó vér károsítja a szövetet, és maradandó merevedési zavart okozhat. Azonnal sürgősségi osztályra kell menni.",
-      "Hirtelen, erős herefájdalom, hányingerrel vagy anélkül. Herecsavarodás lehet, amelynél a here vérellátása megszűnik. Hat órán belül műteni kell.",
+      "Hirtelen, erős herefájdalom, hányingerrel vagy anélkül. Herecsavarodás is állhat a háttérben. Azonnal menj sürgősségi osztályra, ne várd meg, hogy magától elmúlik-e.",
       "Roppanó hang és éles fájdalom merev péniszen, utána gyors duzzanat és elszíneződés. Ez a barlangos test szakadása, és sürgős műtétet igényel.",
-      "HIV-kockázattal járó együttlét. A megelőző kezelést 72 órán belül kell elkezdeni.",
+      "Lehetséges HIV-kitettség esetén azonnal kérj orvosi értékelést. Az indokolt megelőző kezelést minél előbb, legkésőbb 72 órán belül kell elkezdeni.",
       "Szexuális erőszak után. Az orvosi ellátás a sérülések, a fertőzések és a terhesség megelőzése miatt sürgős, és a nyomok rögzítése is ekkor lehetséges, akkor is, ha a feljelentésről még nem döntöttél. Az Áldozatsegítő Vonal éjjel-nappal ingyen hívható."
      ],
      "kiemeles": {
@@ -4601,7 +4611,7 @@
     {
      "id": "L24-K2",
      "kerdes": "Mennyi idő után számít tartósnak egy probléma?",
-     "valasz": "A legtöbb szexuális zavar diagnózisához hat hónapos fennállás kell. Szakemberhez viszont már három hónap után érdemes menni, vagy korábban, ha a gond szenvedést okoz, romlik, vagy fájdalommal jár."
+     "valasz": "A különböző állapotok meghatározásai eltérnek. Az időtartam a kivizsgálás egyik adata. Ha a panasz zavar, fájdalommal jár vagy romlik, nem kell egy előre meghatározott időpontig várnod."
     },
     {
      "id": "L24-K3",
@@ -4718,6 +4728,16 @@
     {
      "hivatkozas": "CDC • Preventing HIV with PEP",
      "url": "https://www.cdc.gov/hiv/prevention/pep.html",
+     "statusz": "Szakmai útmutató"
+    },
+    {
+     "hivatkozas": "NHS • Testicle pain",
+     "url": "https://www.nhs.uk/symptoms/testicle-pain/",
+     "statusz": "Szakmai útmutató"
+    },
+    {
+     "hivatkozas": "NHS • Priapism",
+     "url": "https://www.nhs.uk/symptoms/priapism-painful-erections/",
      "statusz": "Szakmai útmutató"
     }
    ],

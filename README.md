@@ -95,7 +95,7 @@ A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamatta
 **3.0.0 (2026. december 27.)**
 
 - 48 új eset és hozzájuk kapcsolódó gyakorlat, 192 kvízkérdés, 288 ismétlőtétel.
-- 130 bekezdéshez kapcsolt forráslink, kutatásmódszertani magyarázat és szerkesztői státuszok.
+- 133 szövegközi forráslink, kutatásmódszertani magyarázat és szerkesztői státuszok.
 - Pontosítások többek között a HIV-vizsgálatok, a sürgősségi fogamzásgátlás, a fájdalom és a hormonális kivizsgálás kapcsán.
 - A böngészőteszt az új eseteket, a kvízeket és a válasz mentését is ellenőrzi mindkét motorral.
 
