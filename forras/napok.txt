@@ -1,0 +1,30 @@
+1|Kezdjétek egy kérdéssel|Mit szeretnél, hogy gyakrabban megkérdezzek?|Írjatok egy-egy kérdést külön, majd ha szeretnétek, cseréljetek.
+2|A passz is válasz|Honnan tudjam, hogy most csendre vágysz?|Gyakoroljátok egy kis kérés visszautasítását. A másik válasza legyen annyi, hogy rendben.
+3|Meghívás|Milyen meghívást könnyű elfogadni vagy elutasítani?|Fogalmazzatok meg egy meghívást úgy, hogy a másiknak ne kelljen azonnal válaszolnia.
+4|Közös szótár|Mit jelent neked a közelség?|Mindketten írjatok három példát, majd keressetek köztük egy érintés nélkülit.
+5|A vágy ideje|Mikor van időd egyáltalán észrevenni, hogy mire vágysz?|Rajzoljátok le külön egy nap energiaszintjét. Nem kell azonosnak lennie.
+6|Két ritmus|Mi esne jól akkor, ha mást szeretnénk?|Találjatok két lehetőséget ugyanarra az estére, köztük külön programot is.
+14|Pihenőnap|Mi maradjon ma el?|Hagyjatok üresen egy időablakot. Ma a beszélgetést is kihagyhatjátok.
+7|Bók|Melyik mondatodnak örültem sokáig?|Mondjatok egymásnak egy konkrét dolgot, amit a másik tett és értékeltetek.
+8|Egyetlen részlet|Mi zavart legutóbb a környezetben?|Változtassatok meg egy apróságot a szobában, majd döntsetek a visszaállításról.
+9|A képzelet határa|Mi érdekes egy történetben, amit nem élnél át?|Válasszatok egy filmes helyszínt. Csak a hangulatáról beszéljetek.
+10|Egyértelmű kérés|Mi a saját szavad arra, hogy lassabban?|Próbáljátok ki egy beszélgetésben a lassítás kérését és az azonnali megállást.
+11|Saját tér|Mikor tudsz leginkább feltöltődni egyedül?|Mindketten jelöljetek ki egy szabad órát a héten.
+12|Privát határ|Mi az, amit csak mi tudhatunk?|Beszéljetek meg egy szabályt a közös képek továbbküldéséről.
+1|Hallgatás|Mit hallottál ki abból, amit mondtam?|Két percig csak hallgassátok egymást, utána egy mondatban foglaljátok össze a hallottakat.
+13|Feltételezések|Mit nem tudhatok biztosan egy rövid üzenetből?|Találjatok három semleges magyarázatot egy késői válaszra.
+15|Biztonságos válasz|Tanácsot szeretnél vagy meghallgatást?|Próbáljátok ki ezt a kérdést egy apró napi bosszúságnál.
+16|Másik út|Mire figyelnél fel egy új helyen?|Tervezzetek költségmentes randit, amelyet bármikor félbe lehet szakítani.
+17|Külső minták|Mi az, amit csak megszokásból csinálunk?|Nevezzetek meg egy filmes elvárást és egy számotokra kedvesebb alternatívát.
+18|Változó ritmus|Mi változott az első közös hónap óta?|Készítsetek két rövid listát arról, mi maradjon és mit engednétek el.
+19|Segítség|Miben könnyebb segítséget elfogadnod?|Kínáljatok fel egy konkrét, könnyen visszautasítható segítséget.
+20|Megérkezés|Mi jelzi, hogy véget ért egy nehéz téma?|Válasszatok lezáró mondatot. Ne nyissatok új témát ma.
+2|Újragondolás|Mit szeretnél most másképp, mint egy éve?|Mondjatok példát változó ízlésre, majd beszéljetek arról, hogyan lehet módosítani egy régi megállapodást.
+3|Válaszidő|Melyik kérésnél kell több idő a válaszhoz?|Próbáljátok ki a még gondolkodom mondatot, sürgetés nélkül.
+4|Érintéstérkép|Mire kérdezzünk rá akkor is, ha korábban jólesett?|Szavakkal írjatok le egy komfortos helyzetet. Nem kell kipróbálni.
+8|Esti átmenet|Mi választja el a munkát a közös időtől?|Próbáljatok ki öt percet képernyők nélkül, majd mondjatok egy szót a hangulatotokról.
+10|Visszajelzés|Mi az, amit szeretnél megtartani?|Fejezzétek be külön a jólesett, amikor kezdetű mondatot.
+11|Külön és együtt|Miben támogatnálak szívesen távolról?|Egyeztessetek egy önálló és egy közös programot, versenyeztetés nélkül.
+16|Kártyaest|Melyik kérdésre válaszolnál újra?|Lapozzatok vissza egy korábbi kártyához, és csak akkor válaszoljatok, ha még érdekes.
+6|Következő hónap|Mi fér bele a legzsúfoltabb hetünkbe is?|Tervezzetek egy rövid kapcsolódási alkalmat, lemondási lehetőséggel.
+20|Visszatekintés|Mit tanultál a saját igényeidről?|Mindketten válasszatok egy megtartandó szokást és egy kérdést, amely most nyitva maradhat.

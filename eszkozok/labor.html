@@ -35,6 +35,11 @@
 
 [data-diszkret="1"] #elab .plate,[data-diszkret="1"] #elab svg {display:none}
 [data-diszkret="1"] #elab #labview::before {content:"Az ábrák diszkrét módban rejtve vannak.";display:block;color:var(--peach)}
+#elab select{display:block;width:100%;max-width:100%;font:inherit;font-size:1rem;padding:.8rem;border:1px solid #ca9479;border-radius:12px;background:#321529;color:#ffefe2;margin:.6rem 0 1rem}
+#elab button:disabled{opacity:.55;cursor:default}
+#elab #next{display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0}
+#elab :is(button,select):focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){#elab .note{animation:belép .32s ease-out}@keyframes belép{from{opacity:0;transform:translateY(6px)}}}
 </style></head>
 <body data-root="../" data-nev="Érintő">
 <a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
@@ -58,11 +63,11 @@
 <button type="button" class="fej-gomb" id="elrejt" aria-label="Képernyő elrejtése"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="2.8"/><line x1="4" y1="4" x2="20" y2="20"/></svg></button>
 </header>
 <main id="tartalom">
-<div id="elab"><small>ÉRINTŐ　 /　 FELFEDEZŐMŰHELY</small><h1>A test belülről</h1><span id="atlasz"></span><span id="paros"></span><div id="labnav"></div><section id="labview"></section></div>
+<div id="elab"><small>ÉRINTŐ　 /　 FELFEDEZŐMŰHELY</small><h1>A test belülről</h1><span id="atlasz"></span><span id="paros"></span><span id="napok"></span><div id="labnav"></div><section id="labview"></section></div>
 </main>
 <footer class="lablec">
 <p>Ismeretterjesztő tartalom. Vizsgálatot, diagnózist és kezelést nem pótol. <a href="../segitseg.html">Sürgős helyzetek és segélyvonalak</a></p>
-<p>Érintő 8.0.0 · <a href="../forrasok.html">Források</a> · <a href="../beallitasok.html">Beállítások</a></p>
+<p>Érintő 8.5.0 · <a href="../forrasok.html">Források</a> · <a href="../beallitasok.html">Beállítások</a></p>
 </footer>
 <nav class="alsonav" aria-label="Alsó navigáció"><a href="../index.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v14M12 6C10 4.6 7 4 4 4v14c3 0 6 .6 8 2M12 6c2-1.4 5-2 8-2v14c-3 0-6 .6-8 2"/></svg><span>Kurzus</span></a><a href="../tudastar.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.2a2.8 2.8 0 1 1 4.2 2.5c-.9.5-1.5 1.1-1.5 2.1"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><span>Tudástár</span></a><a href="../eszkozok/index.html" aria-current="page"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="9" cy="7" r="2" fill="#faf7f1"/><circle cx="15" cy="12" r="2" fill="#faf7f1"/><circle cx="8" cy="17" r="2" fill="#faf7f1"/></svg><span>Eszközök</span></a><a href="../programok/index.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg><span>Programok</span></a><a href="../menu.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="19" cy="12" r="1.4" fill="currentColor"/></svg><span>Több</span></a></nav>
 <div class="takaro" id="takaro" hidden><h2>Jegyzetek</h2><div class="ures"></div><button type="button" class="gomb masodlagos kicsi">Vissza</button></div>
@@ -70,7 +75,7 @@
 <script>(()=>{
 'use strict';
 const $=s=>document.querySelector('#elab '+s), view=$('#labview');
-const names=['3D atlasz','Páros vágyfelmérő','Orgazmusélettan','Mozgó ábrák'];
+const names=['3D atlasz','Páros vágyfelmérő','Orgazmusélettan','Mozgó ábrák','30 nap kettesben'];
 let cancel=()=>{},mode=0;
 function choices(list,i,fn,box){
  box.replaceChildren();
@@ -90,10 +95,10 @@ function foot(n){
 function show(i){
  cancel();cancel=()=>{};mode=i;
  choices(names,i,j=>{
-  history.replaceState(null,'',['#atlasz','#paros','#elet','#mozgas'][j]);
+  history.replaceState(null,'',['#atlasz','#paros','#elet','#mozgas','#napok'][j]);
   show(j);
  },$('#labnav'));
- [atlas,pair,cycle,motion][i]();
+ [atlas,pair,cycle,motion,day][i]();
 }
 const parts=[
  [['Makk','A csikló kívülről elérhető, érzőidegekben gazdag része. A csiklófedő részben vagy teljesen takarhatja.','Mennyit látsz ebből nyugalomban? A látható méretből nem lehet az érzékenységre következtetni.'],
@@ -106,7 +111,7 @@ const parts=[
  ['Szárak','A barlangos testek a medencében szétválnak, a csontos medencéhez rögzülnek.','A két szárat hasonlítsd össze a csikló száraival. A hasonló felépítés közös fejlődési eredetükre utal.']]
 ];
 function atlas(k=0){
- view.innerHTML='<div id="models"></div><div class="split"><div><div class="plate"><canvas width="840" height="700" role="img"></canvas></div><label>Forgatás · húzd oldalra az ábrát<input type="range" min="-180" max="180" value="18"></label><label>Nagyítás<input type="range" min="75" max="135" value="100"></label></div><div><small>01　/　KIEMELHETŐ RÉSZEK</small><div id="parts"></div><div id="desc" aria-live="polite"></div></div></div><small>Sematikus térmodell, egyes szövetek kiemelve. Az arányok és színek szemléltető jellegűek.</small>'+foot(k);
+ view.innerHTML='<div id="models"></div><div class="split"><div><div class="plate"><canvas width="840" height="700" role="img"></canvas></div><label>Forgatás · húzd oldalra az ábrát<input type="range" min="-180" max="180" value="18"></label><label>Nagyítás<input type="range" min="75" max="135" value="100"></label></div><div><small>01　/　KIEMELHETŐ RÉSZEK</small><div id="parts"></div><button id="solo" aria-pressed="false">Csak a kiválasztott rész</button><button id="resetView">Alaphelyzet</button><div id="desc" aria-live="polite"></div></div></div><small>Sematikus térmodell, egyes szövetek kiemelve. Az arányok és színek szemléltető jellegűek.</small>'+foot(k);
  choices(['Csikló és környezete','Pénisz'],k,atlas,$('#models'));
  const c=$('canvas'),ctx=c.getContext('2d'),[rot,zoom]=view.querySelectorAll('input'),points=[];
  function tube(id,...path){
@@ -127,7 +132,9 @@ function atlas(k=0){
   tube(2,[0,76,6,16],[0,42,15,10],[0,-78,15,10]);
   tube(0,[0,-75,2,29],[0,-92,2,21],[0,-105,3,10]);
  }else tube(0,[0,-70,39,12],[0,-64,49,10]);
- let selected=0;
+ let selected=0,solo=false;
+ $('#solo').onclick=()=>{solo=!solo;$('#solo').setAttribute('aria-pressed',solo);draw()};
+ $('#resetView').onclick=()=>{rot.value=18;zoom.value=100;solo=false;$('#solo').setAttribute('aria-pressed',false);pick(0)};
  function draw(){
   const a=rot.value*Math.PI/180,u=Math.cos(a),v=Math.sin(a);
   ctx.setTransform(1,0,0,1,420,350);ctx.clearRect(-420,-350,840,700);
@@ -136,6 +143,7 @@ function atlas(k=0){
   ctx.scale(zoom.value*.023,zoom.value*.023);
   const cloud=points.map(([id,x,y,z,r])=>[id,x*u+z*v,y,z*u-x*v,r]).sort((a,b)=>a[3]-b[3]);
   for(const [id,x,y,z,r] of cloud){
+   if(solo&&selected!==id)continue;
    const h=[18,344,275,177][id],l=(selected===id?67:42)+z*.09;
    const g=ctx.createRadialGradient(x-r*.32,y-r*.25,0,x,y,r);
    [19,0,-23].forEach((m,j)=>g.addColorStop(j*.5,'hsl('+h+' 68% '+(l+m)+'%)'));
@@ -159,19 +167,22 @@ function atlas(k=0){
  c.onlostpointercapture=()=>c.onpointermove=null;
  pick(0);
 }
-const topics=[
- ['Közelség','Összebújás folytatási elvárás nélkül','Mikor lenne jó megállni és csak pihenni?'],
- ['Figyelem','Egy telefonmentes közös este','Mivel töltenénk szívesen az első fél órát?'],
- ['Érzékelés','Lassú hátmasszázs felváltva','Milyen érintés esne jól, és melyik terület maradjon ki?'],
- ['Kezdeményezés','Felváltva kezdeményezni az intimitást','Hogyan tudunk nemet mondani magyarázkodás nélkül?'],
- ['Kommunikáció','Beszélgetés arról, mi esik jól','Milyen szavak hangzanak természetesen mindkettőnknek?'],
- ['Kíváncsiság','Egy fantáziáról beszélgetni','Mi maradjon kizárólag képzeletben?'],
- ['Hangulat','Új fények vagy zene kipróbálása','Mitől lenne nyugodtabb a tér?'],
- ['Tempó','Több időt hagyni a ráhangolódásra','Mi jelezné, hogy lassítsunk?'],
- ['Visszajelzés','Közös jel választása szünetkéréshez','Mi legyen a jel, és mit tegyünk rögtön utána?'],
- ['Lezárás','Együtt maradni és beszélgetni utána','Csend, ölelés vagy egy kis egyedüllét esne jól?']
-];
+const sets=[["Figyelem","47","Miből vennéd észre, hogy tényleg rád figyelek?","Telefonmentes vacsora;Közös séta fülhallgató nélkül;Egy kérdés a nap legjobb percéről;Meghallgatás megoldási javaslat nélkül;Közös reggeli a hírek előtt;Beszélgetés közben félbehagyott munka;Egymás történeteinek végighallgatása;Együtt töltött csend;Visszakérdezés egy korábbi történetre;Egymásnak fenntartott tíz perc"],["Határok","15","Milyen válasz segítene abban, hogy legközelebb is őszinte lehess?","Nemet mondani indok nélkül;Egy korábbi igen visszavonása;Ölelés helyett szóbeli köszönés;Egy téma lezárása vita nélkül;Külön alvás kérése;Saját tér vendégség után;Idő kérése döntés előtt;Váratlan érintés elkerülése;Egy személyes tárgy határai;Kérés visszautasítása bűntudat nélkül"],["Kezdeményezés","13","Hogyan hagyjuk nyitva a nemet és a későbbi választ is?","Meghívás egy randira;Csók előtti kérdés;Az első lépés felváltva;Egyértelmű kérés célzás helyett;Váratlan meghívás kettesben;Közeledés üzenetben;Ölelés kérése egy hosszú nap után;Kezdeményezés újrakezdéskor;Kérdés új helyzet előtt;Közös időpont választása"],["Érintés","25","Melyik mozdulatnál kérdezzünk újra, és mi maradjon ki?","Kézfogás séta közben;Rövid vállmasszázs;Hosszabb ölelés;Finom hajsimítás;Egymás mellett ülés összeérő vállal;Érintés ruhán keresztül;Kéz a háton;Homlokpuszi;Egymás kezének megmelegítése;Búcsúölelés a nap elején"],["Vágy","7","Mi segítene észrevenni a saját érdeklődésedet elvárás nélkül?","Lassan ébredő érdeklődés;Spontán közeledés;Kíváncsiság egy új helyszínre;Vágy nélküli közelség;A vágy változása egy napon belül;Vonzalom és szeretet különbsége;Egy illat emléke;Kedv és energiaszint eltérése;Izgatottság és bizonytalanság együtt;Beszélgetés a vágy hiányáról"],["Különböző ritmus","16","Mi lenne mindkettőnknek elfogadható, ha ma mást szeretnénk?","Eltérő napszakok;Elhalasztott esti program;Visszautasítás utáni kedvesség;Egyéni és közös idő aránya;Spontaneitás és tervezés;Közelség egy fárasztó héten;Eltérő gyakorisági igények;Külön pihenés egymás mellett;Egy randi lerövidítése;Közeledés újratárgyalása"],["Testkép","10","Mi az a mondat, amit szívesen hallanál, és mit kerüljek?","Bók a megjelenés helyett a jelenlétre;Öltözés zavartalanul;Kényelmes ruhák otthon;Közös képek kiválasztása;Testváltozás megjegyzések nélkül;Tükrök és komfort;Kedvenc ruhadarab története;Világítás és biztonságérzet;Másokkal való összehasonlítás;Zavar egy bók hallatán"],["Hangulat","8","Melyik egyetlen apró változtatás javítana a helyzeten?","Tompább világítás;Csend a zene helyett;Közös lejátszási lista;Melegebb szoba;Illatmentes környezet;Rendrakás közösen;Zárt ajtó;Értesítések kikapcsolása;Kényelmesebb ülőhely;Lassú átmenet munka után"],["Fantázia","9","Mi maradjon képzelet, és mit nem kell megosztanunk?","Egy romantikus film hangulata;Elképzelt utazás kettesben;Kitalált szerelmes levél;Egy regény vonzó szereplője;Titokban tartott álom;Képzelet és valódi szándék;Kíváncsiság szégyen nélkül;Egy történet másik befejezése;Egy szerep, amit érdekes elképzelni;Fantázia részletek nélkül"],["Visszajelzés","17","Hogyan hangzana ez a saját szavaiddal?","Lassítás kérése;Szóbeli megerősítés;Egy félreértett mozdulat tisztázása;Megállás jelzése;Köszönet egy kérdésért;Irányváltás kérése;Szünet utáni újrakérdezés;Kellemetlen érzés jelzése;Utólag megfogalmazódó igény;A hallgatás jelentésének tisztázása"],["Önállóság","48","Miben szeretnél szabadon dönteni, és miről egyeztessünk?","Külön esti program;Egyéni hobbi ideje;Privát napló;Saját baráti kör;Önálló utazás;Egyedül töltött vasárnap;Külön zenei ízlés;Egyéni cél a következő évre;Saját költési keret;Zavartalan alkotóidő"],["Digitális tér","14","Mihez kérjünk külön engedélyt minden alkalommal?","Közös fotó közzététele;Üzenet továbbküldése;Képernyőképek készítése;Megosztott naptár;Helyzetmegosztás;Telefonok feloldása;Kapcsolati státusz láthatósága;Régi fényképek törlése;Családi csoportba küldött hírek;Üzenetek előnézete közös képernyőn"],["Bizalom","45","Mi segít megnyugodni ellenőrzés nélkül?","Egy régi partner felbukkanása;Társasági flört határai;Késés előzetes jelzése;Féltékenység kimondása;Egy új barátság;Bizonytalanság távolról;Válasz nélkül maradt üzenet;Helyzetek tisztázása feltételezés előtt;Ígéret újraegyeztetése;Bizalom egy vita után"],["Pihenés","6","Milyen terhet tudunk ma levenni egymás válláról?","Korábbi lefekvés;Feladatcsere este;Lassú hétvégi ébredés;Mozgás utáni pihenő;Csendes hazatérés;Közös délutáni szünet;Túlzsúfolt naptár ritkítása;Alvásidő védelme;Késő esti beszélgetés elhalasztása;Eltérő ébresztési idő"],["Sérülékenység","47","Milyen reakció mellett éreznéd magad elfogadva?","Segítség kérése;A sírás elfogadása;Félelem az elutasítástól;Egy kínos pillanat felidézése;Bizonytalanság bevallása;Öröm megmutatása;Megerősítés kérése;Hiba elismerése;Nehéz nap megosztása;Egy régi álom elmesélése"],["Újdonság","18","Mi az a legkisebb kipróbálható lépés, amelyből könnyű visszalépni?","Új közös útvonal;Otthoni tánc;Randi meglepetés nélkül;Közös főzőest;Első randi újrajátszása;Közös alkotás;Ketten egy ismeretlen városrészben;Eltérő zenei világaink;Közös olvasás hangosan;Egynapos közös tanulás"],["Elvárások","11","Honnan ismerős ez az elvárás, és megtartanánk-e?","Tökéletes este képe;Eredmény nélküli együttlét;Kötelezőnek érzett romantika;Évfordulós ajándékok;Filmes minták hatása;Kezdeményezéssel kapcsolatos szerepek;Mindig jókedvűnek látszani;Egymás gondolatainak kitalálása;Teljes figyelem fáradtan;Nevetés egy ügyetlen pillanaton"],["Változások","43","Mit szeretnél megőrizni a régi ritmusunkból?","Új munkahely;Költözés utáni közelség;Hosszú távollét;Betegség utáni visszatérés;Gondoskodói szerep;Összeköltözés;Külön lakásban élés;Újrakezdett kapcsolat;Megváltozott anyagi helyzet;Új közös életszakasz"],["Gondoskodás","14","Mikor esne jól a segítség, és mikor kérdezzek előbb?","Kedvenc étel elkészítése;Kíséret egy nehéz találkozóra;Egy fontos dátum megjegyzése;Bevásárlás átvállalása;Megnyugtató üzenet;Víz vagy takaró felajánlása;Tér egy nehéz telefon után;Közös ügyintézés;Siker megünneplése;Csendes jelenlét döntés előtt"],["Lezárás","17","Mivel zárnád le úgy az estét, hogy ne maradjon kötelezettség?","Közös csend a végén;Rövid visszatekintés;Külön töltött félóra utána;Másnapi beszélgetés;Köszönet megfogalmazása;Befejezetlen téma félretétele;Megnyugtató búcsúmondat;Új találkozó nyitva hagyása;Érintés nélküli elköszönés;Ma már semmi több"]], days=[["1","Kezdjétek egy kérdéssel","Mit szeretnél, hogy gyakrabban megkérdezzek?","Írjatok egy-egy kérdést külön, majd ha szeretnétek, cseréljetek."],["2","A passz is válasz","Honnan tudjam, hogy most csendre vágysz?","Gyakoroljátok egy kis kérés visszautasítását. A másik válasza legyen annyi, hogy rendben."],["3","Meghívás","Milyen meghívást könnyű elfogadni vagy elutasítani?","Fogalmazzatok meg egy meghívást úgy, hogy a másiknak ne kelljen azonnal válaszolnia."],["4","Közös szótár","Mit jelent neked a közelség?","Mindketten írjatok három példát, majd keressetek köztük egy érintés nélkülit."],["5","A vágy ideje","Mikor van időd egyáltalán észrevenni, hogy mire vágysz?","Rajzoljátok le külön egy nap energiaszintjét. Nem kell azonosnak lennie."],["6","Két ritmus","Mi esne jól akkor, ha mást szeretnénk?","Találjatok két lehetőséget ugyanarra az estére, köztük külön programot is."],["14","Pihenőnap","Mi maradjon ma el?","Hagyjatok üresen egy időablakot. Ma a beszélgetést is kihagyhatjátok."],["7","Bók","Melyik mondatodnak örültem sokáig?","Mondjatok egymásnak egy konkrét dolgot, amit a másik tett és értékeltetek."],["8","Egyetlen részlet","Mi zavart legutóbb a környezetben?","Változtassatok meg egy apróságot a szobában, majd döntsetek a visszaállításról."],["9","A képzelet határa","Mi érdekes egy történetben, amit nem élnél át?","Válasszatok egy filmes helyszínt. Csak a hangulatáról beszéljetek."],["10","Egyértelmű kérés","Mi a saját szavad arra, hogy lassabban?","Próbáljátok ki egy beszélgetésben a lassítás kérését és az azonnali megállást."],["11","Saját tér","Mikor tudsz leginkább feltöltődni egyedül?","Mindketten jelöljetek ki egy szabad órát a héten."],["12","Privát határ","Mi az, amit csak mi tudhatunk?","Beszéljetek meg egy szabályt a közös képek továbbküldéséről."],["1","Hallgatás","Mit hallottál ki abból, amit mondtam?","Két percig csak hallgassátok egymást, utána egy mondatban foglaljátok össze a hallottakat."],["13","Feltételezések","Mit nem tudhatok biztosan egy rövid üzenetből?","Találjatok három semleges magyarázatot egy késői válaszra."],["15","Biztonságos válasz","Tanácsot szeretnél vagy meghallgatást?","Próbáljátok ki ezt a kérdést egy apró napi bosszúságnál."],["16","Másik út","Mire figyelnél fel egy új helyen?","Tervezzetek költségmentes randit, amelyet bármikor félbe lehet szakítani."],["17","Külső minták","Mi az, amit csak megszokásból csinálunk?","Nevezzetek meg egy filmes elvárást és egy számotokra kedvesebb alternatívát."],["18","Változó ritmus","Mi változott az első közös hónap óta?","Készítsetek két rövid listát arról, mi maradjon és mit engednétek el."],["19","Segítség","Miben könnyebb segítséget elfogadnod?","Kínáljatok fel egy konkrét, könnyen visszautasítható segítséget."],["20","Megérkezés","Mi jelzi, hogy véget ért egy nehéz téma?","Válasszatok lezáró mondatot. Ne nyissatok új témát ma."],["2","Újragondolás","Mit szeretnél most másképp, mint egy éve?","Mondjatok példát változó ízlésre, majd beszéljetek arról, hogyan lehet módosítani egy régi megállapodást."],["3","Válaszidő","Melyik kérésnél kell több idő a válaszhoz?","Próbáljátok ki a még gondolkodom mondatot, sürgetés nélkül."],["4","Érintéstérkép","Mire kérdezzünk rá akkor is, ha korábban jólesett?","Szavakkal írjatok le egy komfortos helyzetet. Nem kell kipróbálni."],["8","Esti átmenet","Mi választja el a munkát a közös időtől?","Próbáljatok ki öt percet képernyők nélkül, majd mondjatok egy szót a hangulatotokról."],["10","Visszajelzés","Mi az, amit szeretnél megtartani?","Fejezzétek be külön a jólesett, amikor kezdetű mondatot."],["11","Külön és együtt","Miben támogatnálak szívesen távolról?","Egyeztessetek egy önálló és egy közös programot, versenyeztetés nélkül."],["16","Kártyaest","Melyik kérdésre válaszolnál újra?","Lapozzatok vissza egy korábbi kártyához, és csak akkor válaszoljatok, ha még érdekes."],["6","Következő hónap","Mi fér bele a legzsúfoltabb hetünkbe is?","Tervezzetek egy rövid kapcsolódási alkalmat, lemondási lehetőséggel."],["20","Visszatekintés","Mit tanultál a saját igényeidről?","Mindketten válasszatok egy megtartandó szokást és egy kérdést, amely most nyitva maradhat."]];
+function lesson(index){
+ return '<a href="../leckek/L'+sets[index][1].padStart(2,'0')+'.html">Kapcsolódó lecke · '+sets[index][0]+' →</a>';
+}
+function day(i=0){
+ const [group,title,prompt,task]=days[i], index=Number(group)-1;
+ view.innerHTML='<small>30 NAP KETTESBEN · '+(i+1)+'. NAP</small><h2>'+title+'</h2><div class="note"><h3>'+prompt+'</h3><p>'+task+'</p></div><p>Bármelyik nap kihagyható. A válasz maradhat privát.</p><div id="next"></div><label>Nap kiválasztása<select id="day"></select></label><p>'+lesson(index)+'</p><button id="match">Páros kérdések · '+sets[index][0]+'</button>';
+ days.forEach((d,j)=>$('#day').add(new Option((j+1)+'. '+d[1],j,false,i===j)));
+ $('#day').onchange=e=>day(Number(e.target.value));
+ choices(['Előző nap','Következő nap'],-1,j=>day(i+(j?1:-1)),$('#next'));
+ $('#next').firstChild.disabled=i===0;
+ $('#next').lastChild.disabled=i===29;
+ $('#match').onclick=()=>{$('#labnav').children[1].click();$('#set').value=index};
+}
 function pair(){
+ let topics=[],group=0;
  const common=new Set();
  cancel=()=>{common.clear();view.replaceChildren()};
  function screen(html,labels,fn){
@@ -195,9 +206,17 @@ function pair(){
  function result(){
   screen('<h2>Közös beszélgetéseitek</h2><p>A közös igen csak beszélgetésre szól. Bármikor megállhattok.</p>'+
    ([...common].map(i=>'<div class="note"><strong>'+topics[i][1]+'</strong><br>'+topics[i][2]+'</div>').join('')||'<p>Ma nincs közös igen. Ez rendben van. Nem kell indokolni vagy újratárgyalni a döntést.</p>'),[],()=>{});
+  view.insertAdjacentHTML('beforeend','<p>'+lesson(group)+'</p>');
   common.clear();
  }
- screen('<small>02　/　KÉT KÜLÖN KÖR</small><h2>Miről beszélnénk szívesen?</h2><p>Ugyanazon az eszközön, egymás után válaszoljatok tíz kérdésre. Hagyjatok egymásnak privát teret.</p><div class="note">Csak két igenből lesz közös téma. A többi választ nem mutatjuk meg. A saját igenedből viszont következtethetsz arra, hogy a másik nem jelölt igent.</div><p>Nincs mentés vagy beküldés. Modulváltáskor és az oldal elhagyásakor a kitöltés törlődik. Közös eszközön ez nem véd a képernyő megfigyelése ellen.</p>',['Első kör indítása'],()=>ask(0,0));
+ screen('<small>02　/　KÉT KÜLÖN KÖR</small><h2>Miről beszélnénk szívesen?</h2><p>Ugyanazon az eszközön, egymás után válaszoljatok a kiválasztott blokk tíz témájára. Hagyjatok egymásnak privát teret.</p><div class="note">Csak két igenből lesz közös téma. A többi választ nem mutatjuk meg. A saját igenedből viszont következtethetsz arra, hogy a másik nem jelölt igent.</div><p>Nincs mentés vagy beküldés. Modulváltáskor és az oldal elhagyásakor a kitöltés törlődik. Közös eszközön ez nem véd a képernyő megfigyelése ellen.</p>',['Első kör indítása'],()=>{
+  group=Number($('#set').value);
+  const [name,,question,items]=sets[group];
+  topics=items.split(';').map(t=>[name,t,question]);
+  ask(0,0);
+ });
+ $('#actions').insertAdjacentHTML('beforebegin','<label>20 témakör · 200 kártya<select id="set"></select></label>');
+ sets.forEach(([name],i)=>$('#set').add(new Option((i+1)+'. '+name,i)));
 }
 window.addEventListener('pagehide',()=>{if(mode===1)show(1)});
 const phases=[
@@ -256,7 +275,7 @@ function motion(i=0){
  paint();
 }
 function openPanel(){
- const tab=['#atlasz','#paros','#elet','#mozgas'].indexOf(location.hash);
+ const tab=['#atlasz','#paros','#elet','#mozgas','#napok'].indexOf(location.hash);
  show(Math.max(0,tab));
 }
 window.addEventListener('hashchange',openPanel);

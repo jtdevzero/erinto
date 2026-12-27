@@ -1,7 +1,7 @@
 (()=>{
 'use strict';
 const $=s=>document.querySelector('#elab '+s), view=$('#labview');
-const names=['3D atlasz','Páros vágyfelmérő','Orgazmusélettan','Mozgó ábrák'];
+const names=['3D atlasz','Páros vágyfelmérő','Orgazmusélettan','Mozgó ábrák','30 nap kettesben'];
 let cancel=()=>{},mode=0;
 function choices(list,i,fn,box){
  box.replaceChildren();
@@ -21,10 +21,10 @@ function foot(n){
 function show(i){
  cancel();cancel=()=>{};mode=i;
  choices(names,i,j=>{
-  history.replaceState(null,'',['#atlasz','#paros','#elet','#mozgas'][j]);
+  history.replaceState(null,'',['#atlasz','#paros','#elet','#mozgas','#napok'][j]);
   show(j);
  },$('#labnav'));
- [atlas,pair,cycle,motion][i]();
+ [atlas,pair,cycle,motion,day][i]();
 }
 const parts=[
  [['Makk','A csikló kívülről elérhető, érzőidegekben gazdag része. A csiklófedő részben vagy teljesen takarhatja.','Mennyit látsz ebből nyugalomban? A látható méretből nem lehet az érzékenységre következtetni.'],
@@ -37,7 +37,7 @@ const parts=[
  ['Szárak','A barlangos testek a medencében szétválnak, a csontos medencéhez rögzülnek.','A két szárat hasonlítsd össze a csikló száraival. A hasonló felépítés közös fejlődési eredetükre utal.']]
 ];
 function atlas(k=0){
- view.innerHTML='<div id="models"></div><div class="split"><div><div class="plate"><canvas width="840" height="700" role="img"></canvas></div><label>Forgatás · húzd oldalra az ábrát<input type="range" min="-180" max="180" value="18"></label><label>Nagyítás<input type="range" min="75" max="135" value="100"></label></div><div><small>01　/　KIEMELHETŐ RÉSZEK</small><div id="parts"></div><div id="desc" aria-live="polite"></div></div></div><small>Sematikus térmodell, egyes szövetek kiemelve. Az arányok és színek szemléltető jellegűek.</small>'+foot(k);
+ view.innerHTML='<div id="models"></div><div class="split"><div><div class="plate"><canvas width="840" height="700" role="img"></canvas></div><label>Forgatás · húzd oldalra az ábrát<input type="range" min="-180" max="180" value="18"></label><label>Nagyítás<input type="range" min="75" max="135" value="100"></label></div><div><small>01　/　KIEMELHETŐ RÉSZEK</small><div id="parts"></div><button id="solo" aria-pressed="false">Csak a kiválasztott rész</button><button id="resetView">Alaphelyzet</button><div id="desc" aria-live="polite"></div></div></div><small>Sematikus térmodell, egyes szövetek kiemelve. Az arányok és színek szemléltető jellegűek.</small>'+foot(k);
  choices(['Csikló és környezete','Pénisz'],k,atlas,$('#models'));
  const c=$('canvas'),ctx=c.getContext('2d'),[rot,zoom]=view.querySelectorAll('input'),points=[];
  function tube(id,...path){
@@ -58,7 +58,9 @@ function atlas(k=0){
   tube(2,[0,76,6,16],[0,42,15,10],[0,-78,15,10]);
   tube(0,[0,-75,2,29],[0,-92,2,21],[0,-105,3,10]);
  }else tube(0,[0,-70,39,12],[0,-64,49,10]);
- let selected=0;
+ let selected=0,solo=false;
+ $('#solo').onclick=()=>{solo=!solo;$('#solo').setAttribute('aria-pressed',solo);draw()};
+ $('#resetView').onclick=()=>{rot.value=18;zoom.value=100;solo=false;$('#solo').setAttribute('aria-pressed',false);pick(0)};
  function draw(){
   const a=rot.value*Math.PI/180,u=Math.cos(a),v=Math.sin(a);
   ctx.setTransform(1,0,0,1,420,350);ctx.clearRect(-420,-350,840,700);
@@ -67,6 +69,7 @@ function atlas(k=0){
   ctx.scale(zoom.value*.023,zoom.value*.023);
   const cloud=points.map(([id,x,y,z,r])=>[id,x*u+z*v,y,z*u-x*v,r]).sort((a,b)=>a[3]-b[3]);
   for(const [id,x,y,z,r] of cloud){
+   if(solo&&selected!==id)continue;
    const h=[18,344,275,177][id],l=(selected===id?67:42)+z*.09;
    const g=ctx.createRadialGradient(x-r*.32,y-r*.25,0,x,y,r);
    [19,0,-23].forEach((m,j)=>g.addColorStop(j*.5,'hsl('+h+' 68% '+(l+m)+'%)'));
@@ -90,19 +93,22 @@ function atlas(k=0){
  c.onlostpointercapture=()=>c.onpointermove=null;
  pick(0);
 }
-const topics=[
- ['Közelség','Összebújás folytatási elvárás nélkül','Mikor lenne jó megállni és csak pihenni?'],
- ['Figyelem','Egy telefonmentes közös este','Mivel töltenénk szívesen az első fél órát?'],
- ['Érzékelés','Lassú hátmasszázs felváltva','Milyen érintés esne jól, és melyik terület maradjon ki?'],
- ['Kezdeményezés','Felváltva kezdeményezni az intimitást','Hogyan tudunk nemet mondani magyarázkodás nélkül?'],
- ['Kommunikáció','Beszélgetés arról, mi esik jól','Milyen szavak hangzanak természetesen mindkettőnknek?'],
- ['Kíváncsiság','Egy fantáziáról beszélgetni','Mi maradjon kizárólag képzeletben?'],
- ['Hangulat','Új fények vagy zene kipróbálása','Mitől lenne nyugodtabb a tér?'],
- ['Tempó','Több időt hagyni a ráhangolódásra','Mi jelezné, hogy lassítsunk?'],
- ['Visszajelzés','Közös jel választása szünetkéréshez','Mi legyen a jel, és mit tegyünk rögtön utána?'],
- ['Lezárás','Együtt maradni és beszélgetni utána','Csend, ölelés vagy egy kis egyedüllét esne jól?']
-];
+const sets=/*CSOMAGOK*/null, days=/*NAPOK*/null;
+function lesson(index){
+ return '<a href="../leckek/L'+sets[index][1].padStart(2,'0')+'.html">Kapcsolódó lecke · '+sets[index][0]+' →</a>';
+}
+function day(i=0){
+ const [group,title,prompt,task]=days[i], index=Number(group)-1;
+ view.innerHTML='<small>30 NAP KETTESBEN · '+(i+1)+'. NAP</small><h2>'+title+'</h2><div class="note"><h3>'+prompt+'</h3><p>'+task+'</p></div><p>Bármelyik nap kihagyható. A válasz maradhat privát.</p><div id="next"></div><label>Nap kiválasztása<select id="day"></select></label><p>'+lesson(index)+'</p><button id="match">Páros kérdések · '+sets[index][0]+'</button>';
+ days.forEach((d,j)=>$('#day').add(new Option((j+1)+'. '+d[1],j,false,i===j)));
+ $('#day').onchange=e=>day(Number(e.target.value));
+ choices(['Előző nap','Következő nap'],-1,j=>day(i+(j?1:-1)),$('#next'));
+ $('#next').firstChild.disabled=i===0;
+ $('#next').lastChild.disabled=i===29;
+ $('#match').onclick=()=>{$('#labnav').children[1].click();$('#set').value=index};
+}
 function pair(){
+ let topics=[],group=0;
  const common=new Set();
  cancel=()=>{common.clear();view.replaceChildren()};
  function screen(html,labels,fn){
@@ -126,9 +132,17 @@ function pair(){
  function result(){
   screen('<h2>Közös beszélgetéseitek</h2><p>A közös igen csak beszélgetésre szól. Bármikor megállhattok.</p>'+
    ([...common].map(i=>'<div class="note"><strong>'+topics[i][1]+'</strong><br>'+topics[i][2]+'</div>').join('')||'<p>Ma nincs közös igen. Ez rendben van. Nem kell indokolni vagy újratárgyalni a döntést.</p>'),[],()=>{});
+  view.insertAdjacentHTML('beforeend','<p>'+lesson(group)+'</p>');
   common.clear();
  }
- screen('<small>02　/　KÉT KÜLÖN KÖR</small><h2>Miről beszélnénk szívesen?</h2><p>Ugyanazon az eszközön, egymás után válaszoljatok tíz kérdésre. Hagyjatok egymásnak privát teret.</p><div class="note">Csak két igenből lesz közös téma. A többi választ nem mutatjuk meg. A saját igenedből viszont következtethetsz arra, hogy a másik nem jelölt igent.</div><p>Nincs mentés vagy beküldés. Modulváltáskor és az oldal elhagyásakor a kitöltés törlődik. Közös eszközön ez nem véd a képernyő megfigyelése ellen.</p>',['Első kör indítása'],()=>ask(0,0));
+ screen('<small>02　/　KÉT KÜLÖN KÖR</small><h2>Miről beszélnénk szívesen?</h2><p>Ugyanazon az eszközön, egymás után válaszoljatok a kiválasztott blokk tíz témájára. Hagyjatok egymásnak privát teret.</p><div class="note">Csak két igenből lesz közös téma. A többi választ nem mutatjuk meg. A saját igenedből viszont következtethetsz arra, hogy a másik nem jelölt igent.</div><p>Nincs mentés vagy beküldés. Modulváltáskor és az oldal elhagyásakor a kitöltés törlődik. Közös eszközön ez nem véd a képernyő megfigyelése ellen.</p>',['Első kör indítása'],()=>{
+  group=Number($('#set').value);
+  const [name,,question,items]=sets[group];
+  topics=items.split(';').map(t=>[name,t,question]);
+  ask(0,0);
+ });
+ $('#actions').insertAdjacentHTML('beforebegin','<label>20 témakör · 200 kártya<select id="set"></select></label>');
+ sets.forEach(([name],i)=>$('#set').add(new Option((i+1)+'. '+name,i)));
 }
 window.addEventListener('pagehide',()=>{if(mode===1)show(1)});
 const phases=[
@@ -187,7 +201,7 @@ function motion(i=0){
  paint();
 }
 function openPanel(){
- const tab=['#atlasz','#paros','#elet','#mozgas'].indexOf(location.hash);
+ const tab=['#atlasz','#paros','#elet','#mozgas','#napok'].indexOf(location.hash);
  show(Math.max(0,tab));
 }
 window.addEventListener('hashchange',openPanel);

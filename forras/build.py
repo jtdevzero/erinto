@@ -31,7 +31,7 @@ NEV = "Érintő"
 JELMONDAT = "Amit a szexről tudni érdemes, forrásokkal"
 import atlasz
 import muhely
-VERZIO = "8.0.0"
+VERZIO = "8.5.0"
 
 # Négy színcsalád: test (zafír), lélek (burgundi), kapcsolat (smaragd), egészség és idő (arany)
 SZIN = {"test": "zafir", "technika": "zafir", "vagy": "burgundi", "melyebb": "burgundi",
@@ -594,7 +594,7 @@ def piller_oldal(p, pillerek, L):
 
 
 def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
-    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ 8.0  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>'
+    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ 8.5  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>'
          f'<p class="bev">{len(leckek)} lecke saját esettanulmánnyal, {len(tippek)} praktika, {len(eszkozok)} eszköz és {len(programok)} vezetett program. '
          'Haladj a saját tempódban, vagy indulj el egy kérdésből.</p>'
          '<div class="gombsor"><a class="gomb" href="#kurzus">Témát választok</a><a class="gomb masodlagos" href="kereses.html">Keresés</a></div></div>'
@@ -621,7 +621,7 @@ def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
                  f'<a class="kartya p-smaragd" href="ajanlo.html"><span class="cimke p">{ikon("csillag")} {len(ajanlo)} ajánlás</span><h3>Ajánló</h3>'
                  '<p>Könyvek, videók, podcastok, weboldalak és magyar segítő helyek, linkkel.</p></a></div>')
     if eszkozok:
-        r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#260f21,#812a42);color:#fff4ea;border-radius:22px;text-decoration:none" href="eszkozok/labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · Páros vágyfelmérő · Orgazmusélettan · Mozgó ábrák</a><div class="gombsor"><a class="gomb masodlagos" href="eszkozok/labor.html#atlasz">3D atlasz</a><a class="gomb masodlagos" href="eszkozok/labor.html#paros">Páros vágyfelmérő</a></div>')
+        r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#260f21,#812a42);color:#fff4ea;border-radius:22px;text-decoration:none" href="eszkozok/labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · 200 páros téma · 30 napos program · Mozgó ábrák</a><div class="gombsor"><a class="gomb masodlagos" href="eszkozok/labor.html#atlasz">3D atlasz</a><a class="gomb masodlagos" href="eszkozok/labor.html#paros">Páros vágyfelmérő</a><a class="gomb masodlagos" href="eszkozok/labor.html#napok">30 nap kettesben</a></div>')
         r.append(f'<div class="szakaszfej"><h2>Eszközök</h2><a href="eszkozok/index.html">Mind a {len(eszkozok)}</a></div><div class="racs harom">'
                  + "".join(eszkozkartya(x, "") for x in eszkozok[:3]) + "</div>")
     if programok:
@@ -875,7 +875,7 @@ def kereses_oldal():
 
 def eszkoz_index(eszkozok):
     r = ['<h1>Eszközök</h1><p class="osszefoglalo" style="max-width:44rem">Interaktív segédeszközök a leckékhez. Amit beírsz, csak ezen az eszközön tárolódik.</p>']
-    r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#260f21,#812a42);color:#fff4ea;border-radius:22px;text-decoration:none" href="labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · Páros vágyfelmérő · Orgazmusélettan · Mozgó ábrák</a><div class="gombsor"><a class="gomb masodlagos" href="labor.html#atlasz">3D atlasz</a><a class="gomb masodlagos" href="labor.html#paros">Páros vágyfelmérő</a></div>')
+    r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#260f21,#812a42);color:#fff4ea;border-radius:22px;text-decoration:none" href="labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · 200 páros téma · 30 napos program · Mozgó ábrák</a><div class="gombsor"><a class="gomb masodlagos" href="labor.html#atlasz">3D atlasz</a><a class="gomb masodlagos" href="labor.html#paros">Páros vágyfelmérő</a></div>')
     for tip, cim in (("paros", "Páros eszközök"), ("egyeni", "Egyéni eszközök")):
         lista = [x for x in eszkozok if x["tipus"] == tip]
         if lista:
@@ -1010,11 +1010,20 @@ def general():
     ir("menu.html", menu_oldal())
     ir("ismetles.html", ismetles_oldal())
     ir("kereses.html", kereses_oldal())
-    lab = '<div id="elab"><small>ÉRINTŐ　 /　 FELFEDEZŐMŰHELY</small><h1>A test belülről</h1><span id="atlasz"></span><span id="paros"></span><div id="labnav"></div><section id="labview"></section></div>'
+    lab = '<div id="elab"><small>ÉRINTŐ　 /　 FELFEDEZŐMŰHELY</small><h1>A test belülről</h1><span id="atlasz"></span><span id="paros"></span><span id="napok"></span><div id="labnav"></div><section id="labview"></section></div>'
     lab_page = oldal("A test belülről", lab, "../", "eszkozok")
     for tag, name in (("style", "labor.css"), ("script", "labor.js")):
         end = "</head>" if tag == "style" else "</body>"
         lab_page = lab_page.replace(end, f"<{tag}>" + (F / name).read_text(encoding="utf-8") + f"</{tag}>" + end)
+    def kartyak(nev):
+        return [row.split("|") for row in (F / nev).read_text(encoding="utf-8").splitlines() if row]
+    csomagok = kartyak("paros.txt")
+    napok = kartyak("napok.txt")
+    assert len(csomagok)==20 and len(napok)==30
+    assert len({q for *_,r in csomagok for q in r.split(";")})==200
+    assert all(len(r.split(";"))==10 and f"L{int(i):02}" in L for _,i,_,r in csomagok)
+    assert all(1<=int(r[0])<=20 for r in napok)
+    lab_page = lab_page.replace("/*CSOMAGOK*/null", js_json(csomagok)).replace("/*NAPOK*/null",js_json(napok))
     ir("eszkozok/labor.html", lab_page)
     ir("eszkozok/index.html", eszkoz_index(eszkozok))
     for es in eszkozok:

@@ -21,3 +21,8 @@
 
 [data-diszkret="1"] #elab .plate,[data-diszkret="1"] #elab svg {display:none}
 [data-diszkret="1"] #elab #labview::before {content:"Az ábrák diszkrét módban rejtve vannak.";display:block;color:var(--peach)}
+#elab select{display:block;width:100%;max-width:100%;font:inherit;font-size:1rem;padding:.8rem;border:1px solid #ca9479;border-radius:12px;background:#321529;color:#ffefe2;margin:.6rem 0 1rem}
+#elab button:disabled{opacity:.55;cursor:default}
+#elab #next{display:flex;flex-wrap:wrap;gap:8px;margin:1rem 0}
+#elab :is(button,select):focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+@media(prefers-reduced-motion:no-preference){#elab .note{animation:belép .32s ease-out}@keyframes belép{from{opacity:0;transform:translateY(6px)}}}

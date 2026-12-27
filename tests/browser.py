@@ -37,6 +37,19 @@ with sync_playwright() as w:
                 click('#parts button',part)
                 assert p.locator('#desc h2').inner_text()
                 fits()
+        click('#solo')
+        assert p.locator('#solo').get_attribute('aria-pressed')=='true'
+        click('#resetView')
+        assert p.locator('#solo').get_attribute('aria-pressed')=='false'
+        click('#labnav button',4)
+        assert p.locator('#day option').count()==30
+        for day in range(30):
+            p.select_option('#day',str(day))
+            assert p.locator('#labview h2').inner_text()
+            fits()
+        click('#match')
+        assert p.locator('#set').input_value()=='19'
+        assert p.locator('#set option').count()==20
         before=p.evaluate("JSON.stringify(localStorage)")
         click('#labnav button',1)
         for who in range(2):
@@ -133,7 +146,7 @@ with sync_playwright() as w:
                 p.reload()
                 assert field.is_checked()
             if f.as_posix()=='eszkozok/labor.html':
-                assert p.locator('#labnav button').count()==4
+                assert p.locator('#labnav button').count()==5
             elif f.parent.name=='eszkozok' and f.stem!='index':
                 assert p.locator('#eszkoz').inner_text().strip(),f
             for width in (320,390,768,1440):

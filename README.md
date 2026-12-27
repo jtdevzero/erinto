@@ -94,9 +94,13 @@ Az öt önértékelési pontszám külön menthető. A mentett profil a fájlos 
 
 A forras/melyites.json tartalmazza a 48 egyedi esetet, a megállapítások értelmezését és az új kvízkérdéseket. A hivatkozások ellenőrzési szintje a forras/forrasjegyzek.json állományban szerepel. A forras/idezetek.json a bekezdések első 52 karakteréhez köti a szövegközi linkeket. Ha ezek a bekezdések változnak, a generátor ellenőrzi a kötéseket, hibánál megőrzi a korábbi kiadást.
 
-A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamattal vagy a python tests/live.py 8.0.0 paranccsal a közzététel után.
+A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamattal vagy a python tests/live.py 8.5.0 paranccsal a közzététel után.
 
 ## Változások
+
+**8.5.0**
+
+[Leckeaudit](AUDIT-8.5.md), 20 választható páros témakör 200 kártyával, 30 napos program és részletek elkülönítése a 3D atlaszban. A páros válaszok a lap elhagyásakor törlődnek. Az audit újragenerálása a python tests/audit.py paranccsal lehetséges.
 
 **8.0.0**
 
