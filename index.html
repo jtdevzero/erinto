@@ -36,6 +36,26 @@
 </header>
 <main id="tartalom">
 <section class="hos"><div><span class="kiadas">ÉRINTŐ 8.0  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1><p class="bev">104 lecke saját esettanulmánnyal, 521 praktika, 10 eszköz és 6 vezetett program. Haladj a saját tempódban, vagy indulj el egy kérdésből.</p><div class="gombsor"><a class="gomb" href="#kurzus">Témát választok</a><a class="gomb masodlagos" href="kereses.html">Keresés</a></div></div><img class="kep portada" src="assets/art/cover.webp" width="1280" height="853" alt=""></section>
+<style>
+#tartalom .hos,#salon{background:radial-gradient(ellipse at 90% 15%,#912844,transparent 58%),linear-gradient(120deg,#190d19,#500f2b);color:#fff3e7;padding:clamp(18px,4vw,48px);border-radius:26px;margin:18px 0}
+#tartalom .hos :is(h1,.bev),#salon :is(h2,h3,p,label,summary){color:inherit}
+#tartalom .hos :is(.kiadas,.rozetta),#salon a,#salon small{color:#ffd29b}
+.hos .rozetta circle:first-child{fill:#450e25}
+#salon summary{cursor:pointer;font:1.55rem Georgia;padding:8px 0}
+#salon :is(input,select,button){font:inherit;background:#351527;color:#fff4ea;border:1px solid #bf8387;border-radius:14px;padding:10px;max-width:100%;margin:4px 3px 4px 0}
+#salon button{cursor:pointer}#salon button:hover,#salon button[aria-pressed=true]{background:#ffd39e;color:#32101b}
+#salon :is(article,details){background:#210f1c;color:#ffeedd;border:1px solid #814258;border-radius:18px;padding:14px;overflow-wrap:anywhere;margin:12px 0}
+#salon :is(img,svg,video){width:100%;max-height:420px;object-fit:contain;border-radius:12px}
+#salon .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:12px}
+#salon .tiles article{margin:0}#salon h3{font:1.45rem Georgia;margin:12px 0}
+html[data-diszkret] #salon,html[data-kapu] #salon{display:none}
+</style>
+<details id="salon"><summary>Éjszakai tárlat　·　Médiatár 18+</summary><div id="collection">Betöltés…</div></details>
+<script type="module">
+const salon=document.querySelector('#salon')
+salon.ontoggle=async()=>{if(salon.open)try{await import('./assets/media.mjs')}catch(e){document.querySelector('#collection').textContent='A médiatár nem érhető el. Frissítsd az oldalt.'}}
+if(location.hash==='#salon')salon.open=true
+</script>
 <div class="gombsor"><a class="gomb" href="utak.html">Saját tanulási út</a><a class="gomb masodlagos" href="utak.html#par">Páros műhely</a><a class="gomb masodlagos" href="ismetles.html">Ismétlés</a></div>
 <div class="kartya" id="folytatom" hidden><span class="cimke">Itt tartottál</span><h3 class="folytatom-cim"></h3><div class="gombsor" style="margin-bottom:0"><a class="gomb" href="#">Folytatom</a></div></div>
 <section class="kartya maitipp" id="maitipp" aria-labelledby="maitipp-fej"><span class="cimke" id="maitipp-fej">Mai praktika</span><div aria-live="polite"><h2></h2><p></p></div><div class="gombsor" style="margin-bottom:0"><button type="button" class="gomb masodlagos kicsi" id="masik-tipp">Másik</button><a class="gomb masodlagos kicsi" href="praktikak.html" data-tipp-link>Megnyitás a listában</a></div></section>

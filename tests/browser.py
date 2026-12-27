@@ -17,6 +17,11 @@ with sync_playwright() as w:
         p.goto(url)
         p.click('[data-kapu-igen]')
         p.set_viewport_size({"width":375,"height":812})
+        p.click('#salon > summary')
+        p.wait_for_selector('#tabs button')
+        assert p.locator('#collection form').count()==1
+        assert p.locator('#stage article').count()>0
+        p.click('#salon > summary')
         p.locator('a[href="eszkozok/labor.html#paros"]').click()
         assert p.locator('#actions button').count()>0
         p.goto(url+'eszkozok/labor.html#atlasz')
