@@ -51,3 +51,12 @@ test('Jelszavas mentés, rossz jelszó és sérült fájl',async()=>{
   await assert.rejects(nyit(file,'hibas'));
   await assert.rejects(nyit({...file,adat:'AA=='},pw));
 });
+test('3.0 haladás megőrzése és 7.0 profil szűrése',()=>{
+  const {tisztit}=tab({});
+  const old={kor:1,leckek:{L48:{kesz:true,kviz:{'L48-Q4':1},jegyzet:'saját'}},ismetles:{'L48-Q4':{d:3,e:'2026-12-27'}}};
+  assert.deepEqual(JSON.parse(JSON.stringify(tisztit(old))),old);
+  assert.equal(tisztit({...old,profil:{a:8,b:2,c:3,d:4,e:5}}).profil,undefined);
+  const x=tisztit({...old,profil:{a:1,b:2,c:3,d:4,e:5,kod:'E1-123'},par:'E1-23'});
+  assert.equal(x.profil.e,5);
+  assert.ok(!JSON.stringify(x).includes('E1-'));
+});
