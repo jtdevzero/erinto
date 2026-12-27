@@ -7,7 +7,7 @@ leckek:
   - id: L19
     slug: nemi-fertozesek
     cim: "Nemi úton terjedő fertőzések: szűrés, védekezés"
-    osszefoglalo: "A nemi úton terjedő fertőzések többsége tünetmentes, ezért a szűrés az egyetlen biztos módja annak, hogy tudj róluk. A legtöbb gyógyítható vagy jól kezelhető."
+    osszefoglalo: "Sok nemi úton terjedő fertőzés tünetmentes lehet, ezért számít a megfelelő időben elvégzett célzott vizsgálat. A legtöbb gyógyítható vagy jól kezelhető."
     kulcspontok:
       - "A WHO becslése szerint naponta több mint egymillió gyógyítható nemi fertőzés történik a világon, a többségük tünetek nélkül."
       - "Az óvszer a legtöbb fertőzés ellen jól véd. A bőrkontaktussal terjedő HPV és herpesz ellen csak részben."
@@ -27,7 +27,7 @@ leckek:
 
           A HPV elleni oltást Magyarországon a hetedikes lányok 2014, a fiúk 2020 óta ingyen megkaphatják az iskolában. Felnőttként is beadatható, saját költségen, és akkor is érdemes megfontolni, ha már éltél szexuális életet.
 
-          A HIV megelőzésére két gyógyszeres lehetőség létezik. A PrEP folyamatosan vagy alkalmanként szedett megelőző gyógyszer a nagyobb kockázatnak kitett embereknek. A PEP kockázatos helyzet utáni sürgősségi kezelés, amelyet 72 órán belül kell elkezdeni. Mindkettőről infektológus dönt.
+          A HIV megelőzésére két gyógyszeres lehetőség létezik. A PrEP a lehetséges kitettség előtti megelőzés. Az alkalmas készítményről és az alkalmazás rendjéről orvossal kell egyeztetni. A PEP kockázatos helyzet utáni sürgősségi kezelés, amelyet 72 órán belül kell elkezdeni. Mindkettőről infektológus dönt.
 
           Aki HIV-vel él, és a kezelés hatására a vírusszintje tartósan kimutathatatlan, az szexuális úton nem adja tovább a fertőzést. Ezt több ezer pár adatai igazolják.
         kiemeles:
@@ -37,7 +37,7 @@ leckek:
         szoveg: |
           Szűrés javasolt új partnernél, mielőtt elhagyjátok az óvszert, védekezés nélküli együttlét után, tünet esetén, és évente, ha több partnered van.
 
-          A tesztek a fertőzés után csak bizonyos idő elteltével megbízhatók. Az amerikai járványügyi központ adatai szerint a vénás vérből végzett kombinált HIV-teszt a fertőzést 18–45 nappal a kockázatos helyzet után mutatja ki, az ujjbegyből vett vérrel végzett gyorsteszt 18–90 nappal utána. A klamídia és a gonorrhoea kimutatásához nagyjából két hét kell, a szifiliszhez egy hónap, de biztos eredményt három hónap után ad. Ha korábban teszteltél, a negatív eredményt az ablakperiódus után meg kell ismételni.
+          A vénás vérből végzett laboratóriumi HIV antigén–antitest teszt általában 18–45 nap, az ujjbegyből vett kombinált gyorsteszt 18–90 nap után képes kimutatni a fertőzést. Ezek a CDC által közölt tartományok antiretrovirális gyógyszerek nélkül értendők. A klamídia és a gonorrhoea szűrésénél gyakran két héttel számolnak. A szifilisz és más fertőzések esetén a megfelelő időpontot és a kontroll szükségességét egyeztesd a vizsgálóhellyel. Tünettel vagy friss kockázattal ne várj az ablakperiódus végéig.
 
           Ha volt orális vagy anális együttléted, a vizelet- és vérvizsgálat mellé torok- és végbélmintára is szükség lehet. Ezt külön kérni kell.
 
@@ -131,7 +131,7 @@ leckek:
 
           A sürgősségi tabletta az ovulációt késlelteti vagy akadályozza meg. Meglévő terhességet nem szakít meg.
 
-          Magyarországon a sürgősségi tabletta vényköteles, orvosnak kell felírnia. A vénykötelesség eltörlése 2026-ban napirenden volt, ezért érdemes megnézni az aktuális szabályt. Recept kérhető nőgyógyásztól, háziorvostól, ügyeleten és online orvosi szolgáltatóknál is.
+          Az Egészségvonal tájékoztatása szerint Magyarországon az esemény utáni tabletta vényköteles. Ha szükséged lehet rá, mielőbb keresd a háziorvosodat vagy nőgyógyászt. Mondd el, mikor történt az eset, és milyen gyógyszereket szedsz.
 
           A kombinált tabletta növeli a trombózis kockázatát, főleg 35 év felett és dohányzás mellett. A módszer kiválasztása ezért orvosi konzultációt igényel.
     abrak:

@@ -34,6 +34,19 @@ with sync_playwright() as w:
         for f in sorted(Path('.').rglob('*.html')):
             p.goto(url+f.as_posix())
             p.evaluate('document.fonts.ready')
+            if f.parent.name=='leckek':
+                p.locator('.leckeugras a[href="#melyites"]').click()
+                for selector in ('.hatter','.eset'):
+                    p.locator(selector+' summary').click()
+                    assert p.locator(selector).evaluate('d=>d.open')
+                assert p.locator('.muhely .forraslista a').first.is_visible()
+                q=p.locator('.kviz-kerdes').last
+                correct=int(q.get_attribute('data-helyes'))
+                q.locator('.kviz-v').nth(correct).click()
+                assert q.locator('.kviz-magy').is_visible()
+                assert q.locator('.helyes').count()==1
+                assert p.evaluate("id=>!!JSON.parse(localStorage['erinto.v1']).ismetles[id]", q.get_attribute('data-id'))
+                p.locator('#irodalom summary').click()
             for width in (320,390,768,1440):
                 p.set_viewport_size({'width':width,'height':820})
                 if p.evaluate('document.documentElement.scrollWidth>innerWidth+1'):

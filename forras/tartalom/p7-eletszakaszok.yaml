@@ -307,7 +307,7 @@ leckek:
         szoveg: |
           A férfiaknál nincs hirtelen hormonális leállás. A tesztoszteronszint 40 éves kor után évente nagyjából 1–2%-kal csökken, és a legtöbb férfinál végig a normál tartományban marad.
 
-          Egy nyolc európai országban, 3369 férfi részvételével végzett vizsgálat szerint tesztoszteronhiányról akkor beszélhetünk, ha az alacsony szint három szexuális tünettel jár együtt: ritkább reggeli merevedés, csökkent vágy és merevedési zavar. Ez a 40–79 évesek 2,1%-ánál állt fenn. A fáradtság és a rosszkedv önmagában nem jelzi megbízhatóan.
+          Egy nyolc európai központban végzett kutatás 3369 férfi adatait vizsgálta. A kutatók az alacsony tesztoszteronszintet három tünettel együtt értékelték. A ritkább reggeli merevedés, a csökkent vágy és a merevedési zavar együttese a kutatás meghatározásához tartozott. A vizsgált 40–79 éves férfiak 2,1%-a felelt meg a feltételeknek. Egyéni diagnózishoz az orvos a tüneteket és az ismételten alacsony, megfelelően mért hormonszintet együtt értékeli.
 
           A merevedés változásának hátterében jóval gyakrabban állnak az erek, a testsúly, az alvás, az alkohol és a cukorbetegség. Az életkorral a merevedéshez több közvetlen érintés kell, és két együttlét között hosszabb a szünet.
 
@@ -339,7 +339,7 @@ leckek:
       - k: "A menopauza utáni nők mekkora részét érintik a hüvelyi és húgyúti tünetek?"
         v: ["Kb. 5%", "Kb. 20%", "Több mint a felét"]
         helyes: 2
-        m: "Egy összesítő elemzés szerint 55%-ukat, és kezelés nélkül nem múlnak el."
+        m: "Egy összesítő elemzés szerint nagyjából 55%-ukat. Az egyéni lefolyás változó."
       - k: "Mi jellemző a helyi ösztrogénkezelésre?"
         v: ["Kis dózisú, helyben hat, a véráramba alig jut", "Csak hőhullámokra való", "Vény nélkül kapható étrend-kiegészítő"]
         helyes: 0
@@ -347,7 +347,7 @@ leckek:
       - k: "A 40–79 éves férfiak mekkora részénél találtak tüneteket okozó tesztoszteronhiányt?"
         v: ["Kb. 30%", "Kb. 2%", "Kb. 60%"]
         helyes: 1
-        m: "2,1%-uknál. A diagnózishoz alacsony szint és három szexuális tünet együtt kell."
+        m: "2,1%-uknál. Ez a vizsgált csoportban, a kutatás saját meghatározásával kapott arány."
     szakember:
       mikor:
         - "Vérzés egy évvel az utolsó menstruáció után: mielőbb nőgyógyász."
@@ -386,7 +386,7 @@ leckek:
 
           Az aktívak nagyjából fele említett legalább egy zavaró gondot. A nőknél a csökkent vágy (43%), a nedvesedés nehézsége (39%) és az orgazmus elmaradása (34%) volt a leggyakoribb, a férfiaknál a merevedési zavar (37%).
 
-          Ötvenéves kora óta a férfiak 38%-a, a nők 22%-a beszélt orvossal a szexről. A gondok nagy része tehát úgy marad kezeletlen, hogy az orvos nem is tud róla.
+          Ötvenéves kora óta a férfiak 38%-a, a nők 22%-a beszélt orvossal a szexről. A felmérésből nem állapítható meg, hányan szerettek volna ellátást.
         kiemeles:
           tipus: kutatas
           szoveg: "Az előző évben szexuális életet élt az 57–64 évesek 73%-a, a 65–74 évesek 53%-a, a 75–85 évesek 26%-a (Lindau és mtsai, 2007)."
@@ -439,7 +439,7 @@ leckek:
       - k: "A férfiak mekkora része beszélt orvossal a szexről ötvenéves kora óta?"
         v: ["38%", "75%", "95%"]
         helyes: 0
-        m: "A nőknek 22%-a. A legtöbb gond ezért kezeletlen marad."
+        m: "A nőknek 22%-a. A beszélgetés gyakorisága nem azonos a kezeletlen panaszok arányával."
     szakember:
       mikor:
         - "Hirtelen megszűnt a merevedés vagy a vágy."

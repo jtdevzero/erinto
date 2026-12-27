@@ -25,3 +25,34 @@ for field in ('tema','jelszo','export','import','gyorsitotar','torles','muvelet'
 for f,d in pages.items():
  if f.parent.name=='leckek':
   assert d.xpath('//textarea[@id="jegyzet"]/@maxlength')==['20000']
+
+# A kiadás régi azonosítók mellett új alkalmazási kérdést is ad minden leckéhez.
+from urllib.parse import urlparse
+from collections import Counter
+cases=set()
+ids=set()
+index=Path('assets/adat/ismetles.js').read_text()
+review=json.loads(index.split('=',1)[1].strip().rstrip(';'))
+assert len(review)==len(set(t['id'] for t in review))
+search=Path('assets/adat/kereso.js').read_text()
+for lesson in l:
+ lid=lesson['id']
+ page=pages[Path('leckek',lid+'.html').resolve()]
+ m=lesson['melyites']
+ cases.add(m['eset'])
+ assert m['cim'] in search and m['alap'] in page.xpath('//*[@id="melyites"]')[0].text_content()
+ assert len(page.xpath('//*[@id="melyites"]//details'))==2
+ assert page.xpath('//a[@class="kutataslink"]')
+ assert len(lesson['kviz'])>=4
+ assert len(page.xpath('//*[@class="kviz-kerdes"]'))==len(lesson['kviz'])
+ for q in lesson['kviz']:
+  assert q['id'] not in ids
+  ids.add(q['id'])
+  assert any(t['id']==q['id'] and t['h']==q['helyes'] and t['v']==q['valaszok'] for t in review)
+ for source in lesson['forrasok']:
+  target=urlparse(source['url'])
+  assert target.scheme=='https' and target.hostname and not target.username
+  assert source['statusz'] and source['url'] in page.xpath('//*[@id="irodalom"]//a/@href')
+assert len(cases)==len(l)
+print('Esetek',len(cases),'Kvízek',len(ids),'Ismétlés',len(review))
+print(Counter(t['statusz'] for t in r))

@@ -29,7 +29,7 @@ from abrak import ABRAK  # noqa: E402
 
 NEV = "Érintő"
 JELMONDAT = "Amit a szexről tudni érdemes, forrásokkal"
-VERZIO = "2.0.0"
+VERZIO = "3.0.0"
 
 # Négy színcsalád: test (zafír), lélek (burgundi), kapcsolat (smaragd), egészség és idő (arany)
 SZIN = {"test": "zafir", "technika": "zafir", "vagy": "burgundi", "melyebb": "burgundi",
@@ -135,6 +135,8 @@ def js_json(adat):
 def betolt():
     schema = json.loads((F / "sema" / "lecke.schema.json").read_text(encoding="utf-8"))
     validator = Draft202012Validator(schema)
+    bovites = json.loads((F / "melyites.json").read_text(encoding="utf-8"))
+    jegyzek = json.loads((F / "forrasjegyzek.json").read_text(encoding="utf-8"))
     pillerek, leckek = [], []
     for n, f in enumerate(sorted((F / "tartalom").glob("p*.yaml")), start=1):
         d = yaml.safe_load(f.read_text(encoding="utf-8"))
@@ -165,16 +167,23 @@ def betolt():
             rec["kapcsolodo"] = l["kapcsolodo"]
             rec["forrasok"] = []
             for fr in l["forrasok"]:
-                if " | " in fr:
-                    h, u = fr.rsplit(" | ", 1)
-                    rec["forrasok"].append({"hivatkozas": h.strip(), "url": u.strip()})
-                else:
-                    rec["forrasok"].append({"hivatkozas": fr.strip()})
-            rec["felulvizsgalva"] = str(l.get("felulvizsgalva") or p.get("felulvizsgalva") or "2026-12-25")
+                h = fr.split(" | ")[0].strip()
+                rec["forrasok"].append({"hivatkozas": h, **jegyzek[h]})
+            m = bovites[lid].copy()
+            if m["alap"] not in [f["hivatkozas"] for f in rec["forrasok"]]:
+                hibak.append(f"{lid}: a kiemelt kutatás hiányzik a lecke forrásai közül")
+            rec["forrasok"].extend(m.pop("kiegeszites"))
+            for fref in rec["forrasok"]:
+                if not re.fullmatch(r"https://[^\s]+", fref["url"]):
+                    hibak.append(f"{lid}: hibás forráslink")
+            rec["kviz"].append({"id": f"{lid}-Q{len(rec['kviz']) + 1}", **m.pop("kerdes")})
+            rec["melyites"] = m
+            rec["felulvizsgalva"] = "2026-12-27"
             szoveg = " ".join([rec["osszefoglalo"]] + rec["kulcspontok"] + [b for s in rec["szakaszok"] for b in s["bekezdesek"]]
                               + [s["kiemeles"]["szoveg"] for s in rec["szakaszok"] if "kiemeles" in s]
                               + [t["tevhit"] + " " + t["teny"] for t in rec["tevhitek"]]
                               + [g["kerdes"] + " " + g["valasz"] for g in rec["gyik"]] + rec["gyakorlat"]["lepesek"])
+            szoveg += " " + " ".join(m[k] for k in ("cim", "allitas", "eset", "ertelmezes", "feladat"))
             rec["perc"] = max(1, round(len(szoveg.split()) / 180))
             for hiba in validator.iter_errors(rec):
                 hibak.append(f"{lid}: séma – {'/'.join(map(str, hiba.path))}: {hiba.message[:110]}")
@@ -370,10 +379,60 @@ def programkartya(pr, root):
             f'<span class="cimke p">{ikon(ik)} {e(nev)} · {e(pr["hossz"])}</span><h3>{e(pr["cim"])}</h3><p>{e(pr["rovid"])}</p></a>')
 
 
+IDEZETEK = json.loads((F / "idezetek.json").read_text(encoding="utf-8"))
+
+
+def torzs_bekezdes(b, hivatkozasok, forrasok):
+    nevek = hivatkozasok.pop(b[:52], [])
+    linkek = []
+    for nev in nevek:
+        f = next(f for f in forrasok if f["hivatkozas"] == nev)
+        nev_rovid = nev.split(" ")[0].rstrip(",.")
+        ev = re.search(r"\((\d{4})\)", nev)
+        cimke = nev_rovid + (" · " + ev[1] if ev else "")
+        if nev.startswith("Centers for"): cimke = "CDC"
+        if nev.startswith("World Health"): cimke = "WHO"
+        if nev.startswith("Nemzeti Népegészségügyi"): cimke = "NNGYK"
+        if nev.startswith("CDC •"): cimke = "CDC · " + nev.split()[-1]
+        if nev.startswith("Emergency contraception"): cimke = "WHO"
+        linkek.append(f'<a class="kutataslink" href="{e(f["url"])}" target="_blank" rel="noopener noreferrer" aria-label="Forrás – {e(nev)}">{e(cimke)} ↗</a>')
+    return f'<p>{e(b)} {" ".join(linkek)}</p>'
+
+
+def hatokor(lid):
+    n = int(lid[1:])
+    if n in (19,20,27): return "Intézményi ajánlás · az egyéni teendőket az ellátó pontosítja"
+    if n in (7,8,11,31): return "Értelmezési modell · egyéni előrejelzésre nem alkalmas"
+    if n in (22,24,40): return "Szakmai konszenzus · a feltételek és a célcsoport számítanak"
+    if n in (1,25,32): return "Közvetlen mérés · korlátozott általánosíthatóság"
+    if n in (33,44): return "Dokumentált lehetőség · gyakoriság nem becsülhető"
+    if n in (2,3,5,10,12,34,35): return "Kutatási összegzés · az alapvizsgálatok korlátai érvényesek"
+    if n == 48: return "Kísérleti eredmény · rövid távú hatás"
+    return "Megfigyelés · önmagában nem igazol ok-okozati kapcsolatot"
+
+
 def forras_li(f):
-    if "url" in f:
-        return f'<li>{e(f["hivatkozas"])} <a href="{e(f["url"])}" target="_blank" rel="noopener noreferrer">Megnyitás</a></li>'
-    return f'<li>{e(f["hivatkozas"])}</li>'
+    link = e(f["url"])
+    return (f'<li><span class="forrastipus">{e(f["statusz"])}</span>'
+            f'<a href="{link}" target="_blank" rel="noopener noreferrer">{e(f["hivatkozas"])}</a></li>')
+
+
+def melyites(l):
+    m = l["melyites"]
+    alap = next(f for f in l["forrasok"] if f["hivatkozas"] == m["alap"])
+    utmutatok = [f for f in l["forrasok"] if f["statusz"] == "Szakmai útmutató"]
+    adatok = "".join(forras_li(f) for f in [alap] + utmutatok)
+    return f"""<section class="muhely" id="melyites" aria-labelledby="muhely-cim">
+    <span class="kiadas">KUTATÁS ÉS GYAKORLAT · {e(l["id"])}</span>
+    <h2 id="muhely-cim">{e(m["cim"])}</h2>
+    <p class="modszertan">{e(m["modszer"])}</p><p>{e(m["allitas"])}</p>
+    <p class="korlat">{e(hatokor(l["id"]))}</p>
+    <details class="hatter"><summary>A megállapítás háttere</summary><ul class="forraslista">{adatok}</ul>
+    <a href="../forrasok.html#jeloles">Hogyan értelmezzem a forrásokat?</a></details>
+    <h3>Mit gondolsz erről a helyzetről?</h3><p>{e(m["eset"])}</p>
+    <details class="eset"><summary>Megnézem a magyarázatot</summary><p>{e(m["ertelmezes"])}</p></details>
+    <aside class="proba"><h3>Próbáld ki gondolatban</h3><p>{e(m["feladat"])}</p></aside>
+    <p class="apro">Szerkesztett példa és választható gyakorlat. A válaszodat nem kell megadnod.</p></section>"""
 
 
 def alnav(aktiv):
@@ -444,11 +503,13 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
          f'<span class="cimke">{ikon(ik)} {nev} gyakorlat</span>'
          f'<button type="button" class="gomb masodlagos kicsi" id="konyvjelzo" aria-pressed="false">{ikon("jelzo")}<span>Könyvjelző</span></button></div>',
          f'<p class="osszefoglalo">{e(l["osszefoglalo"])}</p>',
+         '<nav class="leckeugras" aria-label="A lecke részei"><a href="#kp">Lényeg</a><a href="#melyites">Eset és kutatás</a><a href="#kviz">Kvíz</a><a href="#irodalom">Források</a></nav>',
          '<section class="kartya kulcspontok" aria-labelledby="kp"><h2 id="kp">Kulcspontok</h2><ol>'
          + "".join(f"<li>{e(k)}</li>" for k in l["kulcspontok"]) + "</ol></section>", '<div class="torzs">']
+    jeloles = IDEZETEK[l["id"]].copy()
     abrak = ABRAK.get(l["id"], [])
     for i, s in enumerate(l["szakaszok"]):
-        r.append(f'<h2>{e(s["cim"])}</h2>' + "".join(f"<p>{e(b)}</p>" for b in s["bekezdesek"]))
+        r.append(f'<h2>{e(s["cim"])}</h2>' + "".join(torzs_bekezdes(b, jeloles, l["forrasok"]) for b in s["bekezdesek"]))
         if "kiemeles" in s:
             kik, knev = KIEM[s["kiemeles"]["tipus"]]
             r.append(f'<aside class="kiemeles {s["kiemeles"]["tipus"]}">{ikon(kik)}<span class="fej">{knev}</span><p>{e(s["kiemeles"]["szoveg"])}</p></aside>')
@@ -457,6 +518,9 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
                 r.append(f'<figure class="abra">{a["svg"]}<figcaption>{e(a["alairas"])}</figcaption></figure>')
     r.append("</div>")
 
+    if jeloles:
+        hibak.append(f"{l['id']}: elmozdult forráshivatkozás {list(jeloles)}")
+    r.append(melyites(l))
     r.append('<section id="tevhitek"><h2>Tévhitek</h2>' + "".join(
         f'<details class="tevhit"><summary><span class="jel">Tévhit</span><span>{e(t["tevhit"])}</span></summary>'
         f'<div class="bent"><span class="teny-jel">Tény</span><p>{e(t["teny"])}</p></div></details>' for t in l["tevhitek"]) + "</section>")
@@ -500,9 +564,9 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
     r.append(lep + "</nav>")
     if l["kapcsolodo"]:
         r.append('<section><h2>Kapcsolódó leckék</h2><ul class="leckelista">' + "".join(leckesor(L[k], root) for k in l["kapcsolodo"]) + "</ul></section>")
-    r.append('<section><details><summary>Források</summary><div class="bent"><ul class="forraslista">'
+    r.append('<section id="irodalom"><h2>Források</h2><p class="apro">Szerkesztői forrásellenőrzés · Független szakmai lektorálás még nem történt.</p><details><summary>A lecke teljes jegyzéke</summary><div class="bent"><ul class="forraslista">'
              + "".join(forras_li(f) for f in l["forrasok"])
-             + f'</ul><p class="apro">Utoljára átnézve: {e(l["felulvizsgalva"])}</p></div></details></section>')
+             + f'</ul><p class="apro">Szerkesztői frissítés: {e(l["felulvizsgalva"])}</p></div></details></section>')
     r.append("</article>")
     return oldal(l["cim"], "\n".join(r), root, "kurzus", ("js/lecke.js",),
                  f' data-lecke-id="{l["id"]}" data-lecke-cim="{e(l["cim"])}"')
@@ -526,8 +590,8 @@ def piller_oldal(p, pillerek, L):
 
 def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
     iv = "".join(f'<ellipse cx="160" cy="160" rx="{70+i*2}" ry="137" transform="rotate({i*5} 160 160)"/>' for i in range(32))
-    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>' 
-         f'<p class="bev">{len(leckek)} rövid lecke, {len(tippek)} praktika, {len(eszkozok)} eszköz és {len(programok)} vezetett program. '
+    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ 3.0  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>'
+         f'<p class="bev">{len(leckek)} lecke saját esettanulmánnyal, {len(tippek)} praktika, {len(eszkozok)} eszköz és {len(programok)} vezetett program. '
          'Haladj a saját tempódban, vagy indulj el egy kérdésből.</p>'
          '<div class="gombsor"><a class="gomb" href="#kurzus">Témát választok</a><a class="gomb masodlagos" href="kereses.html">Keresés</a></div></div>'
          f'<svg class="rozetta" viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="151" fill="var(--deru)"/><g fill="none" stroke="currentColor" stroke-width="1">{iv}</g><circle cx="160" cy="160" r="16" fill="var(--gold)"/></svg></section>',
@@ -675,13 +739,23 @@ def ajanlo_oldal(ajanlo, ellenorizve, pillerek):
 def forrasok_oldal(pillerek, L):
     n = len({f["hivatkozas"] for l in L.values() for f in l["forrasok"]})
     r = ['<div class="olvaso"><h1>Források</h1>',
-         f'<p class="osszefoglalo">{n} forrás, leckénként. A kutatási adatok mellett a leckékben is ott a szerző és az évszám.</p>',
-         '<p>A hivatkozások egy részét friss forrásból ellenőriztük, a többi szakirodalmi ismeretre épül. A részleteket a csomag README fájlja tartalmazza.</p>']
+         f'<p class="osszefoglalo">{n} forrás, leckénként. A leckék kiemelt megállapításai mellett közvetlenül elérheted a kapcsolódó forrást.</p>',
+         """<section class="kartya" id="jeloles"><h2>Mit ellenőriztünk?</h2>
+         <p>2026. december 27. · A forrásazonosítás nem független orvosi lektorálás. A linkek egy része csak kivonatot vagy kiadói adatlapot nyit meg.</p>
+         <dl><dt>Megnyitott rekord</dt><dd>A közleményhez vagy kiadványhoz tartozó oldalon olvasható adatok voltak elérhetők.</dd>
+         <dt>Bibliográfiai találat</dt><dd>A címet keresőben vagy katalógusban azonosítottuk. A teljes szöveg és a link működése nem minden esetben volt ellenőrizhető.</dd>
+         <dt>Háttéroldal</dt><dd>A kapcsolódó mű, témakör vagy másik kiadás oldala. A konkrét fejezethez szükség lehet az eredeti kiadásra.</dd>
+         <dt>Szakmai útmutató</dt><dd>A gyakorlati kérdéshez kiválasztott intézményi vagy segítői tájékoztató. Az ellátás országonként eltérhet.</dd></dl>
+         <h3>Mekkora súlyt adjak egy eredménynek?</h3>
+         <p>A kutatás típusa önmagában kevés a bizonyosság megítéléséhez. Először nézd meg, kiket kérdeztek, milyen eredményt mértek és mihez viszonyították.</p>
+         <details><summary>Modell vagy esettanulmány</summary><p>Ezek segíthetnek magyarázatot vagy lehetséges veszélyt felismerni. Egyetlen esetből gyakoriságot becsülni olyan lenne, mintha csak a számlálót ismernénk, a nevezőt nem.</p></details>
+         <details><summary>Felmérés vagy követés</summary><p>Az egyszeri felmérés együttjárást mutathat. A követés az időrendet is segít megérteni, de a lemorzsolódás és más tényezők torzíthatják a képet.</p></details>
+         <details><summary>Kísérlet vagy összesítés</summary><p>Egy jól tervezett kísérlet erősebb érvet adhat az okság mellett a vizsgált feltételek között. Egy metaanalízis ereje attól függ, mennyire megbízhatók és összehasonlíthatók az alapjául szolgáló vizsgálatok.</p></details></section>"""]
     for p in pillerek:
         r.append(f'<h2>{p["sorrend"]}. {e(p["cim"])}</h2>')
         for x in p["leckek"]:
             l = L[x]
-            r.append(f'<details><summary>{e(l["cim"])}</summary><div class="bent"><ul class="forraslista">'
+            r.append(f'<details><summary>{e(l["cim"])}</summary><div class="bent"><a href="leckek/{l["id"]}.html#melyites">A lecke esete és kutatása</a><ul class="forraslista">'
                      + "".join(forras_li(f) for f in l["forrasok"]) + "</ul></div></details>")
     r.append("</div>")
     return oldal("Források", "\n".join(r), "", "forrasok")
@@ -881,7 +955,7 @@ def general():
     kereso = []
     for l in leckek:
         kereso.append({"t": "lecke", "c": l["cim"], "u": f"leckek/{l['id']}.html",
-                       "s": " ".join([l["osszefoglalo"]] + l["kulcspontok"] + [s["cim"] for s in l["szakaszok"]])})
+                       "s": " ".join([l["osszefoglalo"]] + l["kulcspontok"] + [s["cim"] for s in l["szakaszok"]] + [l["melyites"][k] for k in ("cim", "allitas", "eset", "modszer")])})
         kereso += [{"t": "kerdes", "c": g["kerdes"], "s": g["valasz"], "u": f"leckek/{l['id']}.html#gyik"} for g in l["gyik"]]
         kereso += [{"t": "tevhit", "c": t["tevhit"], "s": t["teny"], "u": f"leckek/{l['id']}.html#tevhitek"} for t in l["tevhitek"]]
     kereso += [{"t": "fogalom", "c": f["fogalom"], "s": f["meghatarozas"], "u": f"fogalomtar.html#f-{slug(f['fogalom'])}"} for f in fogalmak]
