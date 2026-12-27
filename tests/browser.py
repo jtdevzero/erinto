@@ -31,13 +31,65 @@ with sync_playwright() as w:
         p.wait_for_selector('#kapu',state='visible')
         assert p.evaluate("localStorage.getItem('erinto.v1')") is None
         p.click('[data-kapu-igen]')
+        print(engine.name, 'Törlés és állapot rendben',flush=True)
         for f in sorted(Path('.').rglob('*.html')):
             p.goto(url+f.as_posix())
             p.evaluate('document.fonts.ready')
+            if f.parent.name=='leckek':
+                p.locator('.leckeugras a[href="#melyites"]').click()
+                for selector in ('.hatter','.eset'):
+                    p.locator(selector+' summary').click()
+                    assert p.locator(selector).evaluate('d=>d.open')
+                assert p.locator('.muhely .forraslista a').first.is_visible()
+                questions=p.locator('.kviz-kerdes')
+                assert questions.count()==4
+                for q in questions.all():
+                    correct=int(q.get_attribute('data-helyes'))
+                    q.locator('.kviz-v').nth(correct).click()
+                    assert q.locator('.kviz-magy').is_visible()
+                    assert q.locator('.helyes').count()==1
+                    assert p.evaluate("id=>!!JSON.parse(localStorage['erinto.v1']).ismetles[id]", q.get_attribute('data-id'))
+                assert p.locator('.kviz-eredmeny').inner_text()=='4 kérdésből 4 helyes.'
+                assert p.locator('#kesz-gomb').get_attribute('aria-pressed')=='true'
+                p.locator('#irodalom summary').click()
+            if f.parent.name=='programok' and f.stem!='index':
+                field=p.locator('input[data-f]').first
+                field.evaluate('el=>el.click()')
+                p.reload()
+                assert field.is_checked()
+            if f.parent.name=='eszkozok' and f.stem!='index':
+                assert p.locator('#eszkoz').inner_text().strip(),f
             for width in (320,390,768,1440):
                 p.set_viewport_size({'width':width,'height':820})
                 if p.evaluate('document.documentElement.scrollWidth>innerWidth+1'):
                     errors.append((str(f),width))
+        print(engine.name, 'Oldalak és kvízek rendben',flush=True)
+        p.goto(url+'kereses.html?q=stopperórából')
+        p.locator('#talalatok a[href*="L22.html"]').first.wait_for()
+        p.goto(url+'leckek/L48.html')
+        assert p.locator('.kviz-eredmeny').is_visible()
+        p.click('#kviz-ujra')
+        assert p.locator('.kviz-eredmeny').is_hidden()
+        p.locator('.kviz-kerdes').first.locator('.kviz-v').first.click()
+        assert p.locator('.kviz-magy').first.is_visible()
+        p.goto(url+'beallitasok.html')
+        p.fill('#jelszo','proba-teszt-2026')
+        p.select_option('#tema','sotet')
+        with p.expect_download() as downloaded:
+            p.click('#export')
+        file=downloaded.value.path()
+        import json
+        assert set(json.loads(file.read_text()))=={'erinto','iv','salt','adat'}
+        p.fill('#jelszo','hibas-jelszo')
+        p.set_input_files('#import',file)
+        p.wait_for_function("document.querySelector('#muvelet').textContent.includes('Hibás fájl')")
+        p.select_option('#tema','vilagos')
+        p.fill('#jelszo','proba-teszt-2026')
+        p.once('dialog',lambda dialog:dialog.accept())
+        with p.expect_navigation():
+            p.set_input_files('#import',file)
+        p.wait_for_function("document.documentElement.dataset.tema==='sotet'")
+        assert p.evaluate("Object.keys(JSON.parse(localStorage['erinto.v1']).leckek).length===48")
         assert not errors,errors
         if engine==w.chromium:
             c=browser.new_context()
@@ -45,7 +97,13 @@ with sync_playwright() as w:
             p.goto(url)
             p.evaluate('navigator.serviceWorker.ready.then(()=>true)')
             p.reload()
+            p.goto(url+'beallitasok.html')
+            p.click('[data-kapu-igen]')
+            p.click('#gyorsitotar')
+            p.wait_for_function("document.querySelector('#offline-allapot').textContent.includes('frissült')",timeout=90000)
             c.set_offline(True)
-            assert p.goto(url+'leckek/L03.html').ok
+            for i in range(1,49):
+                assert p.goto(url+f'leckek/L{i:02}.html').ok
+                assert p.locator('#melyites').count()==1
         browser.close()
 server.shutdown()

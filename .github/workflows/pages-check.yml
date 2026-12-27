@@ -1,0 +1,18 @@
+name: Pages smoke
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Elvárt verzió
+        required: true
+        default: '3.0.0'
+permissions:
+  contents: read
+jobs:
+  public:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tests/live.py "$VERSION"
+        env:
+          VERSION: ${{ inputs.version }}

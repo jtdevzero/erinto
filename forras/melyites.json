@@ -1,0 +1,1070 @@
+{
+  "L01": {
+    "alap": "O'Connell HE, Sanjeevan KV, Hutson JM (2005). Anatomy of the clitoris. Journal of Urology, 174(4), 1189–1195.",
+    "kiegeszites": [],
+    "cim": "A tünet pontos helye",
+    "modszer": "Anatómiai vizsgálat",
+    "allitas": "A csikló látható része a szervnek csak egy része. Metszeti képen a környező szövetekhez való viszonyát is látni lehet, amit egy külső rajz elfed. Ebből még nem derül ki, melyik terület érzékeny egy adott embernél.",
+    "eset": "Valaki a rendelőben hüvelyi irritációt említ, majd kiderül, hogy a fehérnemű érintkezése fáj a külső bőrén. Mit veszíthetünk az első megfogalmazással?",
+    "ertelmezes": "A hüvely belső csatorna, a vulva külső terület. A kétféle panasz más kérdéseket indíthat el. Ha a pontos név bizonytalan, az is informatív, hogy a fájdalom kívül vagy belül jelentkezik, mikor kezdődött és mi változtat rajta.",
+    "feladat": "Írj hárommondatos panaszleírást a példa alapján. Hagyd ki belőle a feltételezett okot, és jelöld, melyik részletet kérdeznéd még meg.",
+    "kerdes": {
+      "kerdes": "Melyik információt nem adja meg egy anatómiai metszet?",
+      "valaszok": [
+        "A szervek egymáshoz viszonyított helyzetét",
+        "A látható részen túli struktúrákat",
+        "Az egyén aktuális érzékenységét"
+      ],
+      "helyes": 2,
+      "magyarazat": "A szerkezet ábrázolható, az élményről az érintett tud beszámolni."
+    }
+  },
+  "L02": {
+    "alap": "Veale D, Miles S, Bramley S, Muir G, Hodsoll J (2015). Am I normal? A systematic review and construction of nomograms for flaccid and erect penis length and circumference in up to 15 521 men. BJU International, 115(6), 978–986.",
+    "kiegeszites": [],
+    "cim": "Mit jelent az átlag egyetlen embernek?",
+    "modszer": "Szisztematikus áttekintés",
+    "allitas": "Veale és munkatársai szakemberek által végzett mérésekből készítettek eloszlásokat. Az összehasonlításhoz számít a mérés módja és a testi állapot. A méret eloszlása nem mér sem örömet, sem működőképességet.",
+    "eset": "Két cikk eltérő átlagot közöl. Az egyik önbevallást, a másik szabványosított mérést használ. Melyik alapján érdemes egyéni következtetést levonni?",
+    "ertelmezes": "Az eltérés egy része származhat a mintavételből és a mérési módszerből. A percentilis csak a mintán belüli helyet jelöli. Az új fájdalom vagy működésváltozás ettől független kérdés, amellyel érdemes orvoshoz fordulni.",
+    "feladat": "Válaszd szét egy internetes cikkben a mérés eredményét és a hozzá kapcsolt értékítéletet. Melyikhez közölnek valódi adatot?",
+    "kerdes": {
+      "kerdes": "Mit jelent az 50. percentilis egy méreteloszlásban?",
+      "valaszok": [
+        "Az egészséges tartomány alsó határát",
+        "A mérés 50 százalékos pontosságát",
+        "A minta középső értékét"
+      ],
+      "helyes": 2,
+      "magyarazat": "A medián helyet jelöl egy adott mintában. Klinikai jelentéséhez további információ kell."
+    }
+  },
+  "L03": {
+    "alap": "Chivers ML, Seto MC, Lalumière ML, Laan E, Grimbos T (2010). Agreement of self-reported and genital measures of sexual arousal in men and women: a meta-analysis. Archives of Sexual Behavior, 39(1), 5–56.",
+    "kiegeszites": [],
+    "cim": "Két külön mérőeszköz",
+    "modszer": "Metaanalízis",
+    "allitas": "A kutatók összevetették a résztvevők által jelzett izgalmat és a műszerrel mért testi reakciót. Az együttjárás mértéke változott a mérési helyzet szerint. A két jelből más kérdésre kapunk választ.",
+    "eset": "Egy partner a testi reakciót látva meglepődik, amikor a másik szünetet kér. Melyik információ alapján kell dönteni?",
+    "ertelmezes": "A szünetkérés önmagában elég a megálláshoz. A testi reakcióból nem következik sem élvezet, sem folytatási szándék. A kérés megkérdőjelezése azt az üzenetet közvetítené, hogy az illetőnek bizonyítania kell saját élményét.",
+    "feladat": "Gyakorolj egy választ, amely azonnal lezárja a helyzetet és választási lehetőséget ad. „Megálltam. Szeretnél egy kis teret?”",
+    "kerdes": {
+      "kerdes": "Egy műszeres mérés és az önbeszámoló eltér. Mi következik ebből?",
+      "valaszok": [
+        "A két mérés eltérő jelenségeket is tükrözhet",
+        "A beszámoló biztosan téves",
+        "A műszer a beleegyezést is rögzíti"
+      ],
+      "helyes": 0,
+      "magyarazat": "A testi és a szubjektív válasz külön mérhető. Döntéskor az érintett aktuális választását kell tiszteletben tartani."
+    }
+  },
+  "L04": {
+    "alap": "Frederick DA, St. John HK, Garcia JR, Lloyd EA (2018). Differences in orgasm frequency among gay, lesbian, bisexual, and heterosexual men and women in a U.S. national sample. Archives of Sexual Behavior, 47(1), 273–288.",
+    "kiegeszites": [],
+    "cim": "Mit rejt az orgazmusrés?",
+    "modszer": "Kérdőíves kutatás",
+    "allitas": "Frederick és munkatársai amerikai felnőttek beszámolóit hasonlították össze nem és szexuális orientáció szerint. A gyakoriságban talált különbségek több viselkedéssel együtt változtak. A kutatásból nem választható ki egyetlen biztos ok.",
+    "eset": "Egy pár minden alkalmat sikeresnek vagy sikertelennek könyvel el. Az egyikük már előre aggódik az értékelés miatt. Milyen információ marad ki?",
+    "ertelmezes": "Ugyanaz a végpont egészen eltérő élményeket takarhat. Külön kérdés, hogy volt-e öröm, szabadság a visszajelzésre és lehetőség megállni. Ezek közül bármelyik változhat akkor is, ha a gyakoriság változatlan.",
+    "feladat": "Fogalmazz meg egy kérdést a folyamatra és egyet az utólagos érzésekre. Például „Mikor érezted magad a leginkább jelen?”",
+    "kerdes": {
+      "kerdes": "Mit nem dönt el egy egyszeri kérdőív az orgazmus gyakoriságáról?",
+      "valaszok": [
+        "Hogy eltértek-e a csoportátlagok",
+        "Hogy egy szokás okozta-e a különbséget",
+        "Hogy a mintában ki mit jelzett"
+      ],
+      "helyes": 1,
+      "magyarazat": "A gyakori együttjárásból az időbeli sorrend és az ok általában nem állapítható meg."
+    }
+  },
+  "L05": {
+    "alap": "Pastor Z, Holla K, Chmel R (2013). The influence of combined oral contraceptives on female sexual desire: a systematic review. European Journal of Contraception & Reproductive Health Care, 18(1), 27–43.",
+    "kiegeszites": [],
+    "cim": "Időbeli egybeesés vagy mellékhatás?",
+    "modszer": "Szisztematikus áttekintés",
+    "allitas": "A kombinált fogamzásgátló tablettákról készült áttekintésben különböző irányú vágyváltozásokról számoltak be. Egy átlagba egyszerre kerülhetnek javuló, romló és változatlan élmények. A csoportátlag így kevéssé jósolja meg az egyéni tapasztalatot.",
+    "eset": "Új készítmény kezdésekor egybeesik a munkahelyváltás és az alvás romlása. Hogyan érdemes erről beszélni a rendelőben?",
+    "ertelmezes": "Az időrendi leírás segít a lehetséges magyarázatok elkülönítésében. Fontos, hogy mi változott először, volt-e korábban hasonló időszak, és mekkora gondot jelent a változás. A gyógyszer módosítását egyeztesd a kezelőorvossal.",
+    "feladat": "Készíts háromsoros idővonalat a példából. A készítményváltás, az élethelyzet és a saját tapasztalat külön sorba kerüljön.",
+    "kerdes": {
+      "kerdes": "Hogyan lehet változatlan az átlag, ha sokan változást jeleztek?",
+      "valaszok": [
+        "Csak a pozitív változás kerül az átlagba",
+        "Az eltérő irányú változások kiegyenlíthetik egymást",
+        "A változatlan átlag kizár minden egyéni hatást"
+      ],
+      "helyes": 1,
+      "magyarazat": "Az átlag mellett a válaszok eloszlását is érdemes megnézni."
+    }
+  },
+  "L06": {
+    "alap": "Kalmbach DA, Arnedt JT, Pillai V, Ciesla JA (2015). The impact of sleep on female sexual response and behavior: a pilot study. Journal of Sexual Medicine, 12(5), 1221–1232.",
+    "kiegeszites": [],
+    "cim": "Az alvás mint háttértényező",
+    "modszer": "Naplóvizsgálat",
+    "allitas": "A résztvevők egymást követő napokon számoltak be alvásukról és vágyukról. Az ilyen vizsgálat megmutathatja, hogy valaki a saját átlagához képest kipihentebb napokon mit él át. Ettől még nem bizonyított, hogy egy plusz óra alvás önmagában okozza a másnapi változást.",
+    "eset": "Egy pár hétvégén közelebb érzi magát egymáshoz. Biztosan a hosszabb alvás magyarázza?",
+    "ertelmezes": "A hétvégén a napirend, a magánszféra és a másnapi kötelezettségek is eltérhetnek. Ha minden egyszerre változik, az okot nehéz megnevezni. A közös idő akkor is értékes, ha nem jár együtt több vággyal.",
+    "feladat": "Keress két hasonlóan kipihent, de eltérő terhelésű napot. Miben különbözött az, ahogyan a közelségre gondoltál?",
+    "kerdes": {
+      "kerdes": "Mi nehezíti a hétvégi pihenés hatásának elkülönítését?",
+      "valaszok": [
+        "Csak a hét napja számít",
+        "Az alvás ideje nem becsülhető meg",
+        "Egyszerre több életkörülmény változik"
+      ],
+      "helyes": 2,
+      "magyarazat": "Ha a terhelés és az alvás együtt változik, mindkettő magyarázhatja a tapasztalatot."
+    }
+  },
+  "L07": {
+    "alap": "Basson R (2000). The female sexual response: a different model. Journal of Sex & Marital Therapy, 26(1), 51–65.",
+    "kiegeszites": [],
+    "cim": "Nyitottság és elvárás",
+    "modszer": "Elméleti modell",
+    "allitas": "Basson modellje olyan helyzetet is leír, amikor a vágy csak kellemes, önként választott közelség során jelenik meg. Ez egy lehetséges út. A modellből nem következik, hogy mindenkinek végig kell mennie rajta.",
+    "eset": "„Szívesen összebújnék, de nem tudom, akarok-e többet.” Mire vonatkozik az igen?",
+    "ertelmezes": "Csak a most megnevezett közelségre. Ha a partner ezt hallgatólagos ígéretként kezeli, a bizonytalanságból teljesítménykényszer lehet. Megállapodhattok abban, hogy változás esetén újra kérdeztek, és a közös idő így is teljes.",
+    "feladat": "Fejezd be kétféleképpen a mondatot. „Most ennyi esne jól…” Az egyik változatban maradjon lehetőség a későbbi döntésre, a másikban legyen világos a határ.",
+    "kerdes": {
+      "kerdes": "Mit ígér az, aki csak összebújást szeretne?",
+      "valaszok": [
+        "Egy előre megbeszélt időtartamot",
+        "Későbbi beleegyezést, ha megjön a vágy",
+        "Semmilyen későbbi folytatást"
+      ],
+      "helyes": 2,
+      "magyarazat": "A beleegyezés konkrét és visszavonható. A válaszvágy lehetősége nem elvárás."
+    }
+  },
+  "L08": {
+    "alap": "Bancroft J, Graham CA, Janssen E, Sanders SA (2009). The dual control model: current status and future directions. Journal of Sex Research, 46(2–3), 121–142.",
+    "kiegeszites": [],
+    "cim": "Ami vonz, és ami visszatart",
+    "modszer": "Modelláttekintés",
+    "allitas": "A kettős kontroll modell külön vizsgálja a serkentő és gátló folyamatokat. Mindkettő lehet erős ugyanabban a pillanatban. A modell kérdések kialakítására alkalmas, a metaforából nem számolható ki egy ember reakciója.",
+    "eset": "Valakit vonz a partnere, de az ajtó mögötti zajokra figyel. Miért nem feltétlenül segít, ha a másik még intenzívebben próbál közeledni?",
+    "ertelmezes": "A bizonytalan magánszféra önálló nehézség. További ingerek mellett is megmaradhat az éberség. A zavaró körülmény rendezése javíthatja a komfortot, de semmilyen kötelezettséget nem teremt.",
+    "feladat": "Külön oszlopban írd le, mi kelt érdeklődést és mi vonja el a figyelmedet. Jelöld azt a körülményt, amelyet saját döntésből módosíthatnál.",
+    "kerdes": {
+      "kerdes": "Lehet egyszerre erős a vonzalom és a gátlás?",
+      "valaszok": [
+        "Csak akkor, ha a vonzalom látszólagos",
+        "Igen, eltérő tényezők alakíthatják őket",
+        "Nem, az egyik teljesen kizárja a másikat"
+      ],
+      "helyes": 1,
+      "magyarazat": "A kettős kontroll modell éppen e folyamatok részleges önállóságát írja le."
+    }
+  },
+  "L09": {
+    "alap": "Joyal CC, Cossette A, Lapierre V (2015). What exactly is an unusual sexual fantasy? Journal of Sexual Medicine, 12(2), 328–340.",
+    "kiegeszites": [],
+    "cim": "Gondolat, vágy, döntés",
+    "modszer": "Kérdőíves kutatás",
+    "allitas": "Joyal és munkatársai azt kérdezték, milyen fantáziákról számolnak be a résztvevők. Egy gondolat gyakorisága a mintában más kérdés, mint az egyén viszonya hozzá. A válaszokból nem derül ki, ki mit szeretne ténylegesen átélni.",
+    "eset": "Valaki elmesél egy visszatérő fantáziát, a partnere pedig rögtön közös tervként kezeli. Hol csúszott el az értelmezés?",
+    "ertelmezes": "A megosztás célja lehet kíváncsiság, megnyugvás vagy bizalom. A képzeletben az esemény menetét az elképzelő alakítja, a valós helyzetben viszont mások döntései és valós következmények is számítanak.",
+    "feladat": "Kérdezd meg, milyen választ szeretne a másik. „Inkább meghallgassalak, vagy szeretnél beszélni arról is, mit jelent ez neked?” A részleteket nem kötelező megosztani.",
+    "kerdes": {
+      "kerdes": "Mit mér közvetlenül egy fantáziákról szóló kérdőív?",
+      "valaszok": [
+        "A partner beleegyezését",
+        "A tényleges megvalósítás valószínűségét",
+        "A válaszadók beszámolóit"
+      ],
+      "helyes": 2,
+      "magyarazat": "A gondolat gyakorisága és a megvalósítás szándéka külön kérdés."
+    }
+  },
+  "L10": {
+    "alap": "Woertman L, van den Brink F (2012). Body image and female sexual functioning and behavior: a review. Journal of Sex Research, 49(2–3), 184–211.",
+    "kiegeszites": [],
+    "cim": "Kinek a szemével látom magam?",
+    "modszer": "Szakirodalmi áttekintés",
+    "allitas": "A női testképről szóló áttekintés az önmagunkra irányuló értékelő figyelmet is vizsgálja. Amikor valaki képzeletben kívülről figyeli magát, kevesebb figyelem maradhat a saját élményére. Az eredmények más csoportokra csak óvatosan általánosíthatók.",
+    "eset": "„Aki szereti a testét, az sosem akar félhomályt.” Mi a gond ezzel a szabállyal?",
+    "ertelmezes": "Egyetlen választásnak sokféle háttere lehet. A hangulat, a fényérzékenység vagy a megszokás is számíthat. A szégyen gyakran éppen akkor erősödik, ha a komfortigényből valaki jellemhibára következtet.",
+    "feladat": "Írj át egy örökölt szabályt saját döntéssé. „Mindenképp magabiztosnak kell látszanom” helyett „Megválaszthatom, milyen környezetben érzem magam kényelmesen.”",
+    "kerdes": {
+      "kerdes": "Mi az értelmezés a következő mondatok közül?",
+      "valaszok": [
+        "Azt mondta, így kényelmesebb",
+        "Biztosan szégyelli magát",
+        "Lejjebb vette a fényt"
+      ],
+      "helyes": 1,
+      "magyarazat": "A szégyenre vonatkozó következtetést a látott viselkedés önmagában nem igazolja."
+    }
+  },
+  "L11": {
+    "alap": "Barlow DH (1986). Causes of sexual dysfunction: the role of anxiety and cognitive interference. Journal of Consulting and Clinical Psychology, 54(2), 140–148.",
+    "kiegeszites": [],
+    "cim": "Amikor a figyelem vizsgáztat",
+    "modszer": "Elméleti modell",
+    "allitas": "Barlow modelljében a kudarctól tartó ember figyelme a fenyegetés jeleire fordulhat. Az ellenőrzés rövid időre megnyugtathat, közben újra és újra előhívja a kérdést, hogy minden rendben van-e. Ez csak egy lehetséges magyarázat.",
+    "eset": "Egy korábbi nehézség után a partner percenként kérdezi, hogy most már jó-e. Miért válhat a segítő szándék megterhelővé?",
+    "ertelmezes": "Ha minden válasz egy újabb ellenőrzést indít, az alkalom könnyen vizsgává válik. A beleegyezés tisztázása és a teljesítmény folyamatos osztályozása eltérő célt szolgál. Az előbbire továbbra is szükség van.",
+    "feladat": "Próbáld megfogalmazni, milyen jelzés segítene. „Ha változtatnék, szólok. Most szeretném, ha nem kellene értékelnem magam.” Új vagy tartós testi panaszt vizsgáltass ki.",
+    "kerdes": {
+      "kerdes": "Melyik kérdés ad döntési szabadságot?",
+      "valaszok": [
+        "Szeretnél most szünetet tartani?",
+        "Ugye most már sikerül?",
+        "Miért nem tudsz egyszerűen ellazulni?"
+      ],
+      "helyes": 0,
+      "magyarazat": "A szünet lehetősége nem teszi a folytatást az egyetlen elfogadható eredménnyé."
+    }
+  },
+  "L12": {
+    "alap": "Grubbs JB, Perry SL, Wilt JA, Reid RC (2019). Pornography problems due to moral incongruence: an integrative model with a systematic review and meta-analysis. Archives of Sexual Behavior, 48(2), 397–415.",
+    "kiegeszites": [],
+    "cim": "Mi okozza a konfliktust?",
+    "modszer": "Áttekintés és modell",
+    "allitas": "Grubbs és munkatársai külön vizsgálták a viselkedés és a személyes értékek közötti eltérést. Ez hozzájárulhat ahhoz, hogy valaki problémásnak élje meg a használatot. Az értékkonfliktus és a tényleges kontrollvesztés együtt is jelen lehet.",
+    "eset": "Két ember hasonló gyakoriságról számol be. Az egyiknél a titkolózás sért egy megállapodást, a másik rendszeresen kialvatlan. Ugyanott érdemes kezdeni?",
+    "ertelmezes": "Az első helyzetben a bizalom és a vállalt határ, a másodikban a mindennapi működés és a változtatás lehetősége a fontos. A gyakoriság egyik történetet sem írja le elég pontosan.",
+    "feladat": "Válaszd külön a saját értékeidet, a közös megállapodást és a megfigyelhető következményeket. Melyikről tudnál ítélkezés nélkül beszélni?",
+    "kerdes": {
+      "kerdes": "Milyen adat segít elkülöníteni a használat következményeit az értékkonfliktustól?",
+      "valaszok": [
+        "Csak a másokhoz viszonyított gyakoriság",
+        "Csak az ismerősök véleménye",
+        "A napi működésre gyakorolt hatás"
+      ],
+      "helyes": 2,
+      "magyarazat": "Az alvás, a vállalások és a kontroll változása más információ, mint a szégyen mértéke."
+    }
+  },
+  "L13": {
+    "alap": "Möller A, Söndergaard HP, Helström L (2017). Tonic immobility during sexual assault – a common reaction predicting post-traumatic stress disorder and severe depression. Acta Obstetricia et Gynecologica Scandinavica, 96(8), 932–938.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Consent 101: Respect, Boundaries, and Building Trust - RAINN",
+        "url": "https://rainn.org/share-the-facts/consent-101-respect-boundaries-and-building-trust/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Ha valaki elcsendesedik",
+    "modszer": "Klinikai megfigyelés",
+    "allitas": "Szexuális erőszakot átélt, ellátást kérő nők vizsgálatában akaratlan mozdulatlanságról is beszámoltak. Ez magyarázatot adhat arra, hogy egy ember miért nem tudott ellenállni. Kívülről egy konkrét személy állapotát nem lehet biztosan megállapítani.",
+    "eset": "Egy korábban aktív partner hirtelen elhallgat és megmerevedik. Meg kell várni a kimondott nemet?",
+    "ertelmezes": "Azonnal állj meg. Adj teret, és ne követelj magyarázatot vagy érintést. Egy rövid kérdés segíthet, de a válasz hiánya nem ad engedélyt a folytatásra. A korábbi igen sem írja felül a mostani bizonytalanságot.",
+    "feladat": "Gyakorold a sorrendet. „Megálltam. Itt maradjak, vagy menjek kicsit távolabb?” Ha nincs válasz, semmit ne kezdj újra.",
+    "kerdes": {
+      "kerdes": "Mi az első lépés hirtelen megmerevedés és elhallgatás esetén?",
+      "valaszok": [
+        "Részletes indoklást kérni",
+        "Azonnal megállni és teret adni",
+        "Megvárni a határozott tiltakozást"
+      ],
+      "helyes": 1,
+      "magyarazat": "Bizonytalanság esetén a megállás nem függ attól, hogy a másik képes-e magyarázatot adni."
+    }
+  },
+  "L14": {
+    "alap": "MacNeil S, Byers ES (2009). Role of sexual self-disclosure in the sexual satisfaction of long-term heterosexual couples. Journal of Sex Research, 46(1), 3–14.",
+    "kiegeszites": [],
+    "cim": "A kérésben legyen hely a válasznak",
+    "modszer": "Kapcsolati kutatás",
+    "allitas": "MacNeil és Byers a személyes szexuális információk megosztását és az elégedettséget vizsgálták tartós kapcsolatokban. A kettő összefüggése kétirányú is lehet. Biztonságos közegben eleve könnyebb beszélni a saját igényekről.",
+    "eset": "„Sosem figyelsz rám” hangzik el egy hosszú nap végén. Mi az, amire a másik még nem tud válaszolni?",
+    "ertelmezes": "Nem derül ki, hogy több együtt töltött időre, figyelmes meghallgatásra vagy érintésre lenne szükség. Egy konkrét kérésre lehet igent, nemet vagy másik időpontot mondani. A valódi választási lehetőséghez a nemnek sem lehet büntetése.",
+    "feladat": "Írd át a mondatot egy megfigyelésre és egy kérésre. „A héten alig beszéltünk kettesben. Ma vacsora után beleférne egy közös séta?”",
+    "kerdes": {
+      "kerdes": "Mitől válik egy kérés valóban választhatóvá?",
+      "valaszok": [
+        "A nemnek sincs büntetése",
+        "Ha többször megismételjük",
+        "Ha előbb szívességet teszünk"
+      ],
+      "helyes": 0,
+      "magyarazat": "Az udvarias megfogalmazás mellett a válasz fogadtatása is számít."
+    }
+  },
+  "L15": {
+    "alap": "Kim JJ, Muise A, Impett EA (2018). The relationship implications of rejecting a partner for sex kindly versus having sex reluctantly. Journal of Social and Personal Relationships, 35(4), 485–508.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Consent 101: Respect, Boundaries, and Building Trust - RAINN",
+        "url": "https://rainn.org/share-the-facts/consent-101-respect-boundaries-and-building-trust/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Meleg hangnem, világos határ",
+    "modszer": "Kapcsolati kutatás",
+    "allitas": "A visszautasításról szóló vizsgálatban a közlés módja is összefüggött a kapcsolati élménnyel. A melegség lehetőség, nem kötelesség. A határ attól még érvényes, ha valaki csak annyit tud mondani, hogy állj.",
+    "eset": "Egy partner azt mondja, ma nem szeretne közelséget. A másik holnapi ígéretet kér cserébe. Mit változtat ez a helyzeten?",
+    "ertelmezes": "Az ígéretkérés alkudozássá teszi a határ elfogadását. A csalódottság valós érzés lehet, de rendezése nem igényli, hogy a másik előre lemondjon a holnapi döntéséről.",
+    "feladat": "Próbáld el a fogadó fél válaszát. „Rendben, köszönöm, hogy szóltál.” Figyeld meg, hozzátennél-e egy olyan kérdést, amely újra megnyitná a már eldöntött ügyet.",
+    "kerdes": {
+      "kerdes": "Kell-e alternatív időpontot ajánlani a visszautasításhoz?",
+      "valaszok": [
+        "Igen, ha tartós a kapcsolat",
+        "Csak ha a másik csalódott",
+        "Nem, a határ önmagában érvényes"
+      ],
+      "helyes": 2,
+      "magyarazat": "Új időpontot lehet ajánlani, de a jelenlegi döntés érvényessége ettől független."
+    }
+  },
+  "L16": {
+    "alap": "Muise A, Schimmack U, Impett EA (2016). Sexual frequency predicts greater well-being, but more is not always better. Social Psychological and Personality Science, 7(4), 295–302.",
+    "kiegeszites": [],
+    "cim": "Mennyi lenne elég?",
+    "modszer": "Több vizsgálat összegzése",
+    "allitas": "Muise és munkatársai a gyakoriság és a jóllét közötti kapcsolatot vizsgálták. Egy csoportszintű összefüggésből nem számítható ki a megfelelő heti alkalomszám. Ugyanazt a gyakoriságot két partner egészen eltérően élheti meg.",
+    "eset": "Az egyik fél több kezdeményezést szeretne, a másik kevesebb elvárást. Miért nem biztos, hogy egy számszerű kompromisszum segít?",
+    "ertelmezes": "A kezdeményezés az egyiküknek a kívánatosság visszajelzése, a másiknak egy újabb helyzet, amelyben csalódást okozhat. Ha minden kedves gesztus kötelezettséggé válik, mindketten kevesebbet kezdeményezhetnek.",
+    "feladat": "Külön fejezzétek be a mondatot. „Abból érzem, hogy fontos vagyok, ha…” Válasszatok egy gesztust, amely után nem vártok folytatást.",
+    "kerdes": {
+      "kerdes": "Mire alkalmas egy nagy mintában mért gyakorisági átlag?",
+      "valaszok": [
+        "A vágykülönbség okának bizonyítására",
+        "A vizsgált csoport leírására",
+        "Egy pár számára ideális cél kijelölésére"
+      ],
+      "helyes": 1,
+      "magyarazat": "Egy konkrét kapcsolatban a szükségletek és a szabad választás fontosabbak a rangsornál."
+    }
+  },
+  "L17": {
+    "alap": "Muise A, Giang E, Impett EA (2014). Post sex affectionate exchanges promote sexual and relationship satisfaction. Archives of Sexual Behavior, 43(7), 1391–1402.",
+    "kiegeszites": [],
+    "cim": "Közelség vagy csend?",
+    "modszer": "Napló- és kérdőíves kutatás",
+    "allitas": "Az együttlétet követő szeretetteljes viselkedés több vizsgálatban összefüggött az elégedettséggel. Az összefüggés önmagában nem mondja meg, hogy kinek milyen közelség esik jól. A csend is lehet közösen választott pihenés.",
+    "eset": "Egyikőtök rögtön beszélgetne, a másik egyedül pihenne. Hogyan lehet megkülönböztetni a térigényt az elutasítástól?",
+    "ertelmezes": "A viselkedésből kiolvasott történet helyett érdemes röviden megnevezni a szándékot. „Jó volt veled. Most kell pár perc csend.” Ha a beszélgetés fontos, egyezzetek meg egy alkalmas időpontban.",
+    "feladat": "Fogalmazz meg egy jelen idejű visszajelzést és egy későbbi kérdést. A visszajelzésből derüljön ki, mit éltél át, a kérdés hagyjon helyet eltérő válasznak.",
+    "kerdes": {
+      "kerdes": "Miből tudható, hogy a partner csendje pihenést jelent?",
+      "valaszok": [
+        "A korábbi partnerek szokásaiból",
+        "A saját visszajelzéséből",
+        "Az eltelt percek számából"
+      ],
+      "helyes": 1,
+      "magyarazat": "Azonos viselkedés különféle élményeket takarhat."
+    }
+  },
+  "L18": {
+    "alap": "Muise A, Harasymchuk C, Day LC, Bacev-Giles C, Gere J, Impett EA (2019). Broadening your horizons: self-expanding activities promote desire and satisfaction in established romantic relationships. Journal of Personality and Social Psychology, 116(2), 237–258.",
+    "kiegeszites": [],
+    "cim": "Közös újdonság, eltérő tempó",
+    "modszer": "Több vizsgálat",
+    "allitas": "A közös új élményeket vizsgáló kutatás a kapcsolatban megélt személyes fejlődést is összekapcsolta a vággyal. Az újdonság egyik lehetséges forrása, hogy a partner ismeretlen oldalát látjuk. Nem minden izgalmas program lesz mindkét fél számára vonzó.",
+    "eset": "Egyikőtök egy távoli utazást javasol, a másik kimerül a szervezéstől. Elveszett az újdonság lehetősége?",
+    "ertelmezes": "Az új élményhez nem kell nagy költség vagy kockázat. Az is más szerepeket hozhat elő, ha a megszokott szervező ezúttal vendég, vagy együtt tanultok valamit, amiben mindketten kezdők vagytok.",
+    "feladat": "Mindketten ajánljatok egy rövid, alacsony terhelésű programot. Utána külön válaszoljatok arra, mi volt érdekes a másikban, és mire nem szeretnétek újra időt szánni.",
+    "kerdes": {
+      "kerdes": "Mi alapján érdemes közös új programot választani?",
+      "valaszok": [
+        "Mindketten kíváncsiak rá és belefér a terhelésükbe",
+        "Minél távolabb legyen az otthontól",
+        "Mindig a kalandvágyóbb fél döntsön"
+      ],
+      "helyes": 0,
+      "magyarazat": "Az újdonság nem feltétlenül jár nagyobb költséggel vagy erőfeszítéssel."
+    }
+  },
+  "L19": {
+    "alap": "Centers for Disease Control and Prevention. HIV Testing.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "CDC • Preventing HIV with PEP",
+        "url": "https://www.cdc.gov/hiv/prevention/pep.html",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "CDC • Preventing HIV with PrEP",
+        "url": "https://www.cdc.gov/hiv/prevention/prep.html",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "A teszt ideje és a segítség ideje",
+    "modszer": "Közegészségügyi útmutató",
+    "allitas": "A CDC szerint a HIV kimutathatóságának ideje függ a vizsgálat típusától, a mintától és egyes gyógyszerektől. Más kérdés, mikor lehet megbízhatóan tesztelni, és mikor kell segítséget kérni egy friss kockázat miatt.",
+    "eset": "Tegnap lehetséges HIV-kitettség történt. Ma negatív lett egy otthoni teszt. Megnyugtató ez a tegnapi eset szempontjából?",
+    "ertelmezes": "Egy ilyen korai negatív teszt nem zárja ki a tegnapi fertőződést. Azonnal kérj sürgős orvosi kockázatértékelést. Ha indokolt a HIV elleni expozíció utáni gyógyszeres megelőzés, azt a lehető leghamarabb, legkésőbb 72 órán belül el kell kezdeni. Ne várj a következő tesztre.",
+    "feladat": "A telefonhíváshoz foglald össze, mikor történt az eset, milyen érintkezés volt, milyen védelem működött, és szedsz-e megelőző gyógyszert. A kontroll időpontját az ellátóval egyeztesd.",
+    "kerdes": {
+      "kerdes": "Lehetséges HIV-kitettség tegnap történt. Mi az időérzékeny döntés?",
+      "valaszok": [
+        "Csak a tünetek megjelenésekor jelentkezni",
+        "Várni a következő szűrésig",
+        "Azonnali orvosi kockázatértékelés a PEP miatt"
+      ],
+      "helyes": 2,
+      "magyarazat": "A PEP-et indokolt esetben mielőbb, legkésőbb 72 órán belül kell elkezdeni. Az azonnali negatív teszt nem zárja ki a friss fertőzést."
+    }
+  },
+  "L20": {
+    "alap": "Centers for Disease Control and Prevention. Contraception and birth control methods.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Egészségvonal • Esemény utáni tabletta",
+        "url": "https://egeszsegvonal.gov.hu/egeszseg-a-z/e-e/esemeny-utani-tabletta.html",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "Emergency contraception",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/emergency-contraception/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Mit jelent az első év kockázata?",
+    "modszer": "Közegészségügyi útmutató",
+    "allitas": "A tipikus használat adataiban az alkalmazási hibák is megjelennek. Az első év során bekövetkező terhességek arányát nem lehet egyetlen együttlét kockázataként értelmezni. A különböző módszerek eltérő rendszerességet és hozzáférést igényelnek.",
+    "eset": "Valaki váltott műszakban dolgozik, és rendszeresen elfelejti a napi teendőket. Elég a módszereket hatékonyság szerint sorba rendeznie?",
+    "ertelmezes": "A választásnál az is számít, mennyire illeszkedik a módszer a napirendbe, mi történik kihagyáskor, és milyen egészségi körülmények befolyásolják az alkalmazást. A fertőzések elleni védelem külön döntési szempont.",
+    "feladat": "A konzultációhoz válassz három prioritást. Ilyen lehet a kiszámíthatóság, a visszafordíthatóság, a hozzáférés vagy a vérzés változása. Kérdezz rá arra is, mi a teendő hiba esetén.",
+    "kerdes": {
+      "kerdes": "Mire vonatkozik a tipikus használat első éves hibaaránya?",
+      "valaszok": [
+        "Egy év használata során bekövetkező terhességekre",
+        "Egyetlen együttlétre",
+        "A mellékhatások gyakoriságára"
+      ],
+      "helyes": 0,
+      "magyarazat": "Az időtáv és a vizsgált esemény nélkül a százalék félrevezető."
+    }
+  },
+  "L21": {
+    "alap": "Thompson IM, Tangen CM, Goodman PJ, Probstfield JL, Moinpour CM, Coltman CA (2005). Erectile dysfunction and subsequent cardiovascular disease. JAMA, 294(23), 2996–3002.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Erectile dysfunction (impotence) - NHS",
+        "url": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "AUA • Erectile Dysfunction Guideline",
+        "url": "https://www.auanet.org/Documents/Guidelines/PDF/ED%20Website%20Final.pdf#page=9",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Mit jelezhet egy változás?",
+    "modszer": "Követéses vizsgálat",
+    "allitas": "Thompson és munkatársai egy férfiakat követő vizsgálatban a merevedési nehézségek és későbbi szív-érrendszeri események kapcsolatát elemezték. A közös kockázati tényezők miatt a tartós változás általános egészségi kérdéseket is felvethet. Önmagában nem állapít meg szívbetegséget.",
+    "eset": "Egy korábban ritka nehézség hónapok óta több helyzetben is jelentkezik. Miért kevés az a magyarázat, hogy biztosan stressz?",
+    "ertelmezes": "A stressz, az alvás, a gyógyszerek és testi tényezők együtt is hathatnak. A panasz időbeli mintázata segít a kivizsgálás megtervezésében. Az orvosnak a szedett készítményeket is érdemes felsorolni, önálló elhagyásuk nélkül.",
+    "feladat": "Írj rövid összefoglalót a kezdetről, a helyzetek közötti különbségekről és az egyéb változásokról. Tartós vagy visszatérő panasszal kérj orvosi vizsgálatot.",
+    "kerdes": {
+      "kerdes": "Mit jelent a merevedési panasz és egy későbbi betegség statisztikai kapcsolata?",
+      "valaszok": [
+        "Indokolt lehet a tágabb kockázatok áttekintése",
+        "Csak pszichés ok lehetséges",
+        "A diagnózis további vizsgálat nélkül is biztos"
+      ],
+      "helyes": 0,
+      "magyarazat": "Közös háttértényezők is magyarázhatják a megfigyelt kapcsolatot."
+    }
+  },
+  "L22": {
+    "alap": "Serefoglu EC, McMahon CG, Waldinger MD és mtsai (2014). An evidence-based unified definition of lifelong and acquired premature ejaculation: report of the second International Society for Sexual Medicine Ad Hoc Committee for the Definition of Premature Ejaculation. Journal of Sexual Medicine, 11(6), 1423–1441.",
+    "kiegeszites": [],
+    "cim": "Mi hiányzik a stopperórából?",
+    "modszer": "Szakmai konszenzus",
+    "allitas": "A korai magömlés szakmai meghatározása az idő mellett figyelembe veszi a késleltetés megélt lehetőségét és a negatív következményeket. A szerzett és a kezdettől jelen lévő panasz története is eltérhet. A kutatási időhatárok meghatározott helyzetekre vonatkoznak.",
+    "eset": "Két ember azonos időt mond. Egyikük elégedett, a másik egy korábbi állapotához képest jelentős változást tapasztal. Ugyanazt érdemes kérdezni tőlük?",
+    "ertelmezes": "Az elsőnél lehet, hogy csak egy külső elvárás okoz bizonytalanságot. A másodiknál a változás kezdete, tartóssága, a kontroll és az esetleges gyógyszerváltás is fontos. A késleltetett magömléshez külön értékelés szükséges.",
+    "feladat": "Próbáld időadat nélkül megfogalmazni, mi okoz gondot. „Mostanában kevésbé érzem, hogy tudok változtatni a helyzeten, és emiatt kerülöm a közelséget.”",
+    "kerdes": {
+      "kerdes": "Mi segít elkülöníteni a szerzett és a kezdettől fennálló panaszt?",
+      "valaszok": [
+        "A partner életkora",
+        "A korábbi működés története",
+        "Egyetlen mért időérték"
+      ],
+      "helyes": 1,
+      "magyarazat": "A változás kezdete és alakulása megkülönböztet olyan helyzeteket is, amelyek most hasonlók."
+    }
+  },
+  "L23": {
+    "alap": "Mitchell KR, Geary R, Graham CA és mtsai (2017). Painful sex (dyspareunia) in women: prevalence and associated factors in a British population probability survey. BJOG, 124(11), 1689–1697.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Pelvic pain - NHS",
+        "url": "https://www.nhs.uk/symptoms/pelvic-pain/",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "NHS • Vaginismus",
+        "url": "https://www.nhs.uk/conditions/vaginismus/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Fájdalom és elővételezés",
+    "modszer": "Népességi felmérés",
+    "allitas": "Egy brit felmérésben a fájdalmas együttlét más egészségi és kapcsolati tényezőkkel együtt jelent meg. Egy keresztmetszeti vizsgálatból nehéz megmondani, melyik változás kezdődött előbb. A félelem lehet a korábbi fájdalom következménye is.",
+    "eset": "Valaki már az együttlét gondolatára megfeszül, mert legutóbb fájdalmat érzett. Jelenti ez, hogy a panasz kizárólag lelki eredetű?",
+    "ertelmezes": "Nem. A fájdalom és a készenléti állapot kölcsönösen erősíthetik egymást. A kellemetlen helyzetet meg kell szakítani. Visszatérő panasz esetén a kivizsgálás során a testi okoknak és a megélt tapasztalatnak egyaránt helye van.",
+    "feladat": "Jegyezd fel, hol, milyen jelleggel és mennyi ideig jelentkezett a panasz. A vizsgálat előtt kérhetsz lépésenkénti magyarázatot, és bármikor jelezheted, ha szünetet szeretnél.",
+    "kerdes": {
+      "kerdes": "A fájdalom előtt megjelenő feszültség mit bizonyít?",
+      "valaszok": [
+        "Kizárja a testi tényezőket",
+        "Bizonyítja a tünet szándékosságát",
+        "Önmagában nem azonosítja az okot"
+      ],
+      "helyes": 2,
+      "magyarazat": "A félelem korábbi fájdalomra adott válasz is lehet. A kivizsgálásnak mindkét szempontot figyelembe kell vennie."
+    }
+  },
+  "L24": {
+    "alap": "McCabe MP, Sharlip ID, Lewis R és mtsai (2016). Incidence and prevalence of sexual dysfunction in women and men: a consensus statement from the Fourth International Consultation on Sexual Medicine 2015. Journal of Sexual Medicine, 13(2), 144–152.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "CDC • Preventing HIV with PEP",
+        "url": "https://www.cdc.gov/hiv/prevention/pep.html",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "NHS • Testicle pain",
+        "url": "https://www.nhs.uk/symptoms/testicle-pain/",
+        "statusz": "Szakmai útmutató"
+      },
+      {
+        "hivatkozas": "NHS • Priapism",
+        "url": "https://www.nhs.uk/symptoms/priapism-painful-erections/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Hogyan legyen használható az első konzultáció?",
+    "modszer": "Szakmai konszenzus",
+    "allitas": "A gyakorisági adatok attól is függnek, hogy a felmérés egy tünetet, annak tartósságát vagy az általa okozott szenvedést méri. Ettől eltérő számokat kaphatunk ugyanarról a jelenségről. Az ellátás kérdését nem dönti el, mennyire gyakori a panasz.",
+    "eset": "A rendelésen csak annyi hangzik el, hogy „valami megváltozott”. Melyik három részlet segíthet az első lépés kiválasztásában?",
+    "ertelmezes": "A kezdet időpontja, a helyzetfüggés és a mindennapi hatás már használható kiindulópont. A lehetséges okokat nem kell előre eldöntened. Ha nem tudod, kihez fordulj, a háziorvos segíthet a következő lépésben.",
+    "feladat": "Fogalmazd meg a vizit végére várt eredményt is. „Szeretném tudni, szükséges-e vizsgálat, mit figyeljek addig, és mikor jelentkezzek újra.” Sürgős veszélyhelyzetben ne várj rutinidőpontra.",
+    "kerdes": {
+      "kerdes": "Miért lehet eltérő két felmérésben ugyanannak a panasznak az aránya?",
+      "valaszok": [
+        "Eltérhet a tartósságra vonatkozó feltétel",
+        "A nagyobb szám mindig pontosabb",
+        "Egyik felmérés biztosan hamis"
+      ],
+      "helyes": 0,
+      "magyarazat": "Egy alkalmi tünet és egy tartós, zavaró panasz eltérő vizsgálati végpont."
+    }
+  },
+  "L25": {
+    "alap": "Löken LS, Wessberg J, Morrison I, McGlone F, Olausson H (2009). Coding of pleasant touch by unmyelinated afferents in humans. Nature Neuroscience, 12(5), 547–548.",
+    "kiegeszites": [],
+    "cim": "A labor és a nappali közötti különbség",
+    "modszer": "Laboratóriumi vizsgálat",
+    "allitas": "Löken és munkatársai szabályozott bőringereknél vizsgálták az idegi aktivitást és a kellemesség megítélését. Egy ilyen elrendezésben jól összevethetők az ingerek. Otthon a bizalom, az időzítés és a kiszámíthatóság is része az élménynek.",
+    "eset": "Ami tegnap pihentető volt, ma fárasztó. Hibás volt a tegnapi visszajelzés?",
+    "ertelmezes": "A tegnapi válasz az akkori állapotról szólt. Fáradtság vagy túl sok inger mellett ugyanaz az érintés másként eshet. A változás nem igényel indoklást, és senkinek sem kell következetességből elfogadnia egy gesztust.",
+    "feladat": "Különítsd el az engedélykérést és a részleteket. Először azt kérdezd meg, jól esne-e most egyáltalán érintés. Csak igen után beszéljetek a preferenciákról.",
+    "kerdes": {
+      "kerdes": "Mi hiányzik egy szabályozott bőringer méréséből?",
+      "valaszok": [
+        "Az inger helyének ismerete",
+        "A hétköznapi kapcsolat teljes kontextusa",
+        "Az inger sebességének beállíthatósága"
+      ],
+      "helyes": 1,
+      "magyarazat": "A laborban szándékosan egyszerűsítik a helyzetet, ami az egyéni alkalmazhatóságot korlátozza."
+    }
+  },
+  "L26": {
+    "alap": "Herbenick D, Fu TC, Arter J, Sanders SA, Dodge B (2018). Women's experiences with genital touching, sexual pleasure, and orgasm: results from a U.S. probability sample of women ages 18 to 94. Journal of Sex & Marital Therapy, 44(2), 201–212.",
+    "kiegeszites": [],
+    "cim": "Mit tanít egy preferenciatérkép?",
+    "modszer": "Valószínűségi mintás felmérés",
+    "allitas": "Herbenick és munkatársai amerikai nők változatos érintési preferenciáit dokumentálták. Egy gyakori válasz jó kiindulópont lehet egy kérdéshez, de nem írhatja felül az egyéni visszajelzést. A mintából más anatómiai adottságokra sem lehet automatikusan következtetni.",
+    "eset": "Egy partner egy korábbi kapcsolatban bevált gesztust szeretne megismételni. Hogyan kerülhető el az összehasonlítás?",
+    "ertelmezes": "A korábbi tapasztalat saját emlék, nem a jelenlegi partnerre vonatkozó információ. Ha valaki mást kér vagy bizonytalan, azzal az aktuális határát közli. Nem kell megvédenie a választását egy korábbi partner ízlésével szemben.",
+    "feladat": "Gyakorolj egy semleges válaszmondatot. „Köszönöm, hogy jelezted. Megálltam. Szeretnél beszélni róla, vagy inkább hagyjuk most?”",
+    "kerdes": {
+      "kerdes": "Melyik információ a legfontosabb egy korábbi kedvező tapasztalat mellett?",
+      "valaszok": [
+        "A jelenlegi partner mostani válasza",
+        "Egy népszerűségi sorrend",
+        "Az előző kapcsolat hossza"
+      ],
+      "helyes": 0,
+      "magyarazat": "Egy másik ember tapasztalata nem ad engedélyt és nem helyettesíti a visszajelzést."
+    }
+  },
+  "L27": {
+    "alap": "Centers for Disease Control and Prevention. About STI risk and oral sex.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Condoms - NHS",
+        "url": "https://www.nhs.uk/contraception/methods-of-contraception/condoms/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "A kockázat helyhez is kötődik",
+    "modszer": "Közegészségügyi útmutató",
+    "allitas": "A CDC szerint több fertőzés a szájat vagy a torkot is érintheti, és tünet nélkül is jelen lehet. Az átadás esélye kórokozónként és az érintkezés módja szerint változik. Egyetlen általános kockázati rangsor félrevezető lehet.",
+    "eset": "Egy negatív vizeletvizsgálat után valaki biztos benne, hogy torokfertőzése sem lehet. Milyen kérdés hiányzik?",
+    "ertelmezes": "A lelet csak a vizsgált kórokozókról és a levett mintáról ad információt. A rendelőben érdemes jelezni, milyen érintkezés történt, hogy eldönthessék, kell-e más mintavétel. A megfelelő védőeszköz csökkentheti a fertőzés kockázatát.",
+    "feladat": "Nézz meg egy képzeletbeli leletet három szempontból. Mit vizsgáltak, honnan származott a minta, és mikor vették le az érintkezéshez képest?",
+    "kerdes": {
+      "kerdes": "Melyik leletadat kell a torok érintettségének értékeléséhez?",
+      "valaszok": [
+        "A mintavétel helye és a vizsgált kórokozó",
+        "A leleten szereplő vizsgálatok száma",
+        "A labor távolsága"
+      ],
+      "helyes": 0,
+      "magyarazat": "Más helyről vett negatív minta nem zárja ki automatikusan a torok fertőzését."
+    }
+  },
+  "L28": {
+    "alap": "Hensel DJ, von Hippel CD, Lapage CC, Perkins RH (2021). Women's techniques for making vaginal penetration more pleasurable: results from a nationally representative study of adult women in the United States. PLoS ONE, 16(4), e0249242.",
+    "kiegeszites": [],
+    "cim": "Kinek könnyű változtatni?",
+    "modszer": "Önbeszámolós felmérés",
+    "allitas": "Hensel és munkatársai a résztvevők saját tapasztalatait rendszerezték. Az ilyen leírások segíthetnek nevet adni a komfortkülönbségeknek. A felmérés nem alkalmas arra, hogy egy adott mozgásszervi panaszhoz biztonságos testhelyzetet írjon elő.",
+    "eset": "Egy helyzet kezdetben kényelmes, később azonban az egyik fél csuklója elfárad. Miért számít, ki tud könnyen megállni?",
+    "ertelmezes": "A terhelés idővel változik. A megtámasztás, a mozgástér és a helyzetből való kilépés lehetősége külön-külön is számít. Ha valamelyikőtöknek fájdalma van, először álljatok meg, és csak közös döntésből változtassatok.",
+    "feladat": "Hétköznapi példán, például kanapén ülve figyeld meg, mikor kell izomerővel megtartanod magad. Milyen támasz mellett tudsz könnyebben felállni?",
+    "kerdes": {
+      "kerdes": "Mi jelezheti, hogy egy kezdetben kényelmes helyzetet módosítani kell?",
+      "valaszok": [
+        "A korábbi pozitív értékelés",
+        "Az, hogy ritkán ajánlják",
+        "Fokozódó fáradás vagy terhelés"
+      ],
+      "helyes": 2,
+      "magyarazat": "A komfort időben változik. A fájdalom megállást indokol."
+    }
+  },
+  "L29": {
+    "alap": "Markland AD, Dunivan GC, Vaughan CP, Rogers RG (2016). Anal intercourse and fecal incontinence: evidence from the 2009–2010 National Health and Nutrition Examination Survey. American Journal of Gastroenterology, 111(2), 269–274.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Bleeding from the bottom (rectal bleeding) - NHS",
+        "url": "https://www.nhs.uk/symptoms/bleeding-from-the-bottom-rectal-bleeding/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Mit jelent egy statisztikai összefüggés?",
+    "modszer": "Keresztmetszeti vizsgálat",
+    "allitas": "Markland és munkatársai egy felmérésben összefüggést találtak a beszámolt anális együttlét és bizonyos széklettartási panaszok között. Az adatok nem tisztázzák az időrendet, a korábbi állapotot és minden lehetséges háttértényezőt. Ezért egyéni kockázatot sem lehet belőlük pontosan jósolni.",
+    "eset": "Egy cikk szerint a következmény elkerülhetetlen, egy másik szerint nincs semmilyen kockázat. Melyik állítást támasztja alá a felmérés?",
+    "ertelmezes": "Egyiket sem. Az összefüggés indokolja a panaszok komolyan vételét, de nem bizonyít elkerülhetetlen következményt. Fájdalom vagy vérzés esetén álljatok meg. Erős fájdalom vagy jelentős vérzés sürgős ellátást igényel.",
+    "feladat": "Keresd meg a különbséget a „gyakrabban fordult elő” és a „biztosan ez okozta” között. Milyen korábbi egészségi adat segítene az értelmezésben?",
+    "kerdes": {
+      "kerdes": "Mit nem mutat meg egyetlen időpontban végzett felmérés?",
+      "valaszok": [
+        "Hányan vettek részt",
+        "Biztosan melyik jelenség volt előbb",
+        "Milyen válaszokat adtak a résztvevők"
+      ],
+      "helyes": 1,
+      "magyarazat": "Az időrend tisztázásához a korábbi állapotot is ismerni kell."
+    }
+  },
+  "L30": {
+    "alap": "Herbenick D, Reece M, Hensel D, Sanders S, Jozkowski K, Fortenberry JD (2011). Association of lubricant use with women's sexual pleasure, sexual satisfaction, and genital symptoms: a prospective daily diary study. Journal of Sexual Medicine, 8(1), 202–212.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Condoms - NHS",
+        "url": "https://www.nhs.uk/contraception/methods-of-contraception/condoms/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Három különálló biztonsági kérdés",
+    "modszer": "Prospektív naplóvizsgálat",
+    "allitas": "A síkosítóhasználatot vizsgáló naplóban a résztvevők az élményt és a testi tüneteket is rögzítették. A beszámolt kényelemről szóló eredmény nem helyettesíti a termék anyagára és kompatibilitására vonatkozó gyártói tájékoztatást.",
+    "eset": "Egy termék kényelmesnek tűnik, de nincs meg a használati útmutató. Elég az, hogy korábban nem okozott panaszt?",
+    "ertelmezes": "A bőr vagy nyálkahártya toleranciája, az eszköz anyagával való összeférhetőség és az óvszer épsége három külön kérdés. Az egyik kedvező tapasztalat nem dönti el a másik kettőt. Bizonytalan összetétel esetén várj a használattal.",
+    "feladat": "Készíts hárompontos ellenőrzőlistát. Keresd meg az anyagmegjelölést, az összeférhetőségi útmutatót és a tisztítási előírást. Mi az, amit csak a gyártó tud tisztázni?",
+    "kerdes": {
+      "kerdes": "Mi igazolja az eszköz és a síkosító összeférhetőségét?",
+      "valaszok": [
+        "Az, hogy nem volt azonnali irritáció",
+        "Az anyagokra vonatkozó gyártói tájékoztatás",
+        "A termék kellemes illata"
+      ],
+      "helyes": 1,
+      "magyarazat": "Az anyagkárosodás és a bőr reakciója külön kérdés."
+    }
+  },
+  "L31": {
+    "alap": "Meyer IH (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: conceptual issues and research evidence. Psychological Bulletin, 129(5), 674–697.",
+    "kiegeszites": [],
+    "cim": "A környezet ára",
+    "modszer": "Elméleti áttekintés",
+    "allitas": "Meyer kisebbségi stresszmodellje elkülöníti a külső hátrányos bánásmódot az elutasítástól való előzetes félelemtől és a rejtőzködés terhétől. A tanulmány konkrét népességekről szól. A különböző identitású emberek helyzetét külön kell megérteni.",
+    "eset": "Valaki otthon nyíltan beszél a partneréről, a munkahelyén azonban nem. Ellentmondás ez az önelfogadásban?",
+    "ertelmezes": "Két közegben eltérhet a kockázat. A magánélet védelme lehet átgondolt önvédelem is. A bizalom része, hogy az érintett döntheti el, kivel és milyen szavakkal osztja meg személyes információit.",
+    "feladat": "Képzeld el, hogy egy barátod bemutat a partnerének. Mielőtt másoknak mesélnél róluk, kérdezd meg, hogyan hivatkozhatsz rájuk különböző társaságokban.",
+    "kerdes": {
+      "kerdes": "Ki dönthet arról, hogy egy személy identitását másokkal megosztják-e?",
+      "valaszok": [
+        "Az érintett személy",
+        "A társaság többsége",
+        "Aki elsőként értesült róla"
+      ],
+      "helyes": 0,
+      "magyarazat": "A bizalmas közlés egy adott embernek szól, nem általános felhatalmazás."
+    }
+  },
+  "L32": {
+    "alap": "Brotto LA, Yule MA (2011). Physiological and subjective sexual arousal in self-identified asexual women. Archives of Sexual Behavior, 40(4), 699–712.",
+    "kiegeszites": [],
+    "cim": "Vonzalom, testi válasz és önmeghatározás",
+    "modszer": "Kis mintás laborvizsgálat",
+    "allitas": "Brotto és Yule önmagukat aszexuálisként azonosító nők testi és szubjektív reakcióit vizsgálták. A laborban mérhető reakció és a mások iránt megélt vonzalom külön jelenség. Egy kis minta nem írja le az aszexuális spektrum egészét.",
+    "eset": "Valaki romantikus kapcsolatra vágyik, miközben ritkán érez szexuális vonzalmat. Kell-e az egyik élményt a másikkal megmagyaráznia?",
+    "ertelmezes": "A romantikus kötődés, az érintés iránti igény és a szexuális vonzalom egymástól eltérően alakulhat. Az önmeghatározás nem laboreredmény. Egy új, zavaró változással lehet segítséget kérni anélkül, hogy az identitás megváltoztatása lenne a cél.",
+    "feladat": "Rajzolj külön skálát a társas közelségre, a romantikus kapcsolódásra és az érintésre. Csak azt jelöld be, amit most értelmesnek érzel. Ne számolj belőlük összpontszámot.",
+    "kerdes": {
+      "kerdes": "Mit lehet megállapítani egy laborban mért izgalmi reakcióból?",
+      "valaszok": [
+        "A vizsgált ingerre adott testi választ",
+        "A romantikus orientációt",
+        "A választott identitás helyességét"
+      ],
+      "helyes": 0,
+      "magyarazat": "A testi reakció eltérő jelenség a vonzalomtól és az önmeghatározástól."
+    }
+  },
+  "L33": {
+    "alap": "Schori A, Jackowski C, Schön CA (2022). How safe is BDSM? A literature review on fatal outcome in BDSM play. International Journal of Legal Medicine, 136(1), 287–295.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Non-fatal strangulation (NFS) | NHS inform",
+        "url": "https://www.nhsinform.scot/?healthy-living=non-fatal-strangulation-nfs",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "Amire a megállító jelzés sem garancia",
+    "modszer": "Esetek áttekintése",
+    "allitas": "A súlyos, halálos kimenetelű esetek áttekintésében kiemelt veszély volt a nyaki kompresszió és az oxigénhiány. Az esetleírásokból az összes résztvevőre vonatkozó gyakoriság nem becsülhető. A lehetséges következmények súlyossága viszont jól látható.",
+    "eset": "Valaki azzal érvel, hogy egy előre megbeszélt szó minden kockázatot megold. Mi a feltétele ennek a védelemnek?",
+    "ertelmezes": "A jelzés feltétele, hogy az illető felismerje a veszélyt, képes legyen jelezni, és a másik fél azonnal reagáljon. Ez nem garantálható. Kerüljétek a légzés akadályozását és a nyak szorítását. A beleegyezés nem szünteti meg a sérülésveszélyt.",
+    "feladat": "Beszéljetek át egy kizárt tevékenységet úgy, hogy a határt nem kell indokolni. Ha a másik fél alkudozni kezd vagy bagatellizálja a veszélyt, ne folytassátok.",
+    "kerdes": {
+      "kerdes": "Miért nem elegendő önmagában egy megállító szó?",
+      "valaszok": [
+        "Mert mindig más szót kell használni",
+        "Mert csak írásos egyezséggel működik",
+        "A jelzés képessége is elveszhet"
+      ],
+      "helyes": 2,
+      "magyarazat": "A jelzésre hagyatkozás nem teszi biztonságossá a légzés akadályozását vagy a nyak szorítását."
+    }
+  },
+  "L34": {
+    "alap": "Rubel AN, Bogaert AF (2015). Consensual nonmonogamy: psychological well-being and relationship quality correlates. Journal of Sex Research, 52(9), 961–982.",
+    "kiegeszites": [],
+    "cim": "Ki mibe egyezett bele?",
+    "modszer": "Szakirodalmi áttekintés",
+    "allitas": "A konszenzuális nem-monogámiáról szóló áttekintésben fontos beválasztási szempont a résztvevők tudta és beleegyezése. A kapcsolat megnevezése önmagában keveset mond a megállapodás tartalmáról. Az önként jelentkező mintákban egyes tapasztalatok felülreprezentáltak lehetnek.",
+    "eset": "Az egyik fél szerint minden új ismerkedésről előre kell szólni, a másik szerint elég utólag. Hol van a nézeteltérés?",
+    "ertelmezes": "Ugyanazt a szót eltérő tájékoztatási szabályokra használják. A korábbi beleegyezés nem tölti ki automatikusan a hézagot. Egy harmadik személy bizalmas részleteinek továbbadásához az ő szempontjait is figyelembe kell venni.",
+    "feladat": "Vegyetek egy elképzelt helyzetet. Külön írjátok le, mi igényel előzetes döntést, mi utólagos tájékoztatást, és mi marad magánügy. Eltérés esetén előbb tisztázzatok.",
+    "kerdes": {
+      "kerdes": "Mi marad tisztázatlan a kapcsolat megnevezése után?",
+      "valaszok": [
+        "A kifejezés nyelve",
+        "A megnevezés betűszáma",
+        "A tájékoztatás konkrét szabályai"
+      ],
+      "helyes": 2,
+      "magyarazat": "A kapcsolati forma címkéjéből nem olvashatók ki a résztvevők egyedi megállapodásai."
+    }
+  },
+  "L35": {
+    "alap": "Kouidrat Y, Pizzol D, Cosco T és mtsai (2017). High prevalence of erectile dysfunction in diabetes: a systematic review and meta-analysis of 145 studies. Diabetic Medicine, 34(9), 1185–1192.",
+    "kiegeszites": [],
+    "cim": "A diagnózison túl",
+    "modszer": "Metaanalízis",
+    "allitas": "A cukorbetegség és a merevedési nehézségek kapcsolatáról készült összesítés sok tanulmány adatait egyesítette. Az életkor, a betegség típusa és a mérési módszer különbözött a vizsgálatok között. Az eredmény nem általánosítható minden fogyatékosságra vagy krónikus állapotra.",
+    "eset": "Egy partner minden közelséget kerül, mert fél, hogy a másiknak túl megterhelő lenne. Mi hiányzik a jó szándék mellől?",
+    "ertelmezes": "Az érintett saját tapasztalata és döntése. A napi energiaszint, a hozzáférhető tér és az időbeosztás gyakran konkrétabban megbeszélhető, mint egy diagnózis. Orvosi terhelhetőségi kérdésben az ellátó tud egyénre szabott választ adni.",
+    "feladat": "Kérdezd meg, milyen segítség lenne hasznos, és melyik venné el az önállóság érzését. Hagyj lehetőséget arra is, hogy ma egyikre sincs szükség.",
+    "kerdes": {
+      "kerdes": "Mi a gond, ha egyetlen betegség kutatását minden állapotra alkalmazzuk?",
+      "valaszok": [
+        "A nagy mintákban nincs használható adat",
+        "Csak a résztvevők neve számít",
+        "A vizsgált népesség és a háttértényezők eltérhetnek"
+      ],
+      "helyes": 2,
+      "magyarazat": "Az eredmények átviteléhez mérlegelni kell, miben hasonlít a vizsgált és a célcsoport."
+    }
+  },
+  "L36": {
+    "alap": "Jankowiak WR, Volsche SL, Garcia JR (2015). Is the romantic–sexual kiss a near human universal? American Anthropologist, 117(3), 535–539.",
+    "kiegeszites": [],
+    "cim": "Mikor válik egy szokás mércévé?",
+    "modszer": "Kultúraközi összehasonlítás",
+    "allitas": "A romantikus csókot vizsgáló antropológiai kutatás különböző közösségek leírásait vetette össze. A dokumentált szokások sokfélesége megkérdőjelezi az egyetlen univerzális forgatókönyvet. Egy közösség leírásából nem jósolható meg egy konkrét ember választása.",
+    "eset": "Az egyik családban az utcai kézfogás természetes, a másikban magánügy. Mit jelent, ha valaki nyilvánosan visszahúzza a kezét?",
+    "ertelmezes": "Lehet mögötte szokás, személyes komfort, biztonsági megfontolás vagy éppen az adott pillanat hangulata. A származás automatikus magyarázatként való használata elfedheti az egyéni történetet.",
+    "feladat": "Próbáld ki a három mondatkezdetet. „Otthon azt láttam… Ma nekem az fontos… Közösen abban tudnék megállapodni…” Melyik válaszod tér el legjobban a családi mintától?",
+    "kerdes": {
+      "kerdes": "Mit mutat egy közösségben dokumentált szokás?",
+      "valaszok": [
+        "A szokás kötelező jellegét",
+        "Minden tag egyéni preferenciáját",
+        "Azt, hogy a gyakorlatot ott megfigyelték"
+      ],
+      "helyes": 2,
+      "magyarazat": "A kulturális leírás és az egyéni választás külön szint."
+    }
+  },
+  "L37": {
+    "alap": "Armstrong EA, England P, Fogarty ACK (2012). Accounting for women's orgasm and sexual enjoyment in college hookups and relationships. American Sociological Review, 77(3), 435–462.",
+    "kiegeszites": [],
+    "cim": "Az első találkozás rejtett forgatókönyve",
+    "modszer": "Felmérés és interjúk",
+    "allitas": "Armstrong és munkatársai amerikai egyetemisták körében vizsgálták a kapcsolati helyzet és az öröm összefüggéseit. Az interjúk segítenek megérteni, hogyan alakulnak ki elvárások. A minta életkora és kulturális közege korlátozza az általánosíthatóságot.",
+    "eset": "Egy jól sikerült este végén mindketten azt hiszik, hogy a másik folytatást vár, pedig mindketten inkább hazamennének. Mi tartja fenn ezt a helyzetet?",
+    "ertelmezes": "Mindketten a másik feltételezett elvárásához igazodnak. Egy saját szándékot megnevező mondat csökkenti a találgatást. A találkozás értékét nem kell egy előre elképzelt következő lépéssel igazolni.",
+    "feladat": "Fogalmazz meg egy kedves lezárást, amely jövőbeli ígéret nélkül is teljes. „Jól éreztem magam. Mára ennyi esik jól, most hazaindulok.”",
+    "kerdes": {
+      "kerdes": "Mit érdemes tisztázni, ha mindketten csak feltételezitek a másik elvárásait?",
+      "valaszok": [
+        "A saját jelenlegi szándékotokat",
+        "Hogy ki kezdeményezte a találkozót",
+        "Hogy a legtöbben mit tennének"
+      ],
+      "helyes": 0,
+      "magyarazat": "A találgatást egyértelmű, kötelezettség nélküli közlés oldhatja."
+    }
+  },
+  "L38": {
+    "alap": "McDonald EA, Brown SJ (2013). Does method of birth make a difference to when women resume sex after childbirth? BJOG, 120(7), 823–830.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Sex and contraception after birth - NHS",
+        "url": "https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "A naptár nem méri a készenlétet",
+    "modszer": "Követéses vizsgálat",
+    "allitas": "McDonald és Brown a szülés utáni újrakezdés időpontját és a szülés körülményeit vizsgálták. A tanulmány egy meghatározott viselkedés időzítését rögzítette. Az érzelmi készenlét, a fájdalommentesség és a közelség más formái külön kérdések.",
+    "eset": "A kontrollvizsgálat után az egyik partner úgy érzi, most már kötelessége újrakezdeni. Mit jelent valójában egy kedvező orvosi kontroll?",
+    "ertelmezes": "Az orvosi állapotfelmérés nem kötelez semmire. A gyógyulás, az alvás, a szülésélmény és a saját vágy eltérő ütemben változhat. Fájdalom vagy bizonytalanság esetén kérj személyre szabott segítséget a szülészeti ellátótól.",
+    "feladat": "Beszéljetek át két külön kérdést. Milyen közelség esne jól most, és milyen gyakorlati teher csökkentése teremtene több pihenést? Mindkettőnek lehet önálló értéke.",
+    "kerdes": {
+      "kerdes": "Mit nem igazol egy kedvező szülés utáni kontroll?",
+      "valaszok": [
+        "A vizsgálatkor rögzített megfigyeléseket",
+        "Hogy megtörtént egy vizsgálat",
+        "Az érzelmi készenlétet és a beleegyezést"
+      ],
+      "helyes": 2,
+      "magyarazat": "Az orvosi és a személyes döntés más kérdésre válaszol."
+    }
+  },
+  "L39": {
+    "alap": "Harris EA, Gormezano AM, van Anders SM (2022). Gender inequities in household labor predict lower sexual desire in women partnered with men. Archives of Sexual Behavior, 51(8), 3847–3870.",
+    "kiegeszites": [],
+    "cim": "A láthatatlan műszak",
+    "modszer": "Kérdőíves vizsgálatok",
+    "allitas": "Harris és munkatársai férfi partnerrel élő nőknél vizsgálták a háztartási feladatok egyenlőtlensége és a vágy közötti kapcsolatot. A megélt igazságtalanság is fontos volt. Az eredményből nem következik, hogy egy feladat átvétele meghatározott változást fog kiváltani.",
+    "eset": "Az egyik szülő elvégzi a kért teendőket, de a másik tartja fejben, mikor, mit és hogyan kell kérni. Mit nem látunk a kipipált feladatok számából?",
+    "ertelmezes": "Az előretervezés, az észrevétel és az utánkövetés is figyelmet kér. Ha a szervezés ugyanannál marad, kevés valóban szabad idő keletkezik. A méltányosabb munkamegosztás önmagában is cél, nem csereajánlat intimitásért.",
+    "feladat": "Válasszatok ki egy heti teendőt. Ki veszi észre, ki készíti elő, ki végzi el és ki ellenőrzi? Egy hétre a teljes folyamatnak legyen egy vállalt felelőse.",
+    "kerdes": {
+      "kerdes": "Mi maradhat láthatatlan egy elvégzett teendőket számoló listán?",
+      "valaszok": [
+        "A kipipált sorok száma",
+        "A tervezés és az utánkövetés felelőssége",
+        "Az elvégzett feladatok neve"
+      ],
+      "helyes": 1,
+      "magyarazat": "A szervezési teher akkor is egy embernél maradhat, ha a végrehajtást megosztják."
+    }
+  },
+  "L40": {
+    "alap": "The North American Menopause Society (2020). The 2020 genitourinary syndrome of menopause position statement. Menopause, 27(9), 976–992.",
+    "kiegeszites": [],
+    "cim": "Mi változott valójában?",
+    "modszer": "Szakmai állásfoglalás",
+    "allitas": "A menopauzához társuló húgy- és nemi szervi tünetekről szóló állásfoglalás többféle panaszt tárgyal. A szárazság, az irritáció és a húgyúti tünetek együtt is megjelenhetnek. A dokumentum nem a férfiak életkorral járó hormonális változásait vizsgálja.",
+    "eset": "Valaki azt mondja, elveszítette az érdeklődését, de kiderül, hogy a fájdalommentes közelséget továbbra is szívesen választaná. Mit érdemes külön megkérdezni?",
+    "ertelmezes": "A vágy, a testi komfort és a fájdalom ismétlődésétől való félelem más-más mintázatot követhet. Az életkor nem magyaráz meg automatikusan minden új panaszt. A tünetek kivizsgálása segíthet tisztázni, milyen támogatás jöhet szóba.",
+    "feladat": "A konzultációhoz írj két rövid listát. Melyik tünet zavar a hétköznapokban is, és melyik csak bizonyos helyzetben? Írd mellé, mi lenne számodra érdemi javulás.",
+    "kerdes": {
+      "kerdes": "Mi segít elkülöníteni a vágyat és a fájdalomtól való félelmet?",
+      "valaszok": [
+        "Csak a születési évet feljegyezni",
+        "Minden változást természetesnek minősíteni",
+        "Rákérdezni a fájdalommentes közelség megélésére is"
+      ],
+      "helyes": 2,
+      "magyarazat": "Az életkor önmagában nem magyarázza meg egy ember összes tünetét."
+    }
+  },
+  "L41": {
+    "alap": "Lindau ST, Schumm LP, Laumann EO, Levinson W, O'Muircheartaigh CA, Waite LJ (2007). A study of sexuality and health among older adults in the United States. New England Journal of Medicine, 357(8), 762–774.",
+    "kiegeszites": [],
+    "cim": "Mit nem mutat egy életkori görbe?",
+    "modszer": "Népességi felmérés",
+    "allitas": "Lindau és munkatársai idősebb amerikai felnőttek egészségi állapotát és szexualitását vizsgálták. A különböző korcsoportok egy időpontban történő összehasonlítása nem azonos ugyanazon emberek évtizedes követésével. A partner elérhetősége és az egészség is eltérhet.",
+    "eset": "Egy cikk szerint egy korcsoportban ritkább a szexuális élet. Következik ebből, hogy az egyének kevésbé vágynak kapcsolódásra?",
+    "ertelmezes": "A gyakoriságot a lehetőség, a magánszféra, a partner egészsége és az alkalmazott kérdés megfogalmazása is alakítja. A közelség sok formája kimaradhat egy szűken megfogalmazott kérdőívből.",
+    "feladat": "Nevezd meg, számodra mit jelent most az intimitás. Melyik részét szeretnéd megtartani, és melyikhez lenne szükséged több időre, segítségre vagy nyugalomra?",
+    "kerdes": {
+      "kerdes": "Miért nem jósolja meg egy korcsoport átlaga a saját jövődet?",
+      "valaszok": [
+        "Az idősebb emberek adatai mindig pontatlanok",
+        "Az átlag mindig változatlan",
+        "Különböző embereket vizsgáltak ugyanabban az időszakban"
+      ],
+      "helyes": 2,
+      "magyarazat": "Egy korcsoport összehasonlítása más korcsoporttal nem követi végig az egyén változását."
+    }
+  },
+  "L42": {
+    "alap": "Barber LL, Cooper ML (2014). Rebound sex: sexual motives and behaviors following a relationship breakup. Archives of Sexual Behavior, 43(2), 251–265.",
+    "kiegeszites": [],
+    "cim": "Újrakezdés saját időben",
+    "modszer": "Követéses kutatás",
+    "allitas": "Barber és Cooper szakítást követő motivációkat vizsgáltak fiatal felnőtteknél. Az új kapcsolat keresése többféle célt szolgálhat. A szakítás után megfigyelt csoport mintázatait nem lehet automatikusan alkalmazni egy társ halála utáni gyászra.",
+    "eset": "Valaki egyszerre örül egy meghívásnak és érez bűntudatot. El kell múlnia minden szomorúságnak, mielőtt elfogadhatná?",
+    "ertelmezes": "Az egymás mellett létező érzésekből nem olvasható ki egy kötelező határidő. Hasznosabb kérdés, hogy szabadon dönthet-e, tud-e lassítani, és képes-e jelezni, mire áll készen. A találkozás elfogadása nem ígéret a folytatásra.",
+    "feladat": "Képzelj el három elfogadható befejezést egy találkozáshoz. Melyikhez lenne szükséged előre kimondott határra? Hagyd meg magadnak a lemondás lehetőségét is.",
+    "kerdes": {
+      "kerdes": "Miért korlátozott egy szakítás utáni kutatás alkalmazása özvegység esetén?",
+      "valaszok": [
+        "A gyász mindig azonos ideig tart",
+        "Csak a kapcsolat hossza számít",
+        "A veszteség körülményei és a vizsgált csoport eltérnek"
+      ],
+      "helyes": 2,
+      "magyarazat": "A hasonló érzések mellett a helyzetek eltérő támaszt és döntéseket igényelhetnek."
+    }
+  },
+  "L43": {
+    "alap": "Birnbaum GE, Reis HT, Mikulincer M, Gillath O, Orpaz A (2006). When sex is more than just sex: attachment orientations, sexual experience, and relationship quality. Journal of Personality and Social Psychology, 91(5), 929–943.",
+    "kiegeszites": [],
+    "cim": "Ugyanaz a csend, két történet",
+    "modszer": "Kapcsolati kutatás",
+    "allitas": "Birnbaum és munkatársai a kötődéssel kapcsolatos egyéni különbségeket, a szexuális élményt és a kapcsolat megítélését vizsgálták. Az együttjárásból nem következik változatlan személyiségtípus. Egy adott reakció hátterében a pillanatnyi helyzet is állhat.",
+    "eset": "Egyikőtök egy vita után azonnal beszélni szeretne, a másiknak idő kell. Az egyik elhagyástól tart, a másik újabb konfliktustól. Hogyan alakulhat ki körforgás?",
+    "ertelmezes": "A sürgetés növelheti a távolodási igényt, a magyarázat nélküli eltűnés pedig a bizonytalanságot. A szünet és a visszatérés külön megállapodás lehet. Ha félelem vagy fenyegetés van jelen, a biztonság az első.",
+    "feladat": "Írjatok egy időben behatárolt szünetkérést. „Most túl feszült vagyok. Szeretnék fél órát egyedül lenni, utána visszatérhetünk rá?” A jelzett időpontban valóban jelentkezzetek.",
+    "kerdes": {
+      "kerdes": "Mi különbözteti meg a megbeszélt szünetet a bizonytalan eltűnéstől?",
+      "valaszok": [
+        "A szünet alatt kötelező üzenni",
+        "Van közösen érthető visszatérési terv",
+        "Pontosan tíz percig tart"
+      ],
+      "helyes": 1,
+      "magyarazat": "A kiszámítható visszatérés csökkentheti a találgatást, miközben teret ad."
+    }
+  },
+  "L44": {
+    "alap": "Levin RJ, van Berlo W (2004). Sexual arousal and orgasm in subjects who experience forced or non-consensual sexual stimulation – a review. Journal of Clinical Forensic Medicine, 11(2), 82–88.",
+    "kiegeszites": [
+      {
+        "hivatkozas": "Consent 101: Respect, Boundaries, and Building Trust - RAINN",
+        "url": "https://rainn.org/share-the-facts/consent-101-respect-boundaries-and-building-trust/",
+        "statusz": "Szakmai útmutató"
+      }
+    ],
+    "cim": "A testi reakció nem tanúságtétel",
+    "modszer": "Szakirodalmi áttekintés",
+    "allitas": "Levin és van Berlo olyan helyzeteket tekintettek át, amelyekben nem kívánt ingerre is kialakulhatott testi válasz. Az önkéntelen reakció nem bizonyít beleegyezést. A reakció hiánya sem teszi kevésbé hitelessé a történteket.",
+    "eset": "Egy hozzád közel álló ember azt kérdezi, hogy felelős-e azért, ami történt, mert a teste reagált. Mi segíthet a válaszban?",
+    "ertelmezes": "Először a felelősséget tisztázd. „A tested reakciója nem jelentett beleegyezést. Nem te vagy a hibás.” Nem szükséges részleteket kérni. Az érintett dönthessen arról, szeretne-e segítséget a következő lépéshez.",
+    "feladat": "Ezt a részt nyugodtan kihagyhatod. Ha segítőként olvasod, gondolj ki két valódi választási lehetőséget. „Maradjak melletted, vagy segítsek elérni valakit, akiben bízol?” Saját emléket nem kell felidézned.",
+    "kerdes": {
+      "kerdes": "Melyik mondat támogat egy önkéntelen reakció miatt magát hibáztató embert?",
+      "valaszok": [
+        "A tested reakciója nem jelentett beleegyezést",
+        "Előbb minden részletet ismernem kell",
+        "Mondd el pontosan, miért nem mozdultál"
+      ],
+      "helyes": 0,
+      "magyarazat": "A támogatás nem függ a történtek részletes felidézésétől."
+    }
+  },
+  "L45": {
+    "alap": "Muise A, Christofides E, Desmarais S (2009). More information than you ever wanted: does Facebook bring out the green-eyed monster of jealousy? CyberPsychology & Behavior, 12(4), 441–444.",
+    "kiegeszites": [],
+    "cim": "A bizonytalanság és az ellenőrzés köre",
+    "modszer": "Kérdőíves vizsgálat",
+    "allitas": "A Facebook-használatról szóló korai kutatás összefüggést vizsgált az online eltöltött idő és a féltékenység között. A kapcsolat iránya nem egyértelmű. Aki bizonytalan, gyakrabban is kereshet jeleket. A platformok azóta sokat változtak.",
+    "eset": "Egy ismeretlen név többször feltűnik a partner bejegyzéseinél. Mi az, amit biztosan tudsz, és mit tettél hozzá gondolatban?",
+    "ertelmezes": "A hozzászólás látható esemény, a kapcsolat természetére vonatkozó történet következtetés. A telefon átvizsgálása vagy a jelszó követelése sértheti a másik magánszféráját. A bizonytalanság kimondható ellenőrzés nélkül is.",
+    "feladat": "Oszd három részre a példát. Tény, lehetséges magyarázat, tisztázó kérdés. A középső oszlopba legalább két egymással összeegyeztethetetlen történetet írj.",
+    "kerdes": {
+      "kerdes": "Mi a közvetlenül megfigyelt tény?",
+      "valaszok": [
+        "A partnerem biztosan titkol valamit",
+        "A hozzászóló féltékennyé akar tenni",
+        "Három hozzászólás érkezett ugyanattól az embertől"
+      ],
+      "helyes": 2,
+      "magyarazat": "A darabszám látható, az indítékra és a kapcsolatra vonatkozó állítás értelmezés."
+    }
+  },
+  "L46": {
+    "alap": "Selterman D, Garcia JR, Tsapelas I (2019). Motivations for extradyadic infidelity revisited. Journal of Sex Research, 56(3), 273–286.",
+    "kiegeszites": [],
+    "cim": "Magyarázat és felelősség",
+    "modszer": "Önbeszámolós kutatás",
+    "allitas": "Selterman és munkatársai a hűtlenséghez utólag társított motivációkat vizsgálták. A résztvevők többféle indokot neveztek meg. Az utólagos magyarázatot befolyásolhatja az emlékezet és az önigazolás, ezért az nem tekinthető a kapcsolat független értékelésének.",
+    "eset": "„Azért történt, mert eltávolodtunk.” Mi az, amit ezzel a mondattal még nem tisztáztatok?",
+    "ertelmezes": "A kapcsolat nehézségeiről lehet közösen beszélni. A megállapodás megszegéséért az azt megszegő fél felel. A további döntéshez külön kérdés az aktuális biztonság, az egészségi kockázat és az, hogy a felek akarnak-e még egyeztetni.",
+    "feladat": "Válaszd külön a most szükséges információt a később feldolgozható részletektől. Melyik válasz változtatna ténylegesen a következő döntéseden? Nem kötelező azonnal dönteni a kapcsolat sorsáról.",
+    "kerdes": {
+      "kerdes": "Miért kell óvatosan értelmezni egy utólagos indoklást?",
+      "valaszok": [
+        "Az emlékezet és az önigazolás befolyásolhatja",
+        "Egy indok minden következményt rendez",
+        "Minden visszaemlékezés hamis"
+      ],
+      "helyes": 0,
+      "magyarazat": "Az indok megértése és a döntésért vállalt felelősség két külön feladat."
+    }
+  },
+  "L47": {
+    "alap": "Laurenceau JP, Barrett LF, Pietromonaco PR (1998). Intimacy as an interpersonal process: the importance of self-disclosure, partner disclosure, and perceived partner responsiveness in interpersonal exchanges. Journal of Personality and Social Psychology, 74(5), 1238–1251.",
+    "kiegeszites": [],
+    "cim": "Amikor a megoldás túl korán érkezik",
+    "modszer": "Naplóvizsgálat",
+    "allitas": "Laurenceau és munkatársai a személyes megosztás mellett azt is vizsgálták, mennyire érezte a beszélő megértőnek és elfogadónak a másik válaszát. A fogadó fél szándéka és a beszélő élménye eltérhet. A megértettség önálló része a kapcsolódásnak.",
+    "eset": "Valaki egy nehéz élményt oszt meg, a másik rögtön öt tanácsot ad. Miért maradhat mégis magányos a beszélő?",
+    "ertelmezes": "A tanács a probléma megoldására reagál, miközben a beszélő először az érzése elismerését várhatja. Egy rövid visszatükrözés és egy pontosító kérdés lehetőséget ad arra, hogy ő maga javítsa az értelmezést.",
+    "feladat": "Próbáld ki egy hétköznapi történettel. „Azt hallom, hogy leginkább az bántott, hogy kimaradtál. Jól értem?” Csak ezután kérdezz rá, jól jönne-e ötlet.",
+    "kerdes": {
+      "kerdes": "Honnan tudhatod meg, hogy pontos volt-e a visszatükrözésed?",
+      "valaszok": [
+        "Megszámolod a saját tanácsaidat",
+        "Összehasonlítod egy korábbi vitával",
+        "Lehetőséget adsz a beszélőnek a pontosításra"
+      ],
+      "helyes": 2,
+      "magyarazat": "A másik ember válasza segít ellenőrizni, hogy valóban megértetted-e."
+    }
+  },
+  "L48": {
+    "alap": "Aron A, Norman CC, Aron EN, McKenna C, Heyman RE (2000). Couples' shared participation in novel and arousing activities and experienced relationship quality. Journal of Personality and Social Psychology, 78(2), 273–284.",
+    "kiegeszites": [],
+    "cim": "Külön élményből közös kíváncsiság",
+    "modszer": "Kísérletek és felmérések",
+    "allitas": "Aron és munkatársai közösen végzett újszerű tevékenységek rövid távú hatását is vizsgálták. A kísérleti eredmény egy konkrét közös feladatra vonatkozik. Nem bizonyítja, hogy a külön töltött idő szükségképpen javítja vagy rontja a kapcsolatot.",
+    "eset": "Egyikőtök rendszeres külön estét szeretne, a másik attól tart, hogy így rá maradnak az otthoni feladatok. Valóban csak közelség és szabadság között kell választani?",
+    "ertelmezes": "Két kérdés keveredik. Van-e mindkettőtöknek saját ideje, és méltányos-e a közös feladatok elosztása? A külön program csak akkor jelent hasonló szabadságot, ha közben egyik fél sem válik automatikusan állandó helyettessé.",
+    "feladat": "Tervezzetek egy hetet úgy, hogy mindkettőtöknek legyen választható saját ideje és egy közös pontja. A hét végén azt beszéljétek át, melyik részt éltétek meg valódi választásként.",
+    "kerdes": {
+      "kerdes": "Melyik állítást nem bizonyítja egy közös újdonságot vizsgáló rövid kísérlet?",
+      "valaszok": [
+        "A külön töltött idő minden párnál azonos hatású",
+        "A résztvevők egy adott feladatot végeztek",
+        "A kutatók összehasonlították a vizsgált feltételeket"
+      ],
+      "helyes": 0,
+      "magyarazat": "A közös és a külön végzett program különböző kérdés. A rövid utánkövetésből tartós hatás sem következik."
+    }
+  }
+}

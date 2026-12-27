@@ -67,7 +67,7 @@ python3 forras/build.py        # -v kapcsolóval leckénkénti szószámot is ki
 
 - A tartalmat szakember nem lektorálta. Saját használatra készült. Szélesebb körű megosztás előtt szexuálpszichológus, urológus és nőgyógyász nézze át.
 - Friss forrásból ellenőrzött adatok (2026. december 25.): fogamzásgátlási hibaarányok, a tesztek ablakperiódusai, a HPV-oltás magyar programja, a sürgősségi fogamzásgátló vénykötelessége, a magyar segélyvonalak, a korai magömlés szakmai meghatározása, az érintési preferenciák és a behatolási technikák felmérései, a szülés utáni fájdalom és a szülés utáni fogamzásgátlás adatai, a BDSM-gyakoriság belga felmérése, az LMBT+ önazonosítás nemzetközi felmérése, a nem-monogám kapcsolatok gyakorisága, a szívbetegeknek szóló ajánlás, az első alkalmi együttlétek orgazmusadatai, a szülés utáni újrakezdés időzítése, a gyerekszületés utáni elégedettség, a változókori tünetek és a férfi tesztoszteronhiány gyakorisága, az idősek szexuális életének felmérése, a szakítás utáni szex és a szexuális gyász vizsgálata, a lefagyás gyakorisága, a féltékenység és a kapcsolati minőség összefüggése, a hűtlenség gyakorisága, indítékai és a párterápiás követés.
-- A többi kutatási adat és a hivatkozások bibliográfiai adatai szakirodalmi ismeretre épülnek. Ezeket egyenként nem vetettem össze az eredeti közleményekkel.
+- A 3.0 kiadáshoz a korábbi 186 bibliográfiai tételt cím alapján kerestük vissza. A megnyitott rekordot, a keresőből azonosítható bibliográfiai találatot és az általános háttéroldalt külön jelöljük. Az elérhetőség időben és hálózatonként változhat. Az azonosítás nem jelenti minden idézett szám, évfolyam, oldalszám vagy teljes tanulmány független ellenőrzését. A módszertani megjegyzések nem formális GRADE-minősítések.
 - A praktikák a leckék anyagára és általános szexuálpedagógiai ismeretekre épülnek. Ezeket sem lektorálta szakember. A biztonsági szabályok (síkosító és óvszer összeférhetősége, péniszgyűrű időkorlátja, talpas eszköz, sürgősségi határidők) a leckékkel egyeznek.
 - Az ajánló linkjei (2026. december 26.): a 69 tételből 45 kapott közvetlen linket, ezek 42 különböző címre mutatnak. A címek a december 25–26-i webes keresések találataiból származnak. A 42 címből 41-et meg is nyitottam, és a leírást az oldalon látottakhoz igazítottam. A lekérő szolgáltatás több oldalról néhány napos tárolt másolatot adott. Egy címet nem tudtam megnyitni: Laurie Mintz TEDx-előadását a YouTube-on, a lekérő szolgáltatás korlátja miatt. Egy másik oldal megnyitása hibát adott (Betty Martin háromperces játéka), az ezért keresőlinket kapott.
 - 24 tételnél nem találtam biztos, tartós címet (főleg könyveknél). Ezeknél a „Keresés” gomb a DuckDuckGo keresőt nyitja meg a megfelelő kifejezéssel.
@@ -84,7 +84,21 @@ python3 forras/build.py        # -v kapcsolóval leckénkénti szószámot is ki
 - Praktikák: kedvenc és „kipróbáltam” jelölés, a szűrők, a „Véletlen praktika” gomb görgetése.
 - Ajánló: telepített alkalmazásként megnyitva a külső linkek a telefon böngészőjében nyílnak-e meg.
 
+## A 3.0 tananyagainak karbantartása
+
+A forras/melyites.json tartalmazza a 48 egyedi esetet, a megállapítások értelmezését és az új kvízkérdéseket. A hivatkozások ellenőrzési szintje a forras/forrasjegyzek.json állományban szerepel. A forras/idezetek.json a bekezdések első 52 karakteréhez köti a szövegközi linkeket. Ha ezek a bekezdések változnak, a generátor ellenőrzi a kötéseket, hibánál megőrzi a korábbi kiadást.
+
+A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamattal vagy a python tests/live.py 3.0.0 paranccsal a közzététel után.
+
 ## Változások
+
+**3.0.0 (2026. december 27.)**
+
+- 48 új eset és hozzájuk kapcsolódó gyakorlat, 192 kvízkérdés, 288 ismétlőtétel.
+- 133 szövegközi forráslink, kutatásmódszertani magyarázat és szerkesztői státuszok.
+- Pontosítások többek között a HIV-vizsgálatok, a sürgősségi fogamzásgátlás, a fájdalom és a hormonális kivizsgálás kapcsán.
+- A böngészőteszt az új eseteket, a kvízeket és a válasz mentését is ellenőrzi mindkét motorral.
+
 
 **2.0.0 (2026. december 27.)**
 

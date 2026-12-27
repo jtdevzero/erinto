@@ -23,7 +23,8 @@
     "fogalmak",
     "kapcsolodo",
     "forrasok",
-    "felulvizsgalva"
+    "felulvizsgalva",
+    "melyites"
   ],
   "properties": {
     "id": {
@@ -319,7 +320,9 @@
         "type": "object",
         "additionalProperties": false,
         "required": [
-          "hivatkozas"
+          "hivatkozas",
+          "url",
+          "statusz"
         ],
         "properties": {
           "hivatkozas": {
@@ -327,6 +330,15 @@
           },
           "url": {
             "type": "string"
+          },
+          "statusz": {
+            "type": "string",
+            "enum": [
+              "Bibliográfiai találat",
+              "Megnyitott rekord",
+              "Háttéroldal",
+              "Szakmai útmutató"
+            ]
           }
         }
       }
@@ -335,6 +347,49 @@
       "type": "string",
       "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
       "description": "A tartalom utolsó átnézésének dátuma."
+    },
+    "melyites": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "cim": {
+          "type": "string",
+          "minLength": 5
+        },
+        "modszer": {
+          "type": "string",
+          "minLength": 5
+        },
+        "allitas": {
+          "type": "string",
+          "minLength": 5
+        },
+        "eset": {
+          "type": "string",
+          "minLength": 5
+        },
+        "ertelmezes": {
+          "type": "string",
+          "minLength": 5
+        },
+        "feladat": {
+          "type": "string",
+          "minLength": 5
+        },
+        "alap": {
+          "type": "string",
+          "minLength": 5
+        }
+      },
+      "required": [
+        "cim",
+        "modszer",
+        "allitas",
+        "eset",
+        "ertelmezes",
+        "feladat",
+        "alap"
+      ]
     }
   }
 }
