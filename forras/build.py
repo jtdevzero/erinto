@@ -29,8 +29,9 @@ from abrak import ABRAK  # noqa: E402
 
 NEV = "Érintő"
 JELMONDAT = "Amit a szexről tudni érdemes, forrásokkal"
+import atlasz
 import muhely
-VERZIO = "7.0.0"
+VERZIO = "8.0.0"
 
 # Négy színcsalád: test (zafír), lélek (burgundi), kapcsolat (smaragd), egészség és idő (arany)
 SZIN = {"test": "zafir", "technika": "zafir", "vagy": "burgundi", "melyebb": "burgundi",
@@ -316,7 +317,7 @@ def oldal(cim, torzs, root="", aktiv="", szkriptek=(), body_attr=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#faf7f1">
+<meta name="theme-color" content="#2c0e18">
 <title>{e(teljes)}</title>
 <link rel="manifest" href="{root}manifest.webmanifest">
 <link rel="icon" href="{root}assets/ikon/ikon.svg" type="image/svg+xml">
@@ -331,7 +332,7 @@ def oldal(cim, torzs, root="", aktiv="", szkriptek=(), body_attr=""):
 {LOGO_JEL}
 <div class="kapu-kerdes">
 <h1 id="kapu-cim">Ez a felület felnőtteknek szól</h1>
-<p>Szexuális ismeretterjesztő tartalmat találsz itt, szöveggel és sematikus ábrákkal. Elmúltál 18 éves?</p>
+<p>Szexuális ismeretterjesztő tartalmat találsz itt, érzéki illusztrációkkal és anatómiai rajzokkal. Elmúltál 18 éves?</p>
 <div class="gombsor" style="justify-content:center"><button type="button" class="gomb" data-kapu-igen>Igen, elmúltam</button><button type="button" class="gomb masodlagos" data-kapu-nem>Nem</button></div>
 <p class="apro">A válaszodat csak ez az eszköz jegyzi meg.</p>
 </div>
@@ -495,12 +496,12 @@ def ajanlo_kartya(a):
 
 # ---------------------------------------------------------------- oldalak
 
-def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
+def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek, videok):
     root, szin = "../", SZIN[l["piller"]]
     ik, nev = GYT[l["gyakorlat"]["tipus"]]
     r = ['<div class="olvasosav" aria-hidden="true"><span></span></div>', f'<article class="olvaso p-{szin}">',
          f'<p class="morzsa"><a href="{root}pillerek/{p["id"]}.html">{ikon("vissza")} {p["sorrend"]}. pillér: {e(p["cim"])}</a></p>',
-         f'<h1>{e(l["cim"])}</h1>',
+         f'<div class="nyitany"><img class="kep" src="../assets/art/{l["id"]}.webp" width="300" height="300" alt=""><div><span class="kiadas">{l["id"]} / {"Alaplecke" if int(l["id"][1:])<=48 else "Esetműhely"}</span><h1>{e(l["cim"])}</h1></div></div>',
          f'<div class="lecke-meta"><span class="cimke">{ikon("ora")} {l["perc"]} perc olvasás</span>'
          f'<span class="cimke">{ikon(ik)} {nev} gyakorlat</span>'
          f'<button type="button" class="gomb masodlagos kicsi" id="konyvjelzo" aria-pressed="false">{ikon("jelzo")}<span>Könyvjelző</span></button></div>',
@@ -522,6 +523,7 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
 
     if jeloles:
         hibak.append(f"{l['id']}: elmozdult forráshivatkozás {list(jeloles)}")
+    r.append(atlasz.kepek(l,videok))
     r.append(melyites(l))
     r.append('<section class="kartya ut" id="dontes"></section>')
     r.append('<section id="tevhitek"><h2>Tévhitek</h2>' + "".join(
@@ -579,7 +581,7 @@ def piller_oldal(p, pillerek, L):
     root = "../"
     i = pillerek.index(p)
     r = [f'<div class="olvaso p-{SZIN[p["id"]]}">', f'<p class="morzsa"><a href="{root}index.html">{ikon("vissza")} Kurzus</a></p>',
-         f'<p class="cimke p">{p["sorrend"]}. pillér</p><h1>{e(p["cim"])}</h1><p class="osszefoglalo">{e(p["leiras"])}</p>',
+         f'<img class="kep fejezet" src="../assets/art/P{i}.webp" width="380" height="380" alt=""><p class="cimke p">{p["sorrend"]}. pillér</p><h1>{e(p["cim"])}</h1><p class="osszefoglalo">{e(p["leiras"])}</p>',
          f'<div data-leckek="{",".join(p["leckek"])}"><div class="sav"><span></span></div><p class="sav-szoveg"></p></div>',
          '<ol class="leckelista">' + "".join(leckesor(L[x], root, n) for n, x in enumerate(p["leckek"], start=1)) + "</ol>",
          '<nav class="lepteto" aria-label="Előző és következő pillér">']
@@ -592,12 +594,11 @@ def piller_oldal(p, pillerek, L):
 
 
 def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
-    iv = "".join(f'<ellipse cx="160" cy="160" rx="{70+i*2}" ry="137" transform="rotate({i*5} 160 160)"/>' for i in range(32))
-    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ 7.0  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>'
+    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ 8.0  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>'
          f'<p class="bev">{len(leckek)} lecke saját esettanulmánnyal, {len(tippek)} praktika, {len(eszkozok)} eszköz és {len(programok)} vezetett program. '
          'Haladj a saját tempódban, vagy indulj el egy kérdésből.</p>'
          '<div class="gombsor"><a class="gomb" href="#kurzus">Témát választok</a><a class="gomb masodlagos" href="kereses.html">Keresés</a></div></div>'
-         f'<svg class="rozetta" viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="151" fill="var(--deru)"/><g fill="none" stroke="currentColor" stroke-width="1">{iv}</g><circle cx="160" cy="160" r="16" fill="var(--gold)"/></svg></section>',
+         '<img class="kep portada" src="assets/art/cover.webp" width="1280" height="853" alt=""></section>',
          '<div class="gombsor"><a class="gomb" href="utak.html">Saját tanulási út</a><a class="gomb masodlagos" href="utak.html#par">Páros műhely</a><a class="gomb masodlagos" href="ismetles.html">Ismétlés</a></div>',
          '<div class="kartya" id="folytatom" hidden><span class="cimke">Itt tartottál</span><h3 class="folytatom-cim"></h3>'
          '<div class="gombsor" style="margin-bottom:0"><a class="gomb" href="#">Folytatom</a></div></div>',
@@ -609,7 +610,7 @@ def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
          '<div class="sav"><span></span></div><p class="sav-szoveg"></p></div>', '<div class="racs">']
     for p in pillerek:
         r.append(f'<a class="kartya pillerkartya p-{SZIN[p["id"]]}" href="pillerek/{p["id"]}.html" data-leckek="{",".join(p["leckek"])}">'
-                 f'<span class="szam">{p["sorrend"]:02d}</span><h3>{e(p["cim"])}</h3><p>{e(p["leiras"])}</p>'
+                 f'<img class="kep panel" src="assets/art/P{p["sorrend"]-1}.webp" width="380" height="380" loading="lazy" alt=""><span class="szam">{p["sorrend"]:02d}</span><h3>{e(p["cim"])}</h3><p>{e(p["leiras"])}</p>'
                  '<div class="sav"><span></span></div><span class="sav-szoveg"></span></a>')
     r.append("</div>")
     if tippek or ajanlo:
@@ -823,7 +824,7 @@ def beallitasok_oldal():
 <section class="kartya"><h2>Betűméret</h2><div class="chipek" role="group" aria-label="Betűméret">
 <button type="button" class="chip" data-betu-ertek="kicsi">Kisebb</button><button type="button" class="chip" data-betu-ertek="">Alap</button><button type="button" class="chip" data-betu-ertek="nagy">Nagyobb</button></div></section>
 <section class="kartya"><h2>Diszkrét mód</h2>
-<label class="pipa"><input type="checkbox" id="diszkret"><span>A böngészőfülön csak az „{e(NEV)}” név látszik, a lecke címe nem.</span></label>
+<label class="pipa"><input type="checkbox" id="diszkret"><span>A borítók és az atlasz rajzai rejtve maradnak. A böngészőfülön csak az „{e(NEV)}” név látszik, a lecke címe nem.</span></label>
 <p class="apro">A fejlécben lévő szem ikon bármikor egy semleges, üres jegyzetlapot tesz az oldal elé. A leckék webcíme csak sorszámot tartalmaz.</p></section>
 <section class="kartya"><h2>Adataid</h2><p id="adat-osszesito"></p>
 <p class="apro">Minden adat csak ezen az eszközön, a böngésző tárolójában van. Fiók, szerver és látogatásmérés nincs. Ha törlöd a böngésző adatait, ezek is törlődnek, ezért érdemes időnként fájlba menteni.</p>
@@ -933,6 +934,7 @@ def general():
     muhely.bovit(P,L,kat,tippek,programok)
     leckek = list(L.values())
     ajanlo, ellenorizve = betolt_ajanlo(pillerek)
+    videok = {v["id"]:v for v in ajanlo if v["tipus"]=="video" and v.get("url")}
     for es in eszkozok:
         for x in es.get("leckek", []):
             if x not in L:
@@ -993,7 +995,7 @@ def general():
         ir(f"pillerek/{p['id']}.html", piller_oldal(p, pillerek, L))
     for i, l in enumerate(leckek):
         ir(f"leckek/{l['id']}.html", lecke_oldal(l, P[l["piller"]], leckek[i - 1] if i else None,
-                                               leckek[i + 1] if i + 1 < len(leckek) else None, L, eszkozok, tippek))
+                                               leckek[i + 1] if i + 1 < len(leckek) else None, L, eszkozok, tippek, videok))
     ir("tudastar.html", tudastar_oldal(pillerek, leckek))
     ir("fogalomtar.html", fogalomtar_oldal(fogalmak, L))
     ir("praktikak.html", praktikak_oldal(kat, tippek, L, eszkozok))

@@ -499,3 +499,35 @@ select, input, textarea, button { max-width:100% }
  .agak[data-path] path { stroke-dasharray:320; animation:utvonal .55s ease-out; }
  @keyframes utvonal { from {stroke-dashoffset:320} to {stroke-dashoffset:0} }
 }
+
+/* Érintő 8 – képes kiadás */
+[data-diszkret="1"] .kep,[data-kapu="1"] .kep {display:none!important}
+.kep:is(img) {display:block;max-width:100%;height:auto;object-fit:cover}
+.kiadas {font:700 .75rem/1.6 system-ui;letter-spacing:.13em;color:var(--sapphire)}
+.hos {overflow:hidden;position:relative;isolation:isolate;grid-template-columns:1fr 1fr;
+ background:linear-gradient(115deg,var(--surface),var(--sapphire-bg));box-shadow:0 12px 40px #42132612}
+.portada {width:100%;aspect-ratio:1;object-position:center;border-radius:48% 48% 1rem 1rem;box-shadow:0 0 0 4px var(--surface),0 0 0 5px var(--gold)}
+.panel {width:100%;aspect-ratio:1.55;border-radius:calc(var(--r) * .68);margin-bottom:1rem}
+.pillerkartya {padding:1rem;background:linear-gradient(var(--surface) 50%,var(--sapphire-bg))}
+.nyitany {display:grid;grid-template-columns:32% 1fr;gap:clamp(1rem,3vw,2rem);align-items:center;margin:1.5rem 0}
+.nyitany img,.fejezet {border-radius:50% 50% 1rem 1rem;box-shadow:0 5px 16px #42132622}
+.nyitany h1 {margin:.3em 0;line-height:1.12;text-wrap:balance;overflow-wrap:anywhere}
+.fejezet {float:right;width:30%;margin:0 0 1.2rem 1.3rem}
+[data-diszkret="1"] :is(.hos,.nyitany) {display:block}
+.terkep,.film {margin:1rem 0;padding:1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+.terkep summary {cursor:pointer;font-weight:650}
+.metszet {display:grid;grid-template-columns:55% 1fr;align-items:center;gap:1rem;margin:1rem 0}
+.metszet svg {width:100%;background:radial-gradient(#772741,#260f21);border-radius:1rem}
+.metszet ol {padding-left:1.6rem;overflow-wrap:anywhere}
+.metszet li::marker {font-weight:bold;color:var(--sapphire)}
+.nagyito {width:min(95vw,65rem);max-height:90dvh;color:var(--text);background:var(--surface);border:0;border-radius:1rem}
+.nagyito::backdrop {background:#160811d9}
+.nagyito button {position:sticky;top:0}
+@media(max-width:700px){
+ .hos,.metszet {display:block}
+ .portada {margin-top:1.5rem;aspect-ratio:1.5;border-radius:1rem}
+ .nyitany {display:block}
+ .nyitany img {width:min(100%,19rem);margin:0 auto 1.5rem}
+ .fejezet {float:none;width:65%;margin:1rem auto}
+}
+@media print {.kep {display:none!important}}
