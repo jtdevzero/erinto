@@ -6,12 +6,12 @@ Az „Érintő” munkacím. Egy helyen írható át: `forras/build.py`, `NEV` v
 
 ## Mi van benne
 
-- Kurzus: 8 pillér, 48 lecke, leckénként kulcspontok, tévhitek, gyakori kérdések, gyakorlat, kvíz, szakember-útmutató, fogalmak, források
+- Kurzus: 8 pillér, 48 alaplecke és 56 rövid esetlecke, leckénként kulcspontok, tévhitek, gyakori kérdések, gyakorlat, kvíz, szakember-útmutató, fogalmak, források
 - Tudástár négy füllel: kérdések és tévhitek, praktikák, fogalmak, ajánló
-- Praktikák: 241 rövid, kipróbálható tipp 19 témában, kész mondatokkal és ellenőrzőlistákkal; kedvencek, „kipróbáltam” jelölés, véletlen praktika, napi praktika a kezdőlapon
+- Praktikák: 521 rövid, kipróbálható tipp 27 témában, kész mondatokkal és ellenőrzőlistákkal; kedvencek, „kipróbáltam” jelölés, véletlen praktika, napi praktika a kezdőlapon
 - Ajánló: 69 könyv, videó, podcast, weboldal, alkalmazás és magyar segítő hely, linkkel
 - Kereső minden tartalomban, időzített ismétlés
-- 10 interaktív eszköz és 4 vezetett program
+- 10 interaktív eszköz és 6 vezetett program
 - Segítség oldal a sürgős helyzetekről és a magyar segélyvonalakról
 - Beállítások: betűméret, diszkrét mód, adatok mentése fájlba, visszatöltés, törlés
 - Telefonra telepíthető, az első megnyitás után internet nélkül is működik
@@ -84,13 +84,26 @@ python3 forras/build.py        # -v kapcsolóval leckénkénti szószámot is ki
 - Praktikák: kedvenc és „kipróbáltam” jelölés, a szűrők, a „Véletlen praktika” gomb görgetése.
 - Ajánló: telepített alkalmazásként megnyitva a külső linkek a telefon böngészőjében nyílnak-e meg.
 
+## A 7.0 karbantartása
+
+Az első 48 lecke azonosítói és a korábbi kvízválaszok változatlanok. A forras/esetek.txt és forras/szotar.txt sorai páronként az L49–L104 esetleckékhez tartoznak. Az azonosítók megőrzéséhez tartsd meg a sorok sorrendjét. A forras/muhely.py kapcsolja össze a szerkesztett példákat az alapleckékkel. A hivatkozások az elméleti háttérre vonatkoznak. A párbeszédek gyakorlópéldák.
+
+Az öt önértékelési pontszám külön menthető. A mentett profil a fájlos exportba is bekerül. A páros műhely kódja nyílt, az E1- után a kiválasztott témák sorszáma áll. A kód és a kapott témák nem kerülnek a helyi adatbázisba. A másik fél hozzájárulását az alkalmazás nem tudja igazolni. A megnyitott leckék és programok haladása a megszokott módon mentődik.
+
 ## A 3.0 tananyagainak karbantartása
 
 A forras/melyites.json tartalmazza a 48 egyedi esetet, a megállapítások értelmezését és az új kvízkérdéseket. A hivatkozások ellenőrzési szintje a forras/forrasjegyzek.json állományban szerepel. A forras/idezetek.json a bekezdések első 52 karakteréhez köti a szövegközi linkeket. Ha ezek a bekezdések változnak, a generátor ellenőrzi a kötéseket, hibánál megőrzi a korábbi kiadást.
 
-A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamattal vagy a python tests/live.py 3.0.0 paranccsal a közzététel után.
+A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamattal vagy a python tests/live.py 7.0.0 paranccsal a közzététel után.
 
 ## Változások
+
+**7.0.0 (2026. december 27.)**
+
+- 4.0 – döntési út minden leckénél, hibák szerinti ismétlési sorrend.
+- 5.0 – önértékelés öt területen, tanulási javaslat és térkép.
+- 6.0 – kézi témakód két eszköz között, öt beszélgetőkártya és két új program.
+- 7.0 – 104 lecke, 303 fogalom, 521 praktika. Az 1126 feleletválasztós kérdésből 416 leckekvíz, 606 kétirányú fogalomgyakorlat és 104 esetfelismerés. Külön 152 tévhitkártya érhető el.
 
 **3.0.0 (2026. december 27.)**
 

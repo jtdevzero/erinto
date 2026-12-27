@@ -486,3 +486,16 @@ select, input, textarea, button { max-width:100% }
 .kutataslink:hover { text-decoration:underline }
 #jeloles dt { color:var(--emerald); font-weight:650 }
 #jeloles dd { margin:0 0 .9rem }
+
+.ut { overflow-wrap:anywhere; }
+.ut .gomb { margin:.4rem .4rem .4rem 0; white-space:normal; max-width:100%; }
+.ut .skala { display:flex; align-items:center; justify-content:space-between; gap:.75rem; margin:1rem 0; }
+.skala select,.ut input[type=text],.ut input[placeholder] { color:inherit; background:transparent; border:1px solid currentColor; padding:.7rem; border-radius:.6rem; max-width:100%; }
+.skala meter { width:48%; height:1.6rem; }
+.ut .pipa { padding:.6rem 0; }
+.agak svg { display:block; margin:auto; width:min(100%,26rem); color:var(--p); }
+.agak[data-path=yes] path:first-child,.agak[data-path=retry] path:last-child { stroke:var(--gold); stroke-width:5; }
+@media(prefers-reduced-motion:no-preference) {
+ .agak[data-path] path { stroke-dasharray:320; animation:utvonal .55s ease-out; }
+ @keyframes utvonal { from {stroke-dashoffset:320} to {stroke-dashoffset:0} }
+}

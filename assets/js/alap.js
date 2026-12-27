@@ -62,6 +62,7 @@
       }, ['url', 'cim']),
       beallitasok: alak({ tema: function(x) { return ['auto','vilagos','sotet'].includes(x) ? x : undefined; }, betu: function (x) { return x === 'kicsi' || x === 'nagy' || x === '' ? x : undefined; }, diszkret: logikai }),
       praktikak: alak({ k: terkep(jelzo), p: terkep(jelzo) }),
+      profil: alak({ a: egesz(1,5), b: egesz(1,5), c: egesz(1,5), d: egesz(1,5), e: egesz(1,5) }, ["a","b","c","d","e"]),
       ismetles: terkep(alak({ d: egesz(0, 5), e: nap }, ['d', 'e'])),
       ismCsak: logikai,
       programok: terkep(alak({ f: terkep(jelzo), kezdes: nap }, ['f'])),

@@ -11,5 +11,5 @@ html=get('beallitasok.html')
 print(re.findall(r'Érintő [0-9.]+',html))
 assert 'Érintő '+version in html
 assert 'Test, vágy és kapcsolatok' in get('')
-assert len(json.loads(get('tartalom/tartalom.json'))['leckek'])==48
+assert len(json.loads(get('tartalom/tartalom.json'))['leckek'])==(104 if version.startswith("7.") else 48)
 print('OK',root,version)

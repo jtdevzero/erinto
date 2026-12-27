@@ -7,6 +7,20 @@
   ]
  },
  {
+  "fogalom": "Adagolási rend",
+  "meghatarozas": "A gyógyszer mennyiségére és időzítésére vonatkozó előírás.",
+  "leckek": [
+   "L68"
+  ]
+ },
+ {
+  "fogalom": "Adattakarékosság",
+  "meghatarozas": "Csak az adott célhoz szükséges információ használata.",
+  "leckek": [
+   "L82"
+  ]
+ },
+ {
   "fogalom": "Aerob edzés",
   "meghatarozas": "Tartós, a pulzust megemelő mozgás, például futás, úszás, kerékpározás.",
   "leckek": [
@@ -14,10 +28,73 @@
   ]
  },
  {
+  "fogalom": "Akadálymentesség",
+  "meghatarozas": "A részvételt gátló környezeti vagy kommunikációs akadályok csökkentése.",
+  "leckek": [
+   "L83"
+  ]
+ },
+ {
+  "fogalom": "Aktív hallgatás",
+  "meghatarozas": "Figyelmes követés, amelyben a hallgató ellenőrzi a megértést.",
+  "leckek": [
+   "L62"
+  ]
+ },
+ {
+  "fogalom": "Aktuális beleegyezés",
+  "meghatarozas": "Az adott pillanatban és adott helyzetre szóló szabad igen.",
+  "leckek": [
+   "L61"
+  ]
+ },
+ {
+  "fogalom": "Álnegatív eredmény",
+  "meghatarozas": "Fennálló állapot mellett kapott negatív teszteredmény.",
+  "leckek": [
+   "L67"
+  ]
+ },
+ {
+  "fogalom": "Alternatív magyarázat",
+  "meghatarozas": "Ugyanazzal a megfigyeléssel összeegyeztethető másik értelmezés.",
+  "leckek": [
+   "L93"
+  ]
+ },
+ {
   "fogalom": "Alvási apnoé",
   "meghatarozas": "Alvás közbeni ismétlődő légzéskimaradás, amely rontja az alvás minőségét és a hormontermelést.",
   "leckek": [
    "L06"
+  ]
+ },
+ {
+  "fogalom": "Alvásnapló",
+  "meghatarozas": "Az elalvás, ébredés és pihenés rendszeres feljegyzése.",
+  "leckek": [
+   "L54"
+  ]
+ },
+ {
+  "fogalom": "Ambivalencia",
+  "meghatarozas": "Egymással ellentétes érzések egyidejű jelenléte.",
+  "leckek": [
+   "L90"
+  ]
+ },
+ {
+  "fogalom": "Anamnézis",
+  "meghatarozas": "A korábbi állapotok és panaszok kikérdezéssel feltárt története.",
+  "leckek": [
+   "L72"
+  ]
+ },
+ {
+  "fogalom": "Anatómiai metszet",
+  "meghatarozas": "A test belső viszonyait egy kiválasztott síkban bemutató ábra.",
+  "leckek": [
+   "L49"
   ]
  },
  {
@@ -35,10 +112,45 @@
   ]
  },
  {
+  "fogalom": "Anyagkompatibilitás",
+  "meghatarozas": "Annak tulajdonsága, hogy két anyag együtt használva nem károsítja egymást a megadott feltételek között.",
+  "leckek": [
+   "L78"
+  ]
+ },
+ {
+  "fogalom": "Asszertivitás",
+  "meghatarozas": "Saját igények képviselete mások határainak tiszteletben tartásával.",
+  "leckek": [
+   "L63"
+  ]
+ },
+ {
   "fogalom": "Aszexualitás",
   "meghatarozas": "Szexuális orientáció, amelynél a szexuális vonzalom hiányzik vagy nagyon ritka.",
   "leckek": [
    "L07"
+  ]
+ },
+ {
+  "fogalom": "Átkeretezés",
+  "meghatarozas": "Másik értelmezési lehetőség keresése ugyanahhoz az eseményhez.",
+  "leckek": [
+   "L58"
+  ]
+ },
+ {
+  "fogalom": "Autonómia",
+  "meghatarozas": "A személy saját értékei szerinti cselekvés lehetősége.",
+  "leckek": [
+   "L96"
+  ]
+ },
+ {
+  "fogalom": "Azonosíthatóság",
+  "meghatarozas": "Annak lehetősége, hogy egy adatból valaki felismerhető legyen.",
+  "leckek": [
+   "L102"
   ]
  },
  {
@@ -77,10 +189,80 @@
   ]
  },
  {
+  "fogalom": "Benyomáskeltés",
+  "meghatarozas": "Annak alakítása, milyen képet kapnak rólunk mások.",
+  "leckek": [
+   "L85"
+  ]
+ },
+ {
+  "fogalom": "Betegtájékoztató",
+  "meghatarozas": "A készítmény használatáról és kockázatairól szóló hivatalos leírás.",
+  "leckek": [
+   "L68"
+  ]
+ },
+ {
+  "fogalom": "Betegút",
+  "meghatarozas": "Az ellátás során egymást követő szolgáltatások és találkozások sora.",
+  "leckek": [
+   "L100"
+  ]
+ },
+ {
+  "fogalom": "Bizalmas közlés",
+  "meghatarozas": "Korlátozott körnek szánt személyes információ.",
+  "leckek": [
+   "L57"
+  ]
+ },
+ {
+  "fogalom": "Bocsánatkérés",
+  "meghatarozas": "A sérelem elismerését és megbánását kifejező közlés.",
+  "leckek": [
+   "L104"
+  ]
+ },
+ {
+  "fogalom": "Büntető hallgatás",
+  "meghatarozas": "A kommunikáció megvonásának nyomásgyakorlásként használt formája.",
+  "leckek": [
+   "L63"
+  ]
+ },
+ {
+  "fogalom": "Célhoz kötöttség",
+  "meghatarozas": "Az információ felhasználásának meghatározott célra korlátozása.",
+  "leckek": [
+   "L99"
+  ]
+ },
+ {
+  "fogalom": "Célzott vizsgálat",
+  "meghatarozas": "Konkrét kérdés vagy gyanú tisztázására választott vizsgálat.",
+  "leckek": [
+   "L75"
+  ]
+ },
+ {
+  "fogalom": "Ciklusnap",
+  "meghatarozas": "A menstruáció első napjától számolt sorszám.",
+  "leckek": [
+   "L53"
+  ]
+ },
+ {
   "fogalom": "Cisznemű",
   "meghatarozas": "Olyan ember, akinek a nemi identitása megegyezik a születésekor megállapított nemével.",
   "leckek": [
    "L31"
+  ]
+ },
+ {
+  "fogalom": "Családi minta",
+  "meghatarozas": "A családban megfigyelt és továbbvihető viselkedésmód.",
+  "leckek": [
+   "L84"
   ]
  },
  {
@@ -98,6 +280,13 @@
   ]
  },
  {
+  "fogalom": "Delegálás",
+  "meghatarozas": "Feladat és a hozzá szükséges döntési lehetőség átadása.",
+  "leckek": [
+   "L103"
+  ]
+ },
+ {
   "fogalom": "Demiszexualitás",
   "meghatarozas": "Olyan orientáció, amelynél a szexuális vonzalom csak erős érzelmi kötődés után jelenik meg.",
   "leckek": [
@@ -109,6 +298,13 @@
   "meghatarozas": "Az a képesség, hogy valaki érzelmileg közel marad másokhoz, és közben megőrzi a saját gondolatait és nyugalmát.",
   "leckek": [
    "L48"
+  ]
+ },
+ {
+  "fogalom": "Digitális lábnyom",
+  "meghatarozas": "Az online tevékenység után fennmaradó információk összessége.",
+  "leckek": [
+   "L99"
   ]
  },
  {
@@ -126,10 +322,38 @@
   ]
  },
  {
+  "fogalom": "Döntési szabadság",
+  "meghatarozas": "Lehetőség a választásra megtorlástól való félelem nélkül.",
+  "leckek": [
+   "L61"
+  ]
+ },
+ {
+  "fogalom": "Éberség",
+  "meghatarozas": "A környezet változásaira irányuló készenlét.",
+  "leckek": [
+   "L56"
+  ]
+ },
+ {
+  "fogalom": "Egészségértés",
+  "meghatarozas": "Az egészségi információk megszerzésének, értelmezésének és használatának képessége.",
+  "leckek": [
+   "L100"
+  ]
+ },
+ {
   "fogalom": "Egybeolvadás",
   "meghatarozas": "Olyan kapcsolati állapot, amelyben a felek érzései és döntései annyira összefonódnak, hogy az önálló álláspont fenyegetésnek hat.",
   "leckek": [
    "L48"
+  ]
+ },
+ {
+  "fogalom": "Egyéni variabilitás",
+  "meghatarozas": "Ugyanannak a személynek különböző időpontokban tapasztalt változatossága.",
+  "leckek": [
+   "L53"
   ]
  },
  {
@@ -147,10 +371,45 @@
   ]
  },
  {
+  "fogalom": "Elégedettség",
+  "meghatarozas": "Annak személyes értékelése, hogy az élmény mennyire felel meg az igényeknek.",
+  "leckek": [
+   "L52"
+  ]
+ },
+ {
+  "fogalom": "Elérhetőségi szabály",
+  "meghatarozas": "Előre egyeztetett keret arra, mikor és hogyan kereshető valaki.",
+  "leckek": [
+   "L103"
+  ]
+ },
+ {
   "fogalom": "Elkerülő kötődés",
   "meghatarozas": "Olyan minta, amelyben a túl nagy közelség kényelmetlen, és az ember távolsággal védi az önállóságát.",
   "leckek": [
    "L43"
+  ]
+ },
+ {
+  "fogalom": "Előbújás",
+  "meghatarozas": "Saját orientáció vagy identitás megosztása másokkal.",
+  "leckek": [
+   "L79"
+  ]
+ },
+ {
+  "fogalom": "Eloszlás",
+  "meghatarozas": "Annak leírása, milyen értékek milyen gyakran fordulnak elő.",
+  "leckek": [
+   "L97"
+  ]
+ },
+ {
+  "fogalom": "Elsüllyedt költség",
+  "meghatarozas": "Korábbi ráfordítás, amelyet az aktuális döntés már nem hoz vissza.",
+  "leckek": [
+   "L61"
   ]
  },
  {
@@ -161,10 +420,24 @@
   ]
  },
  {
+  "fogalom": "Empátia",
+  "meghatarozas": "Törekvés a másik tapasztalatának megértésére annak nézőpontjából.",
+  "leckek": [
+   "L95"
+  ]
+ },
+ {
   "fogalom": "Én-üzenet",
   "meghatarozas": "Olyan mondat, amely a saját érzésedről és igényedről szól, és nem a másikat minősíti.",
   "leckek": [
    "L14"
+  ]
+ },
+ {
+  "fogalom": "Ergonómia",
+  "meghatarozas": "Az ember adottságaihoz és igényeihez illeszkedő környezet kialakítása.",
+  "leckek": [
+   "L76"
   ]
  },
  {
@@ -189,10 +462,31 @@
   ]
  },
  {
+  "fogalom": "Értékkülönbség",
+  "meghatarozas": "Eltérés abban, mit tartanak az emberek fontosnak vagy helyesnek.",
+  "leckek": [
+   "L84"
+  ]
+ },
+ {
   "fogalom": "Értő válasz",
   "meghatarozas": "Olyan reakció, amelyből a másik azt érzi, hogy megértették, elfogadták, és törődnek vele.",
   "leckek": [
    "L47"
+  ]
+ },
+ {
+  "fogalom": "Érvényesítés",
+  "meghatarozas": "Annak elismerése, hogy a másik élménye a saját nézőpontjából érthető.",
+  "leckek": [
+   "L92"
+  ]
+ },
+ {
+  "fogalom": "Érzékelési küszöb",
+  "meghatarozas": "A legkisebb ingererősség, amely meghatározott feltételek között észlelhető.",
+  "leckek": [
+   "L73"
   ]
  },
  {
@@ -210,10 +504,45 @@
   ]
  },
  {
+  "fogalom": "Érzelemszabályozás",
+  "meghatarozas": "Az érzelmek lefolyásának és kifejezésének alakítása.",
+  "leckek": [
+   "L91"
+  ]
+ },
+ {
+  "fogalom": "Érzelmi biztonság",
+  "meghatarozas": "Annak megélése, hogy az érzések kifejezése nem jár megszégyenítéssel.",
+  "leckek": [
+   "L63"
+  ]
+ },
+ {
+  "fogalom": "Érzelmi lecsengés",
+  "meghatarozas": "Az intenzív érzelmi állapot fokozatos enyhülése.",
+  "leckek": [
+   "L65"
+  ]
+ },
+ {
+  "fogalom": "Érzelmi támogatás",
+  "meghatarozas": "Figyelemmel és megértéssel nyújtott segítség.",
+  "leckek": [
+   "L101"
+  ]
+ },
+ {
   "fogalom": "Érzelmi viszony",
   "meghatarozas": "Szexuális érintkezés nélküli, titkolt, bensőséges kapcsolat valaki mással.",
   "leckek": [
    "L46"
+  ]
+ },
+ {
+  "fogalom": "Fájdalomnapló",
+  "meghatarozas": "A fájdalom időpontjának, jellegének és körülményeinek feljegyzése.",
+  "leckek": [
+   "L71"
   ]
  },
  {
@@ -228,6 +557,69 @@
   "meghatarozas": "Bőrredő a pénisz alsó oldalán, ahol a fityma a makkhoz kapcsolódik. Az egyik legérzékenyebb pont.",
   "leckek": [
    "L26"
+  ]
+ },
+ {
+  "fogalom": "Feladatmegosztás",
+  "meghatarozas": "A közös munkák elosztása a résztvevők között.",
+  "leckek": [
+   "L87"
+  ]
+ },
+ {
+  "fogalom": "Feladatváltás",
+  "meghatarozas": "A figyelem átirányítása egyik teendőről a másikra.",
+  "leckek": [
+   "L103"
+  ]
+ },
+ {
+  "fogalom": "Feldolgozási idő",
+  "meghatarozas": "Az élmény rendezéséhez és megfogalmazásához szükséges idő.",
+  "leckek": [
+   "L65"
+  ]
+ },
+ {
+  "fogalom": "Felelősségvállalás",
+  "meghatarozas": "Saját döntésünk és következményeinek elismerése.",
+  "leckek": [
+   "L94"
+  ]
+ },
+ {
+  "fogalom": "Feltételes igen",
+  "meghatarozas": "Kizárólag megnevezett feltételek mellett érvényes beleegyezés.",
+  "leckek": [
+   "L55"
+  ]
+ },
+ {
+  "fogalom": "Figyelemmegosztás",
+  "meghatarozas": "Több párhuzamos feladat közötti figyelmi erőforrás-elosztás.",
+  "leckek": [
+   "L51"
+  ]
+ },
+ {
+  "fogalom": "Figyelmi fókusz",
+  "meghatarozas": "Az a részlet, amelyre a figyelem éppen irányul.",
+  "leckek": [
+   "L59"
+  ]
+ },
+ {
+  "fogalom": "Folyamatcél",
+  "meghatarozas": "Az elérni kívánt viselkedésre vagy működésre irányuló cél.",
+  "leckek": [
+   "L52"
+  ]
+ },
+ {
+  "fogalom": "Funkcionális hatás",
+  "meghatarozas": "A panasz következménye a megszokott tevékenységekre.",
+  "leckek": [
+   "L71"
   ]
  },
  {
@@ -249,6 +641,48 @@
   "meghatarozas": "A gát szülés közbeni repedése vagy vágása utáni seb.",
   "leckek": [
    "L38"
+  ]
+ },
+ {
+  "fogalom": "Generációs különbség",
+  "meghatarozas": "Eltérő korszakokban felnőtt csoportok tapasztalatai közötti különbség.",
+  "leckek": [
+   "L89"
+  ]
+ },
+ {
+  "fogalom": "Gondolati terhelés",
+  "meghatarozas": "A figyelmet lefoglaló szellemi feladatok összessége.",
+  "leckek": [
+   "L56"
+  ]
+ },
+ {
+  "fogalom": "Gondolatolvasás",
+  "meghatarozas": "Más belső állapotának biztosra vétele elegendő információ nélkül.",
+  "leckek": [
+   "L93"
+  ]
+ },
+ {
+  "fogalom": "Gyakoriság",
+  "meghatarozas": "Egy esemény előfordulásainak száma adott idő vagy minta keretében.",
+  "leckek": [
+   "L77"
+  ]
+ },
+ {
+  "fogalom": "Gyakorlati támogatás",
+  "meghatarozas": "Konkrét teendő átvállalásával vagy eszköz biztosításával nyújtott segítség.",
+  "leckek": [
+   "L101"
+  ]
+ },
+ {
+  "fogalom": "Gyászreakció",
+  "meghatarozas": "Veszteségre adott testi, érzelmi vagy viselkedéses válasz.",
+  "leckek": [
+   "L90"
   ]
  },
  {
@@ -280,10 +714,45 @@
   ]
  },
  {
+  "fogalom": "Harmadik fél",
+  "meghatarozas": "A közvetlenül egyeztetőkön kívül érintett személy.",
+  "leckek": [
+   "L82"
+  ]
+ },
+ {
+  "fogalom": "Hatóanyag",
+  "meghatarozas": "A gyógyszer kívánt hatásáért felelős összetevő.",
+  "leckek": [
+   "L68"
+  ]
+ },
+ {
+  "fogalom": "Helyadat",
+  "meghatarozas": "Földrajzi tartózkodási helyet leíró információ.",
+  "leckek": [
+   "L102"
+  ]
+ },
+ {
   "fogalom": "Herecsavarodás",
   "meghatarozas": "A here megcsavarodása a saját tengelye körül, amely elzárja a vérellátását. Órákon belül műteni kell.",
   "leckek": [
    "L24"
+  ]
+ },
+ {
+  "fogalom": "Hozzáférési kör",
+  "meghatarozas": "Azon személyek köre, akik egy adott adatot megismerhetnek.",
+  "leckek": [
+   "L99"
+  ]
+ },
+ {
+  "fogalom": "Hozzászokás",
+  "meghatarozas": "Ismételt ingerre adott válasz fokozatos gyengülése.",
+  "leckek": [
+   "L66"
   ]
  },
  {
@@ -315,10 +784,45 @@
   ]
  },
  {
+  "fogalom": "Idősor",
+  "meghatarozas": "Időrendben feljegyzett megfigyelések sorozata.",
+  "leckek": [
+   "L53"
+  ]
+ },
+ {
   "fogalom": "Illesztéses technika",
   "meghatarozas": "A szemben fekvő helyzet változata, amelyben a férfi feljebb csúszik, és a pénisz töve a csiklóra fekszik.",
   "leckek": [
    "L28"
+  ]
+ },
+ {
+  "fogalom": "Ingerterhelés",
+  "meghatarozas": "Az egyszerre vagy egymás után ható ingerek összesített megterhelése.",
+  "leckek": [
+   "L101"
+  ]
+ },
+ {
+  "fogalom": "Intenzitás",
+  "meghatarozas": "Egy érzés vagy inger erőssége.",
+  "leckek": [
+   "L71"
+  ]
+ },
+ {
+  "fogalom": "Internalizáció",
+  "meghatarozas": "Külső szabály vagy érték belsővé válása.",
+  "leckek": [
+   "L58"
+  ]
+ },
+ {
+  "fogalom": "Ismételt mérés",
+  "meghatarozas": "Ugyanazon jellemző újabb meghatározása összehasonlítás céljából.",
+  "leckek": [
+   "L88"
   ]
  },
  {
@@ -333,6 +837,27 @@
   "meghatarozas": "A figyelem szándékos, ítélkezés nélküli ráirányítása arra, ami éppen történik.",
   "leckek": [
    "L11"
+  ]
+ },
+ {
+  "fogalom": "Jelzésképesség",
+  "meghatarozas": "Annak lehetősége, hogy valaki érthetően közölje az aktuális állapotát.",
+  "leckek": [
+   "L81"
+  ]
+ },
+ {
+  "fogalom": "Jóvátétel",
+  "meghatarozas": "Egy okozott kár enyhítésére irányuló konkrét cselekvés.",
+  "leckek": [
+   "L104"
+  ]
+ },
+ {
+  "fogalom": "Kapcsolati helyreállítás",
+  "meghatarozas": "A sérült együttműködés újjáépítésére irányuló folyamat.",
+  "leckek": [
+   "L104"
   ]
  },
  {
@@ -357,10 +882,66 @@
   ]
  },
  {
+  "fogalom": "Kényszerű felfedés",
+  "meghatarozas": "Más személy identitásának nyilvánosságra hozása engedélye nélkül.",
+  "leckek": [
+   "L79"
+  ]
+ },
+ {
+  "fogalom": "Képzeleti tartalom",
+  "meghatarozas": "A gondolatban megjelenő kép vagy történet.",
+  "leckek": [
+   "L57"
+  ]
+ },
+ {
+  "fogalom": "Keresztmetszeti vizsgálat",
+  "meghatarozas": "Egy időpontban vagy rövid időszakban mért jellemzők összevetése.",
+  "leckek": [
+   "L77"
+  ]
+ },
+ {
+  "fogalom": "Kéretlen tanács",
+  "meghatarozas": "Olyan megoldási javaslat, amelyet a hallgató kérés nélkül ad.",
+  "leckek": [
+   "L95"
+  ]
+ },
+ {
+  "fogalom": "Készenlét",
+  "meghatarozas": "A vállalhatóság pillanatnyi testi és lelki megítélése.",
+  "leckek": [
+   "L86"
+  ]
+ },
+ {
+  "fogalom": "Készenléti idő",
+  "meghatarozas": "Az az időszak, amikor valakinek szükség esetén azonnal rendelkezésre kell állnia.",
+  "leckek": [
+   "L96"
+  ]
+ },
+ {
   "fogalom": "Kettős kontroll modell",
   "meghatarozas": "Elmélet, amely szerint a szexuális választ egy serkentő és egy gátló rendszer egyensúlya határozza meg.",
   "leckek": [
    "L08"
+  ]
+ },
+ {
+  "fogalom": "Kezdeményezés",
+  "meghatarozas": "Kapcsolódásra szóló ajánlat, amelyre szabadon lehet válaszolni.",
+  "leckek": [
+   "L64"
+  ]
+ },
+ {
+  "fogalom": "Kiindulási érték",
+  "meghatarozas": "Egy változtatás előtti állapot mérőszáma.",
+  "leckek": [
+   "L98"
   ]
  },
  {
@@ -378,10 +959,24 @@
   ]
  },
  {
+  "fogalom": "Kiszámíthatóság",
+  "meghatarozas": "Annak lehetősége, hogy a következő eseményre előre felkészüljünk.",
+  "leckek": [
+   "L73"
+  ]
+ },
+ {
   "fogalom": "Kiszélesedő talp",
   "meghatarozas": "Az anális eszközök széles alapja, amely megakadályozza, hogy az eszköz teljesen becsússzon.",
   "leckek": [
    "L29"
+  ]
+ },
+ {
+  "fogalom": "Kitettség",
+  "meghatarozas": "Olyan érintkezés, amely során egy hatás elérheti az embert.",
+  "leckek": [
+   "L75"
   ]
  },
  {
@@ -392,6 +987,13 @@
   ]
  },
  {
+  "fogalom": "Kizáró feltétel",
+  "meghatarozas": "Olyan körülmény, amely mellett egy lehetőség nem jön szóba.",
+  "leckek": [
+   "L81"
+  ]
+ },
+ {
   "fogalom": "Kizárólagosság",
   "meghatarozas": "Megállapodás arról, hogy a partnerek mással nem létesítenek szexuális kapcsolatot.",
   "leckek": [
@@ -399,10 +1001,73 @@
   ]
  },
  {
+  "fogalom": "Kockázatfelmérés",
+  "meghatarozas": "A lehetséges károk és körülményeik előzetes áttekintése.",
+  "leckek": [
+   "L81"
+  ]
+ },
+ {
+  "fogalom": "Kohorszhatás",
+  "meghatarozas": "Közös történelmi időszakhoz kötődő tapasztalatok hatása egy csoportra.",
+  "leckek": [
+   "L89"
+  ]
+ },
+ {
+  "fogalom": "Kölcsönösség",
+  "meghatarozas": "Mindkét fél szempontjainak helyet adó működés.",
+  "leckek": [
+   "L64"
+  ]
+ },
+ {
+  "fogalom": "Konfliktusszünet",
+  "meghatarozas": "Egyeztetett megszakítás egy feszült beszélgetésben.",
+  "leckek": [
+   "L91"
+  ]
+ },
+ {
+  "fogalom": "Konkrét kérés",
+  "meghatarozas": "Azonosítható és megválaszolható cselekvésre irányuló kérés.",
+  "leckek": [
+   "L62"
+  ]
+ },
+ {
+  "fogalom": "Kontrollcsoport",
+  "meghatarozas": "Az összehasonlítás alapjául szolgáló vizsgálati csoport.",
+  "leckek": [
+   "L98"
+  ]
+ },
+ {
+  "fogalom": "Kontrollvizsgálat",
+  "meghatarozas": "Egy korábbi vizsgálat vagy kezelés utáni állapotfelmérés.",
+  "leckek": [
+   "L72"
+  ]
+ },
+ {
   "fogalom": "Korai magömlés",
   "meghatarozas": "Tartósan nagyon rövid idő alatt bekövetkező magömlés, amely felett nincs kontroll, és szenvedést okoz.",
   "leckek": [
    "L22"
+  ]
+ },
+ {
+  "fogalom": "Környezeti inger",
+  "meghatarozas": "A környezetből érkező, érzékelhető hatás.",
+  "leckek": [
+   "L56"
+  ]
+ },
+ {
+  "fogalom": "Korreláció",
+  "meghatarozas": "Két változó együttjárásának irányát és erősségét jellemző mutató.",
+  "leckek": [
+   "L98"
   ]
  },
  {
@@ -420,10 +1085,66 @@
   ]
  },
  {
+  "fogalom": "Közeledés és távolodás",
+  "meghatarozas": "Kapcsolati minta, amelyben az egyik fél sürgetése a másik visszahúzódásával fonódik össze.",
+  "leckek": [
+   "L91"
+  ]
+ },
+ {
+  "fogalom": "Közönségváltás",
+  "meghatarozas": "Korábban szűk körnek szánt tartalom új emberekhez kerülése.",
+  "leckek": [
+   "L102"
+  ]
+ },
+ {
+  "fogalom": "Közös döntéshozatal",
+  "meghatarozas": "Az ellátó tudását és a páciens értékeit egyaránt figyelembe vevő választás.",
+  "leckek": [
+   "L100"
+  ]
+ },
+ {
+  "fogalom": "Közös újdonság",
+  "meghatarozas": "A résztvevők számára együtt felfedezett szokatlan élmény.",
+  "leckek": [
+   "L66"
+  ]
+ },
+ {
+  "fogalom": "Kronotípus",
+  "meghatarozas": "A korábbi vagy későbbi napi aktivitáshoz való egyéni hajlam.",
+  "leckek": [
+   "L54"
+  ]
+ },
+ {
   "fogalom": "Kulturális norma",
   "meghatarozas": "Egy közösség kimondott vagy kimondatlan szabálya arról, mi számít elfogadott viselkedésnek.",
   "leckek": [
    "L36"
+  ]
+ },
+ {
+  "fogalom": "Küszöbérték",
+  "meghatarozas": "Előre rögzített döntési határ.",
+  "leckek": [
+   "L70"
+  ]
+ },
+ {
+  "fogalom": "Laboratóriumi referencia-tartomány",
+  "meghatarozas": "Adott módszerrel vizsgált referenciacsoport eredményeiből meghatározott sáv.",
+  "leckek": [
+   "L88"
+  ]
+ },
+ {
+  "fogalom": "Latex",
+  "meghatarozas": "Egyes védőeszközöknél alkalmazott rugalmas gumialapanyag.",
+  "leckek": [
+   "L78"
   ]
  },
  {
@@ -448,10 +1169,108 @@
   ]
  },
  {
+  "fogalom": "Lejárati idő",
+  "meghatarozas": "A gyártó által előírt tárolási feltételekhez kötött felhasználhatósági határ.",
+  "leckek": [
+   "L78"
+  ]
+ },
+ {
+  "fogalom": "Lekötelezettség érzése",
+  "meghatarozas": "Annak megélése, hogy egy szívességet viszonozni kell.",
+  "leckek": [
+   "L85"
+  ]
+ },
+ {
   "fogalom": "Lépcsőzetes segítés modellje",
   "meghatarozas": "Orvosi beszélgetési keret négy fokozattal: engedély a témára, alapinformáció, konkrét javaslat, célzott terápia. Angol betűszóval PLISSIT.",
   "leckek": [
    "L35"
+  ]
+ },
+ {
+  "fogalom": "Lokalizáció",
+  "meghatarozas": "Egy jelenség pontos helyének meghatározása.",
+  "leckek": [
+   "L49"
+  ]
+ },
+ {
+  "fogalom": "Magánszféra",
+  "meghatarozas": "A személyes élet mások hozzáférésétől védett része.",
+  "leckek": [
+   "L89"
+  ]
+ },
+ {
+  "fogalom": "Másolat",
+  "meghatarozas": "Az eredetitől külön is fennmaradó példány.",
+  "leckek": [
+   "L99"
+  ]
+ },
+ {
+  "fogalom": "Medián",
+  "meghatarozas": "A rendezett adatok középső értéke, páros elemszámnál a két középső átlaga.",
+  "leckek": [
+   "L70"
+  ]
+ },
+ {
+  "fogalom": "Médiatudatosság",
+  "meghatarozas": "A közvetített tartalom létrehozásának és céljainak kritikus vizsgálata.",
+  "leckek": [
+   "L60"
+  ]
+ },
+ {
+  "fogalom": "Megerősítési torzítás",
+  "meghatarozas": "A korábbi feltételezést támogató információ előnyben részesítése.",
+  "leckek": [
+   "L93"
+  ]
+ },
+ {
+  "fogalom": "Megerősítéskeresés",
+  "meghatarozas": "Mások visszajelzésének ismételt kérése bizonytalanság csökkentésére.",
+  "leckek": [
+   "L59"
+  ]
+ },
+ {
+  "fogalom": "Megerősítő gesztus",
+  "meghatarozas": "A másik fontosságát kifejező jelzés.",
+  "leckek": [
+   "L64"
+  ]
+ },
+ {
+  "fogalom": "Meghallgatás",
+  "meghatarozas": "Figyelem nyújtása a közlés irányításának átvétele nélkül.",
+  "leckek": [
+   "L92"
+  ]
+ },
+ {
+  "fogalom": "Megszakítás",
+  "meghatarozas": "Folyamatban lévő tevékenység félbeszakadása egy másik esemény miatt.",
+  "leckek": [
+   "L103"
+  ]
+ },
+ {
+  "fogalom": "Méltányosság",
+  "meghatarozas": "A terhek és előnyök körülményekhez igazodó igazságossága.",
+  "leckek": [
+   "L87"
+  ]
+ },
+ {
+  "fogalom": "Mentális teher",
+  "meghatarozas": "A tervezéssel, észben tartással és összehangolással járó terhelés.",
+  "leckek": [
+   "L87"
   ]
  },
  {
@@ -462,10 +1281,73 @@
   ]
  },
  {
+  "fogalom": "Metaadat",
+  "meghatarozas": "Egy fájlt vagy más adatot leíró kiegészítő információ.",
+  "leckek": [
+   "L102"
+  ]
+ },
+ {
+  "fogalom": "Mintavételi hely",
+  "meghatarozas": "Az a testtáj, ahonnan a vizsgált minta származik.",
+  "leckek": [
+   "L67"
+  ]
+ },
+ {
+  "fogalom": "Mintavételi torzítás",
+  "meghatarozas": "A kiválasztás módja miatt kialakuló rendszeres eltérés.",
+  "leckek": [
+   "L69"
+  ]
+ },
+ {
+  "fogalom": "Mozgástartomány",
+  "meghatarozas": "Az a tartomány, amelyben egy ízület elmozdítható.",
+  "leckek": [
+   "L76"
+  ]
+ },
+ {
+  "fogalom": "Napszaki ingadozás",
+  "meghatarozas": "Egy jellemző értékének napon belüli változása.",
+  "leckek": [
+   "L88"
+  ]
+ },
+ {
   "fogalom": "Nemi identitás",
   "meghatarozas": "Az, hogy valaki belül milyen neműnek éli meg magát.",
   "leckek": [
    "L31"
+  ]
+ },
+ {
+  "fogalom": "Nevező",
+  "meghatarozas": "Az arány számításakor alapul vett teljes mennyiség.",
+  "leckek": [
+   "L69"
+  ]
+ },
+ {
+  "fogalom": "Nonverbális jelzés",
+  "meghatarozas": "Szavak nélküli közlés, például mozdulat vagy arckifejezés.",
+  "leckek": [
+   "L74"
+  ]
+ },
+ {
+  "fogalom": "Nyálkahártya",
+  "meghatarozas": "Bizonyos testüregek belső felszínét borító szövetréteg.",
+  "leckek": [
+   "L75"
+  ]
+ },
+ {
+  "fogalom": "Nyitottság",
+  "meghatarozas": "Egy lehetőség mérlegelésére való készség, elköteleződés nélkül.",
+  "leckek": [
+   "L55"
   ]
  },
  {
@@ -476,10 +1358,59 @@
   ]
  },
  {
+  "fogalom": "Okság",
+  "meghatarozas": "Olyan kapcsolat, amelyben egy tényező változást idéz elő egy másikban.",
+  "leckek": [
+   "L77"
+  ]
+ },
+ {
+  "fogalom": "Önbevallás",
+  "meghatarozas": "A résztvevőtől saját magáról származó adat.",
+  "leckek": [
+   "L50"
+  ]
+ },
+ {
+  "fogalom": "Önértékelés",
+  "meghatarozas": "Saját értékünkről alkotott személyes ítélet.",
+  "leckek": [
+   "L59"
+  ]
+ },
+ {
+  "fogalom": "Önigazolás",
+  "meghatarozas": "Saját viselkedésünk elfogadhatóvá tétele önmagunk előtt.",
+  "leckek": [
+   "L94"
+  ]
+ },
+ {
+  "fogalom": "Önkritika",
+  "meghatarozas": "Saját viselkedésünk vagy tulajdonságaink bíráló értékelése.",
+  "leckek": [
+   "L58"
+  ]
+ },
+ {
   "fogalom": "Önmegfigyelés",
   "meghatarozas": "Amikor valaki szex közben kívülről figyeli és értékeli magát, ahelyett hogy az érzetekre figyelne.",
   "leckek": [
    "L04"
+  ]
+ },
+ {
+  "fogalom": "Önmeghatározás",
+  "meghatarozas": "Az egyén saját identitásának megnevezése.",
+  "leckek": [
+   "L79"
+  ]
+ },
+ {
+  "fogalom": "Önrendelkezés",
+  "meghatarozas": "A saját életet érintő döntések feletti rendelkezés.",
+  "leckek": [
+   "L83"
   ]
  },
  {
@@ -511,6 +1442,13 @@
   ]
  },
  {
+  "fogalom": "Percentilis",
+  "meghatarozas": "Az eloszlás olyan pontja, amely alatt az adatok megadott hányada található.",
+  "leckek": [
+   "L50"
+  ]
+ },
+ {
   "fogalom": "Perimenopauza",
   "meghatarozas": "A menopauzát megelőző évek, rendszertelen ciklussal és ingadozó hormonszinttel.",
   "leckek": [
@@ -518,10 +1456,24 @@
   ]
  },
  {
+  "fogalom": "Plátói közelség",
+  "meghatarozas": "Romantikus vagy szexuális elvárás nélküli érzelmi kötődés.",
+  "leckek": [
+   "L80"
+  ]
+ },
+ {
   "fogalom": "Poliamória",
   "meghatarozas": "Több egyidejű szerelmi kapcsolat, minden érintett tudtával.",
   "leckek": [
    "L34"
+  ]
+ },
+ {
+  "fogalom": "Pontosító kérdés",
+  "meghatarozas": "Hiányzó részlet tisztázását szolgáló kérdés.",
+  "leckek": [
+   "L62"
   ]
  },
  {
@@ -539,10 +1491,31 @@
   ]
  },
  {
+  "fogalom": "Preferencia",
+  "meghatarozas": "Valamely lehetőség személyes előnyben részesítése.",
+  "leckek": [
+   "L74"
+  ]
+ },
+ {
   "fogalom": "PrEP",
   "meghatarozas": "A HIV-fertőzés megelőzésére a kockázatos helyzet előtt szedett gyógyszer.",
   "leckek": [
    "L19"
+  ]
+ },
+ {
+  "fogalom": "Prevalencia",
+  "meghatarozas": "Egy állapot előfordulási aránya meghatározott népességben és időben.",
+  "leckek": [
+   "L69"
+  ]
+ },
+ {
+  "fogalom": "Prioritás",
+  "meghatarozas": "A döntésekben előbbre sorolt szempont.",
+  "leckek": [
+   "L94"
   ]
  },
  {
@@ -574,10 +1547,24 @@
   ]
  },
  {
+  "fogalom": "Referenciaérték",
+  "meghatarozas": "Az összehasonlításhoz használt viszonyítási pont.",
+  "leckek": [
+   "L50"
+  ]
+ },
+ {
   "fogalom": "Refrakter idő",
   "meghatarozas": "Magömlés utáni időszak, amikor újabb merevedés és orgazmus átmenetileg nem jön létre.",
   "leckek": [
    "L02"
+  ]
+ },
+ {
+  "fogalom": "Regeneráció",
+  "meghatarozas": "A terhelést követő helyreállás folyamata.",
+  "leckek": [
+   "L54"
   ]
  },
  {
@@ -588,10 +1575,24 @@
   ]
  },
  {
+  "fogalom": "Rítus",
+  "meghatarozas": "Közösen értelmezett, visszatérő jelképes cselekvés.",
+  "leckek": [
+   "L84"
+  ]
+ },
+ {
   "fogalom": "Romantikus orientáció",
   "meghatarozas": "Az, hogy valaki ki iránt érez szerelmi vonzalmat. Eltérhet a szexuális orientációtól.",
   "leckek": [
    "L32"
+  ]
+ },
+ {
+  "fogalom": "Romantikus vonzalom",
+  "meghatarozas": "Romantikus kapcsolódás iránti érdeklődés egy személy felé.",
+  "leckek": [
+   "L80"
   ]
  },
  {
@@ -609,10 +1610,24 @@
   ]
  },
  {
+  "fogalom": "Spektrum",
+  "meghatarozas": "Egymásba is átmenő változatok összessége.",
+  "leckek": [
+   "L80"
+  ]
+ },
+ {
   "fogalom": "Spontán vágy",
   "meghatarozas": "Előzetes inger nélkül megjelenő szexuális vágy.",
   "leckek": [
    "L07"
+  ]
+ },
+ {
+  "fogalom": "Statikus terhelés",
+  "meghatarozas": "Testhelyzet tartós fenntartása közben jelentkező igénybevétel.",
+  "leckek": [
+   "L76"
   ]
  },
  {
@@ -637,10 +1652,52 @@
   ]
  },
  {
+  "fogalom": "Számtani átlag",
+  "meghatarozas": "Az értékek összegének és az értékek számának hányadosa.",
+  "leckek": [
+   "L97"
+  ]
+ },
+ {
+  "fogalom": "Szándék",
+  "meghatarozas": "Egy cselekvésre vonatkozó belső terv.",
+  "leckek": [
+   "L57"
+  ]
+ },
+ {
+  "fogalom": "Szándék és hatás különbsége",
+  "meghatarozas": "Az eltérés aközött, amit valaki el akart érni, és amit a másik megélt.",
+  "leckek": [
+   "L104"
+  ]
+ },
+ {
   "fogalom": "Szégyen",
   "meghatarozas": "Fájdalmas érzés, amely azt sugallja, hogy az ember egészében hibás vagy értéktelen.",
   "leckek": [
    "L10"
+  ]
+ },
+ {
+  "fogalom": "Szélsőérték",
+  "meghatarozas": "Az adatsor legkisebb vagy legnagyobb eleme.",
+  "leckek": [
+   "L70"
+  ]
+ },
+ {
+  "fogalom": "Szerepcsere",
+  "meghatarozas": "A megszokott feladatok vagy nézőpontok ideiglenes felcserélése.",
+  "leckek": [
+   "L66"
+  ]
+ },
+ {
+  "fogalom": "Szerepkonfliktus",
+  "meghatarozas": "Különböző feladatkörök összeegyeztethetetlen elvárásai.",
+  "leckek": [
+   "L96"
   ]
  },
  {
@@ -714,6 +1771,13 @@
   ]
  },
  {
+  "fogalom": "Szórás",
+  "meghatarozas": "Az átlag körüli szóródást az eredeti mértékegységben jelző mutató.",
+  "leckek": [
+   "L97"
+  ]
+ },
+ {
   "fogalom": "Szorongó féltékenység",
   "meghatarozas": "Gyanakvás és rágódás a partner lehetséges hűtlenségén, valós ok nélkül.",
   "leckek": [
@@ -728,10 +1792,45 @@
   ]
  },
  {
+  "fogalom": "Szubjektív élmény",
+  "meghatarozas": "Az, ahogyan valaki belülről megél egy helyzetet.",
+  "leckek": [
+   "L51"
+  ]
+ },
+ {
+  "fogalom": "Szülés utáni kontroll",
+  "meghatarozas": "A szülést követő egészségi állapot orvosi áttekintése.",
+  "leckek": [
+   "L86"
+  ]
+ },
+ {
+  "fogalom": "Szülésélmény",
+  "meghatarozas": "A szülés személyes testi és érzelmi megélése.",
+  "leckek": [
+   "L86"
+  ]
+ },
+ {
+  "fogalom": "Szünetkérés",
+  "meghatarozas": "A folyamat megszakítására vonatkozó jelzés.",
+  "leckek": [
+   "L74"
+  ]
+ },
+ {
   "fogalom": "Szürke-aszexualitás",
   "meghatarozas": "A ritkán, gyengén vagy csak különleges körülmények között megjelenő szexuális vonzalom.",
   "leckek": [
    "L32"
+  ]
+ },
+ {
+  "fogalom": "Szűrővizsgálat",
+  "meghatarozas": "Lehetséges eltérés keresése panaszmentes embereknél.",
+  "leckek": [
+   "L67"
   ]
  },
  {
@@ -749,6 +1848,41 @@
   ]
  },
  {
+  "fogalom": "Taktilis inger",
+  "meghatarozas": "A bőr érintésével közvetített érzéki hatás.",
+  "leckek": [
+   "L73"
+  ]
+ },
+ {
+  "fogalom": "Támogatott döntéshozatal",
+  "meghatarozas": "Segítség a lehetőségek megértéséhez az érintett döntésének megtartásával.",
+  "leckek": [
+   "L83"
+  ]
+ },
+ {
+  "fogalom": "Társas elvárás",
+  "meghatarozas": "Mások által helyesnek tartott viselkedésről alkotott elképzelés.",
+  "leckek": [
+   "L85"
+  ]
+ },
+ {
+  "fogalom": "Társas összehasonlítás",
+  "meghatarozas": "Önmagunk értékelése másokhoz viszonyítva.",
+  "leckek": [
+   "L60"
+  ]
+ },
+ {
+  "fogalom": "Társas támasz",
+  "meghatarozas": "Másoktól elérhető érzelmi vagy gyakorlati segítség.",
+  "leckek": [
+   "L90"
+  ]
+ },
+ {
   "fogalom": "Tartós merevedés",
   "meghatarozas": "Négy óránál tovább fennálló, többnyire fájdalmas merevedés, amely sürgősségi ellátást igényel.",
   "leckek": [
@@ -760,6 +1894,20 @@
   "meghatarozas": "Félelem attól, hogy az együttléten nem tudsz megfelelni a saját vagy a másik elvárásainak.",
   "leckek": [
    "L11"
+  ]
+ },
+ {
+  "fogalom": "Terjedelem",
+  "meghatarozas": "A legnagyobb és a legkisebb megfigyelt érték különbsége.",
+  "leckek": [
+   "L97"
+  ]
+ },
+ {
+  "fogalom": "Testi válasz",
+  "meghatarozas": "Egy ingerhez társuló fizikai változás.",
+  "leckek": [
+   "L51"
   ]
  },
  {
@@ -784,6 +1932,13 @@
   ]
  },
  {
+  "fogalom": "Titoktartás",
+  "meghatarozas": "Bizalmas információ továbbadásának mellőzése.",
+  "leckek": [
+   "L82"
+  ]
+ },
+ {
   "fogalom": "Tolakodó gondolat",
   "meghatarozas": "Akaratlanul visszatérő, kellemetlen gondolat, amely szorongást kelt, és nem vágyat fejez ki.",
   "leckek": [
@@ -798,10 +1953,31 @@
   ]
  },
  {
+  "fogalom": "Traumaérzékeny megközelítés",
+  "meghatarozas": "A biztonságot és az érintett választási lehetőségeit előtérbe helyező támogatás.",
+  "leckek": [
+   "L92"
+  ]
+ },
+ {
+  "fogalom": "Tünet",
+  "meghatarozas": "Az érintett által észlelt panasz.",
+  "leckek": [
+   "L49"
+  ]
+ },
+ {
   "fogalom": "Új kapcsolat lendülete",
   "meghatarozas": "A kapcsolat első hónapjainak felfokozott állapota, amelyben a vágy magától is erős.",
   "leckek": [
    "L37"
+  ]
+ },
+ {
+  "fogalom": "Utánkövetés",
+  "meghatarozas": "Az állapot vagy eredmény későbbi ellenőrzése.",
+  "leckek": [
+   "L72"
   ]
  },
  {
@@ -819,6 +1995,13 @@
   ]
  },
  {
+  "fogalom": "Vágás",
+  "meghatarozas": "Felvételek kiválasztása és új sorrendbe szerkesztése.",
+  "leckek": [
+   "L60"
+  ]
+ },
+ {
   "fogalom": "Vaginizmus",
   "meghatarozas": "A hüvelybemenet körüli izmok akaratlan összehúzódása, amely fájdalmassá vagy lehetetlenné teszi a behatolást.",
   "leckek": [
@@ -830,6 +2013,13 @@
   "meghatarozas": "Az az állapot, amikor a pár két tagja tartósan eltérő gyakorisággal vagy módon kívánja a szexet.",
   "leckek": [
    "L16"
+  ]
+ },
+ {
+  "fogalom": "Választási lehetőség",
+  "meghatarozas": "Olyan ténylegesen elérhető út, amely mellett szabadon lehet dönteni.",
+  "leckek": [
+   "L101"
   ]
  },
  {
@@ -861,6 +2051,13 @@
   ]
  },
  {
+  "fogalom": "Végpont",
+  "meghatarozas": "A vizsgálatban értékelt eredmény.",
+  "leckek": [
+   "L52"
+  ]
+ },
+ {
   "fogalom": "Vérbőség",
   "meghatarozas": "A nemi szervek ereinek megtelése vérrel. Ez okozza a merevedést, a duzzadást és a nedvesedést.",
   "leckek": [
@@ -875,6 +2072,13 @@
   ]
  },
  {
+  "fogalom": "Visszacsatolás",
+  "meghatarozas": "A cselekvés hatásáról a másikhoz visszajutó információ.",
+  "leckek": [
+   "L65"
+  ]
+ },
+ {
   "fogalom": "Visszafordíthatatlan pont",
   "meghatarozas": "Az a pillanat, amely után a magömlés már nem tartható vissza.",
   "leckek": [
@@ -882,10 +2086,38 @@
   ]
  },
  {
+  "fogalom": "Visszatanítás",
+  "meghatarozas": "A kapott tájékoztatás saját szavakkal történő összefoglalása a megértés ellenőrzésére.",
+  "leckek": [
+   "L100"
+  ]
+ },
+ {
+  "fogalom": "Visszatükrözés",
+  "meghatarozas": "A hallott tartalom vagy érzés ellenőrző megfogalmazása saját szavakkal.",
+  "leckek": [
+   "L95"
+  ]
+ },
+ {
+  "fogalom": "Visszavonhatóság",
+  "meghatarozas": "A korábban adott beleegyezés megváltoztatásának lehetősége.",
+  "leckek": [
+   "L55"
+  ]
+ },
+ {
   "fogalom": "Vulva",
   "meghatarozas": "A külső női nemi szerv összefoglaló neve: ajkak, csikló, húgycsőnyílás, hüvelybemenet.",
   "leckek": [
    "L01"
+  ]
+ },
+ {
+  "fogalom": "Zavaró tényező",
+  "meghatarozas": "A vizsgált hatással és eredménnyel is összefüggő, az értelmezést torzító változó.",
+  "leckek": [
+   "L98"
   ]
  }
 ]

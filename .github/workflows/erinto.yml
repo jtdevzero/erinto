@@ -17,5 +17,7 @@ jobs:
       - run: pip install pyyaml jsonschema lxml playwright
       - run: python forras/build.py && git diff --exit-code
       - run: python tests/pages.py && node --test tests/regression.cjs
+      - if: github.event_name == 'pull_request' && github.head_ref == 'codex/erinto-7-0'
+        run: python tests/live.py 3.0.0
       - run: python -m playwright install --with-deps chromium webkit
       - run: python tests/browser.py
