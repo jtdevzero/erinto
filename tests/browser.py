@@ -77,6 +77,26 @@ with sync_playwright() as w:
         p.set_viewport_size({"width":1280,"height":800})
         p.goto(url)
         p.goto(url+'beallitasok.html')
+        p.evaluate("localStorage.setItem('erinto.media.v1','[]')")
+        secret='szilva-felho-mero'
+        p.fill('#kulcs',secret)
+        p.click('#nyitas')
+        p.fill('#lap','Ezt nem mentjük nyílt szövegként.')
+        p.fill('#kulcs',secret)
+        p.fill('#megerosit',secret)
+        p.click('#zaras')
+        p.wait_for_selector('#lap',state='hidden')
+        assert 'Ezt nem mentjük' not in p.evaluate("JSON.stringify(localStorage)")
+        p.fill('#kulcs','rossz-jelszo-000')
+        p.click('#nyitas')
+        p.wait_for_function("document.querySelector('#allapot').textContent.startsWith('Nem sikerült')")
+        assert p.locator('#lap').is_hidden()
+        p.fill('#kulcs',secret)
+        p.click('#nyitas')
+        p.wait_for_selector('#lap')
+        assert p.input_value('#lap')=='Ezt nem mentjük nyílt szövegként.'
+        p.click('#eldob')
+        assert p.input_value('#lap')==''
         p.check('#diszkret')
         p.goto(url+'leckek/L01.html')
         assert not p.locator('.nyitany img').is_visible()
@@ -115,6 +135,8 @@ with sync_playwright() as w:
         q.click('#torles')
         p.wait_for_selector('#kapu',state='visible')
         assert p.evaluate("localStorage.getItem('erinto.v1')") is None
+        for key in ['erinto.media.v1','erinto.privat.v1']:
+            assert p.evaluate('k=>localStorage.getItem(k)',key) is None
         p.click('[data-kapu-igen]')
         print(engine.name, 'Törlés és állapot rendben',flush=True)
         for f in sorted(Path('.').rglob('*.html')):

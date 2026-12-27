@@ -621,7 +621,7 @@ def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
                  f'<a class="kartya p-smaragd" href="ajanlo.html"><span class="cimke p">{ikon("csillag")} {len(ajanlo)} ajánlás</span><h3>Ajánló</h3>'
                  '<p>Könyvek, videók, podcastok, weboldalak és magyar segítő helyek, linkkel.</p></a></div>')
     if eszkozok:
-        r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#260f21,#812a42);color:#fff4ea;border-radius:22px;text-decoration:none" href="eszkozok/labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · 200 páros téma · 30 napos program · Mozgó ábrák</a><div class="gombsor"><a class="gomb masodlagos" href="eszkozok/labor.html#atlasz">3D atlasz</a><a class="gomb masodlagos" href="eszkozok/labor.html#paros">Páros vágyfelmérő</a><a class="gomb masodlagos" href="eszkozok/labor.html#napok">30 nap kettesben</a></div>')
+        r.append('<a class="kartya" style="display:block;padding:1.5rem;background:linear-gradient(115deg,#260f21,#812a42);color:#fff4ea;border-radius:22px;text-decoration:none" href="eszkozok/labor.html"><small style="letter-spacing:.16em;color:#ffcca7">✧　FELFEDEZŐMŰHELY</small><br><strong style="font:1.8rem Georgia;display:block;margin:.5rem 0">A test belülről　→</strong>3D atlasz · 200 páros téma · 30 napos program · Mozgó ábrák</a><div class="gombsor"><a class="gomb masodlagos" href="eszkozok/labor.html#atlasz">3D atlasz</a><a class="gomb masodlagos" href="eszkozok/labor.html#paros">Páros vágyfelmérő</a><a class="gomb masodlagos" href="eszkozok/labor.html#napok">30 nap kettesben</a><a class="gomb masodlagos" href="beallitasok.html#privat">Privát napló</a></div>')
         r.append(f'<div class="szakaszfej"><h2>Eszközök</h2><a href="eszkozok/index.html">Mind a {len(eszkozok)}</a></div><div class="racs harom">'
                  + "".join(eszkozkartya(x, "") for x in eszkozok[:3]) + "</div>")
     if programok:
@@ -828,6 +828,15 @@ def beallitasok_oldal():
 <section class="kartya"><h2>Diszkrét mód</h2>
 <label class="pipa"><input type="checkbox" id="diszkret"><span>A borítók és az atlasz rajzai rejtve maradnak. A böngészőfülön csak az „{e(NEV)}” név látszik, a lecke címe nem.</span></label>
 <p class="apro">A fejlécben lévő szem ikon bármikor egy semleges, üres jegyzetlapot tesz az oldal elé. A leckék webcíme csak sorszámot tartalmaz.</p></section>
+<section id="privat" class="kartya"><h2>Privát napló</h2>
+<p>Ez az egy lap titkosítva marad a böngésződben. A régi közérzetnapló és a leckejegyzetek külön maradnak. A fájlmentés nem tartalmazza ezt a lapot vagy a médiatár válogatását. A teljes törlés mindkettőt eltávolítja.</p>
+<p>Legalább 12 karakteres jelszót használj. Elveszett jelszót nem tudunk pótolni. Lapváltáskor és öt perc tétlenség után a napló mentés nélkül bezárul.</p>
+<label>Jelszó a megnyitáshoz és a mentéshez<input id="kulcs" type="password" autocomplete="off"></label>
+<button id="nyitas" class="gomb">Új lap vagy megnyitás</button>
+<p id="allapot" role="status"></p><div id="szerkeszto" hidden>
+<label>Privát feljegyzés<textarea id="lap" rows="9" maxlength="40000" spellcheck="false" autocomplete="off"></textarea></label>
+<label>Írd be újra a fenti jelszót<input id="megerosit" type="password" autocomplete="off"></label>
+<div class="gombsor"><button id="zaras" class="gomb">Mentés és zárolás</button><button id="eldob" class="gomb masodlagos">Bezárás mentés nélkül</button></div></div></section>
 <section class="kartya"><h2>Adataid</h2><p id="adat-osszesito"></p>
 <p class="apro">Minden adat csak ezen az eszközön, a böngésző tárolójában van. Fiók, szerver és látogatásmérés nincs. Ha törlöd a böngésző adatait, ezek is törlődnek, ezért érdemes időnként fájlba menteni.</p>
 <p class="apro">A jegyzetek és a napló érzékeny adatok: aki ezt az eszközt és böngészőt használja, láthatja őket, és az előzményekben az oldal webcíme is megmarad. Közös eszközön használj privát ablakot, vagy a végén töröld az adatokat.</p>
@@ -841,7 +850,7 @@ def beallitasok_oldal():
 <div class="gombsor"><button type="button" class="gomb masodlagos" id="gyorsitotar">Offline tár frissítése</button></div><p role="status" id="offline-allapot"></p></section>
 <section class="kartya"><h2>Névjegy</h2><p>{e(NEV)} {VERZIO}. Ismeretterjesztő tartalom felnőtteknek. Vizsgálatot, diagnózist és kezelést nem pótol.</p>
 <p class="apro">A tartalmat szakember nem lektorálta. A források a <a href="forrasok.html">Források</a> oldalon találhatók.</p></section></div>"""
-    return oldal("Beállítások", t, "", "beallitasok", ("js/mentes.js", "js/beallitasok.js"))
+    return oldal("Beállítások", t, "", "beallitasok", ("js/mentes.js", "js/beallitasok.js", "js/privat.js"))
 
 
 def menu_oldal():
