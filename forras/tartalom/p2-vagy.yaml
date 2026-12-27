@@ -1,0 +1,509 @@
+piller:
+  id: vagy
+  cim: "Vágy és pszichológia"
+  leiras: "Honnan jön a vágy, mi fékezi, mit kezdj a fantáziákkal, a szégyennel, a teljesítménynyomással és a pornóval."
+
+leckek:
+  - id: L07
+    slug: spontan-es-valaszvagy
+    cim: "Spontán vágy és válaszvágy"
+    osszefoglalo: "A vágy kétféleképpen jelenhet meg: magától, vagy ingerre válaszul. Mindkettő egészséges, és ugyanannál az embernél is változhat az arányuk."
+    kulcspontok:
+      - "A spontán vágy előzmény nélkül tör rád, a válaszvágy az érintés és az izgalom hatására ébred."
+      - "Hosszú kapcsolatban a válaszvágy a gyakoribb működés."
+      - "A szex nem létszükséglet, mint az evés. A vágyat a helyzet vonzereje kelti fel."
+      - "A hajlandóság elég kiindulópont, ha a nyomás hiányzik."
+    szakaszok:
+      - cim: "Kétféle vágy"
+        szoveg: |
+          A filmekben a vágy hirtelen jön, és azonnal cselekvésre késztet. Ez a spontán vágy. Sok ember így működik, főleg egy kapcsolat elején. A másik fajta a válaszvágy: semleges állapotból indulsz, jön egy csók, egy érintés, egy jó beszélgetés, a tested reagál, és a vágy ezután jelenik meg.
+
+          Emily Nagoski szexuálpedagógus becslése szerint a férfiak nagyjából háromnegyede és a nők mintegy hatoda működik főleg spontán vágyból, a nők közel harmada és a férfiak néhány százaléka főleg válaszvágyból, a többiek helyzettől függően mindkettőből. Ezek tapasztalati becslések, pontos felmérés nincs róluk, az irányuk viszont egyezik a kutatásokkal.
+
+          Aki válaszvágyból működik, az gyakran azt hiszi, hogy alacsony a libidója, mert ritkán „jön rá”. Pedig megfelelő helyzetben ugyanúgy élvezi a szexet.
+      - cim: "A vágy nem éhség"
+        szoveg: |
+          Az éhség belső hiányból fakad, és ha nem eszel, belehalsz. A szexuális vágy másként működik. A motivációkutatás szerint a vágyat vonzó inger kelti fel egy olyan helyzetben, amelyet az agy biztonságosnak és ígéretesnek ítél. Szex nélkül senki nem betegszik meg, a hiánya legfeljebb frusztrál.
+
+          Ez megmagyarázza, miért függ a vágy ennyire a körülményektől. Ugyanaz az érintés egy pihent szombat délelőtt izgató, egy vita után vagy mosatlan edények között zavaró. Egy kutatásban a résztvevők 237 különböző okot neveztek meg arra, miért szexelnek, a testi örömtől a közelségen át az unalomig.
+        kiemeles:
+          tipus: tipp
+          szoveg: "Ha a partnered válaszvágyból működik, a „van kedved?” kérdésre gyakran őszinte „nincs” a válasz. Többre mész azzal, ha előbb megteremted a helyzetet, amelyben a kedv megjöhet."
+      - cim: "Mit kezdj ezzel a gyakorlatban"
+        szoveg: |
+          Válaszvágy mellett a kiindulópont a hajlandóság: „most nem kívánom, de nyitott vagyok rá, hogy elkezdjük, és meglátjuk”. Ez csak akkor működik, ha bármikor abba lehet hagyni, és az abbahagyásnak nincs ára.
+
+          A tervezett együttlét ezért jó megoldás. Az előre megbeszélt este időt ad a ráhangolódásra, és leveszi a kezdeményezés terhét.
+
+          A vágy tartós hiánya is lehet teljesen rendben lévő állapot. Az emberek nagyjából 1%-a aszexuális, vagyis nem érez szexuális vonzalmat. Ez orientáció, amely kezelést nem igényel.
+    tevhitek:
+      - tevhit: "Ha szeretném a páromat, magától megkívánnám."
+        teny: "A szeretet és a spontán vágy két külön rendszer. Hosszú kapcsolatban a vágy többnyire ingerre és jó körülményekre válaszul jelenik meg."
+      - tevhit: "A tervezett szex unalmas és romantikátlan."
+        teny: "A kapcsolat elején is tervezett volt: készültél a randira, vártad az estét. A várakozás maga is vágyat kelt."
+    gyik:
+      - k: "Soha nem kívánom meg magamtól. Alacsony a libidóm?"
+        v: "Nem feltétlenül. Ha megfelelő helyzetben, érintés hatására megjön a kedved, és élvezed, akkor válaszvágyból működsz. Alacsony vágyról akkor beszélünk, ha jó körülmények között sem jelenik meg, és ez zavar téged."
+      - k: "Hogyan kezdeményezzek valakinél, aki válaszvágyból működik?"
+        v: "Korábban és lassabban, mint gondolnád. Kezdd a nap folyamán figyelemmel, érintéssel, egy üzenettel. Este olyan közelséget ajánlj fel, amelyből szex is lehet, de nem kötelező: masszázst, közös zuhanyt, összebújást."
+      - k: "Baj, ha úgy megyek bele, hogy még nem kívánom?"
+        v: "Nem baj, ha a saját döntésed, kíváncsi vagy rá, és megállhatsz, amikor akarsz. Baj, ha kötelességből vagy a veszekedés elkerülésére teszed. Az hosszú távon az ellenkezőjét tanítja meg a testednek."
+    gyakorlat:
+      cim: "Mi hozza meg a kedvem?"
+      tipus: reflexio
+      perc: 10
+      lepesek:
+        - "Írd le három olyan alkalom körülményeit, amikor erős vágyat éreztél: hol, mikor, mi történt előtte."
+        - "Írd le három olyanét, amikor a helyzet adott volt, a kedv mégsem jött."
+        - "Keresd meg a közös elemeket mindkét listában."
+        - "Fogalmazd meg egy mondatban, mi kell neked a vágyhoz, és ha van partnered, mondd el neki."
+    kviz:
+      - k: "Mi jellemzi a válaszvágyat?"
+        v: ["Csak a partner kérésére jelenik meg", "Az inger és az izgalom hatására ébred fel", "A vágy hiányát jelenti"]
+        helyes: 1
+        m: "A válaszvágy teljes értékű vágy, csak később érkezik."
+      - k: "Miben különbözik a szexuális vágy az éhségtől?"
+        v: ["A vágyat vonzó inger kelti megfelelő helyzetben, és a hiánya nem veszélyezteti az életet", "A vágy erősebb az éhségnél", "Semmiben, mindkettő belső hiányból fakad"]
+        helyes: 0
+        m: "Ezért függ a vágy ennyire a körülményektől."
+      - k: "Mikor működik jól a hajlandóságra építő kezdés?"
+        v: ["Ha a partner ragaszkodik hozzá", "Ha utána mindig orgazmus következik", "Ha bármikor következmény nélkül abba lehet hagyni"]
+        helyes: 2
+        m: "Nyomás mellett a hajlandóságból kötelesség lesz, az pedig fékezi a vágyat."
+    szakember:
+      mikor:
+        - "A vágy jó körülmények között sem jelenik meg, és ez neked szenvedést okoz."
+        - "A vágy hirtelen tűnt el, vagy testi tünetek kísérik."
+        - "A vágykülönbség tartós feszültséget okoz a kapcsolatban."
+      kihez: "Szexuálpszichológus vagy párterapeuta. Hirtelen változásnál előbb háziorvos."
+    fogalmak:
+      - ["Spontán vágy", "Előzetes inger nélkül megjelenő szexuális vágy."]
+      - ["Hajlandóság", "Nyitottság arra, hogy az együttlét elkezdődjön, akkor is, ha a vágy még nincs jelen."]
+      - ["Aszexualitás", "Szexuális orientáció, amelynél a szexuális vonzalom hiányzik vagy nagyon ritka."]
+    kapcsolodo: [L03, L08, L16]
+    forrasok:
+      - "Basson R (2000). The female sexual response: a different model. Journal of Sex & Marital Therapy, 26(1), 51–65."
+      - "Nagoski E (2015). Come As You Are: The Surprising New Science That Will Transform Your Sex Life. New York: Simon & Schuster."
+      - "Toates F (2009). An integrative theoretical framework for understanding sexual motivation, arousal, and behavior. Journal of Sex Research, 46(2–3), 168–193."
+      - "Meston CM, Buss DM (2007). Why humans have sex. Archives of Sexual Behavior, 36(4), 477–507."
+      - "Bogaert AF (2004). Asexuality: prevalence and associated factors in a national probability sample. Journal of Sex Research, 41(3), 279–287."
+
+  - id: L08
+    slug: gaz-es-fek
+    cim: "Gáz és fék: a kettős kontroll modell"
+    osszefoglalo: "Az agyban két rendszer dolgozik egyszerre: az egyik izgalomba hoz, a másik leállít. A legtöbb vágyprobléma mögött túl sok fék áll."
+    kulcspontok:
+      - "A gáz mindent észrevesz, ami szexuálisan releváns, a fék mindent, ami ok a leállásra."
+      - "Mindkét rendszer érzékenysége emberenként eltér, és nagyjából állandó vonás."
+      - "A fékek levétele többnyire hatásosabb, mint a gáz erősítése."
+      - "A stressz a legtöbb embernél fékez, egy kisebbségnél viszont gázt ad."
+    szakaszok:
+      - cim: "Két pedál"
+        szoveg: |
+          John Bancroft és Erick Janssen a Kinsey Intézetben dolgozta ki a kettős kontroll modellt. Eszerint a szexuális válasz két független rendszer egyensúlyából áll. A serkentő rendszer, vagyis a gáz, folyamatosan figyeli a környezetet, és jelez, ha szexuálisan vonzó dolgot észlel: látványt, érintést, illatot, gondolatot. A gátló rendszer, a fék, azt figyeli, van-e ok leállni.
+
+          A kutatók a féken belül két fajtát különítettek el. Az egyik a kudarctól való félelemre reagál: „mi lesz, ha nem megy”. A másik a következményektől tart: nem kívánt terhesség, fertőzés, lebukás, megszégyenülés.
+
+          Mindkét rendszer érzékenysége személyiségvonás. Van, akinek érzékeny a gázpedálja és gyenge a fékje, van, akinél fordítva. A legtöbb ember a közepén helyezkedik el.
+      - cim: "A fék gyakrabban okoz gondot"
+        szoveg: |
+          Ha kevés a vágy, az első ötlet többnyire a gáz erősítése: új fehérnemű, játékszer, hétvégi szálloda. Ezek keveset érnek, ha közben a fék be van húzva. Nyomott fékkel a gáz csak a motort pörgeti.
+
+          Gyakori fékek: fáradtság, munkahelyi stressz, rendezetlen vita, a testeddel való elégedetlenség, félelem attól, hogy a gyerek benyit, tartás a fájdalomtól vagy a kudarctól, és az az érzés, hogy a szex elvárás.
+
+          Ezért a kérdés, amellyel kezdeni érdemes: mi tartja vissza a vágyat, és abból mit lehet elvenni?
+        kiemeles:
+          tipus: tipp
+          szoveg: "Kérdezd meg a partneredet arról, mi szokta kizökkenteni. A válasz sokszor meglepően hétköznapi: hideg a szoba, nincs bezárva az ajtó, fejben még a holnapi napnál tart."
+      - cim: "Stressz, hangulat, egyéni különbségek"
+        szoveg: |
+          A stressz hatása kétirányú. Egy vizsgálatban a férfiak bő negyede mondta, hogy szorongva csökken a szexuális érdeklődése, nagyjából ötödük viszont azt, hogy nő. Náluk a szex feszültséglevezetés. Ha egy párban az egyik fél az egyik, a másik a másik csoportba tartozik, nehéz időszakban épp ellentétesen reagálnak, és könnyen félreértik egymást.
+
+          Az érzékeny fék nem hiba. Annyit jelent, hogy neked több biztonság, nyugalom és bizalom kell, mielőtt a tested bekapcsol. Ha ezt tudod magadról, a körülményeket lehet alakítani, a saját működésedet nem kell megjavítani.
+    abrak:
+      - cim: "Gáz és fék mérleg"
+        leiras: "Két pedál vagy kétkarú mérleg. Bal oldalon tipikus gázok (érintés, illat, újdonság, bizalom, kívánva lenni), jobb oldalon tipikus fékek (stressz, fáradtság, testkép, félelem, nyomás). Interaktív változatban a felhasználó a saját tételeit húzhatja a két oldalra."
+    tevhitek:
+      - tevhit: "Akinek kevés a vágya, annak több ingerre van szüksége."
+        teny: "Gyakrabban arra van szüksége, hogy kevesebb dolog fékezze. A plusz inger nyomott fék mellett inkább nyomásként hat."
+      - tevhit: "A férfiaknak nincs fékjük."
+        teny: "A férfiak fékrendszere ugyanúgy működik. A kudarctól való félelem a merevedési gondok egyik leggyakoribb oka."
+    gyik:
+      - k: "Honnan tudom, hogy nálam a gáz vagy a fék az erősebb?"
+        v: "Figyeld meg, mi történik stresszes időszakban, és mennyire könnyen zökkensz ki szex közben. Ha egy zaj, egy rossz gondolat vagy egy megjegyzés azonnal leállít, érzékeny a féked. Ha kevés inger is elég az izgalomhoz, érzékeny a gázod."
+      - k: "A partnerem stresszesen is kívánja a szexet, én ilyenkor egyáltalán nem. Ki működik rosszul?"
+        v: "Egyikőtök sem. Ő feszültséglevezetésre használja a szexet, téged a feszültség leállít. Segít, ha ezt kimondjátok, és stresszes időszakban más utat is találtok a közelségre, neki pedig a feszültség levezetésére."
+      - k: "Lehet változtatni a fék érzékenységén?"
+        v: "Az alapérzékenység nagyjából állandó. A fék kiváltó okain viszont lehet változtatni: kevesebb stressz, több bizalom, rendezett viták, jobb viszony a testeddel. A szorongásra épülő fékeket a terápia és a jelenlét gyakorlása is csökkenti."
+    gyakorlat:
+      cim: "Gáz–fék lista"
+      tipus: reflexio
+      perc: 15
+      lepesek:
+        - "Húzz egy függőleges vonalat egy lap közepére. Bal oldalra írd, ami beindít, jobb oldalra, ami leállít."
+        - "Írj mindkét oldalra legalább nyolc tételt. Legyenek konkrétak: helyzet, napszak, mondat, érintés."
+        - "Karikázd be a három legerősebb féket, és mindegyik mellé írj egy dolgot, amivel csökkenthető."
+        - "Ha van partnered, készítse el ő is a sajátját, és cseréljetek."
+    kviz:
+      - k: "Mit figyel a gátló rendszer, vagyis a fék?"
+        v: ["Hogy van-e ok leállni", "Hogy mennyire vonzó a partner", "Hogy mennyi idő telt el az utolsó együttlét óta"]
+        helyes: 0
+        m: "A fék a fenyegetésekre reagál: kudarc, következmények, veszély."
+      - k: "Mit érdemes először megnézni, ha kevés a vágy?"
+        v: ["Milyen új ingerrel lehetne fokozni", "Mennyi a tesztoszteronszint", "Mi fékezi, és abból mi vehető el"]
+        helyes: 2
+        m: "Behúzott fék mellett a több inger keveset ér."
+      - k: "Hogyan hat a szorongás a férfiak szexuális érdeklődésére?"
+        v: ["Mindenkinél csökkenti", "Sokaknál csökkenti, egy kisebbségnél növeli", "Nincs rá hatással"]
+        helyes: 1
+        m: "A vizsgált férfiak bő negyedénél csökkent, nagyjából ötödénél nőtt az érdeklődés."
+    szakember:
+      mikor:
+        - "A fék mögött félelem, fájdalom vagy korábbi rossz élmény áll, amelyet egyedül nem tudsz feloldani."
+        - "A szorongás az élet más területein is erős."
+        - "A stressz levezetésére használt szex kényszeressé vált."
+      kihez: "Pszichológus vagy szexuálpszichológus."
+    fogalmak:
+      - ["Kettős kontroll modell", "Elmélet, amely szerint a szexuális választ egy serkentő és egy gátló rendszer egyensúlya határozza meg."]
+      - ["Serkentő rendszer", "Az agy azon működése, amely a szexuálisan vonzó ingerekre izgalommal válaszol. Köznyelven: gáz."]
+      - ["Gátló rendszer", "Az agy azon működése, amely veszély vagy kockázat észlelésekor leállítja az izgalmat. Köznyelven: fék."]
+    kapcsolodo: [L07, L11, L06]
+    forrasok:
+      - "Bancroft J, Graham CA, Janssen E, Sanders SA (2009). The dual control model: current status and future directions. Journal of Sex Research, 46(2–3), 121–142."
+      - "Bancroft J, Janssen E, Strong D, Carnes L, Vukadinovic Z, Long JS (2003). The relation between mood and sexuality in heterosexual men. Archives of Sexual Behavior, 32(3), 217–230."
+      - "Nagoski E (2015). Come As You Are: The Surprising New Science That Will Transform Your Sex Life. New York: Simon & Schuster."
+
+  - id: L09
+    slug: fantaziak
+    cim: "Fantáziák: mi számít normálisnak"
+    osszefoglalo: "Szinte mindenkinek vannak szexuális fantáziái, és a tartalmuk sokkal változatosabb, mint amit az emberek egymásról feltételeznek. A fantázia nem terv és nem identitás."
+    kulcspontok:
+      - "Egy 1516 fős vizsgálat 55 fantáziája közül mindössze kettő bizonyult statisztikailag ritkának."
+      - "A fantázia és a megvalósítás szándéka két külön dolog."
+      - "Az alávetettségről és az irányításról szóló fantáziák mindkét nemnél gyakoriak."
+      - "Egy fantázia akkor gond, ha szenvedést okoz, vagy beleegyezés nélküli cselekvésre késztet."
+    szakaszok:
+      - cim: "Mit mutatnak a számok"
+        szoveg: |
+          Kanadai kutatók 1516 felnőttet kérdeztek meg 55 különböző fantáziáról. Ritkának, vagyis a válaszadók kevesebb mint 2,3%-ára jellemzőnek csak kettő bizonyult, és mindkettő olyan, amelybe a másik fél nem egyezhet bele. A többi 53 ennél gyakoribb volt. Az alávetettség fantáziájáról a nők 65, a férfiak 53%-a számolt be, az irányításéról a nők 47, a férfiak 60%-a.
+
+          Justin Lehmiller 4175 amerikai felnőtt fantáziáit elemezte, és hét visszatérő témát talált: több partner egyszerre, hatalom és irányítás, újdonság és kaland, tabuk, partnermegosztás és nyitott kapcsolat, szenvedély és romantika, valamint a nemi szerepekkel való játék.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "55 vizsgált fantázia közül csak kettő volt statisztikailag ritka. A kutatók következtetése szerint óvatosan kell bánni a „szokatlan fantázia” címkével (Joyal és mtsai, 2015)."
+      - cim: "A fantázia nem terv"
+        szoveg: |
+          A fantáziában te vagy a rendező. Te döntöd el, mi történik, mikor ér véget, és semmi nem történhet, amit nem akarsz. Ezért izgathat olyasmi is, amit a valóságban soha nem szeretnél átélni. Sokan fantáziálnak például arról, hogy ellenállhatatlanul megkívánják és elragadják őket, miközben a valóságban a kényszer minden formája taszítaná őket. A fantázia azt az élményt adja, hogy ennyire kívánnak, a valódi veszély nélkül.
+
+          Hasonlóan gyakori, hogy valaki a partnerével töltött együttlét közben másra gondol. Egy vizsgálatban a kapcsolatban élő férfiak 98, a nők 80%-a fantáziált az előző két hónapban a partnerén kívül másról. Ez a képzelet működése, a hűségről nem árul el semmit.
+
+          A fantázia a szexuális orientációról sem mond biztosat. Heteroszexuális emberek gyakran fantáziálnak azonos nemű együttlétről, és fordítva.
+      - cim: "Megosztani vagy megtartani"
+        szoveg: |
+          A fantáziád a tiéd, nem kötelező megosztani. Ha megosztod, kezdd egy enyhébbel, semleges helyzetben, és tedd hozzá, mit jelent neked: kíváncsiság, játék, vagy olyasmi, amit ki is próbálnál. Lehmiller adatai szerint akik elmondták a partnerüknek a kedvenc fantáziájukat, többnyire elfogadó reakciót kaptak.
+
+          Ha a partnered oszt meg veled valamit, a kíváncsiság a legjobb válasz. Kérdezd meg, mi vonzza benne. Egy fantázia meghallgatása nem kötelez a megvalósítására.
+
+          A tolakodó, nem kívánt szexuális gondolatok külön kategória. Ezek szorongást keltenek, és a kényszeres zavarok tünetei lehetnek, nem vágyak.
+    tevhitek:
+      - tevhit: "Amiről fantáziálok, azt titokban meg is akarom tenni."
+        teny: "A fantáziák nagy része megmarad fantáziának, és a legtöbben így is szeretnék. A képzeletben az a vonzó, hogy következmények nélkül való."
+      - tevhit: "Ha a partnerem másról fantáziál, nem vagyok neki elég."
+        teny: "A kapcsolatban élők túlnyomó többsége fantáziál másokról. Ez a képzelet működéséből adódik, a kapcsolat minőségével alig függ össze."
+    gyik:
+      - k: "Olyasmi izgat, amit erkölcsileg elítélek. Baj van velem?"
+        v: "A legtöbb esetben nincs. A fantázia nem a valódi értékeidet tükrözi, és nem irányítja a tetteidet. Ha a gondolat szenvedést okoz, kényszeresen visszatér, vagy úgy érzed, cselekedni akarnál valaki akarata ellenére, akkor érdemes szakemberrel beszélni róla."
+      - k: "Elmondjam a páromnak a fantáziáimat?"
+        v: "Akkor érdemes, ha közelebb visz hozzá, vagy szeretnél belőle valamit kipróbálni. Kezdd kicsiben, és figyeld a reakcióját. Ha egy fantázia megbántaná, és nincs is terved vele, megtarthatod magadnak."
+      - k: "Mit tegyek, ha a partnerem fantáziája megijeszt?"
+        v: "Köszönd meg a bizalmat, és kérdezz: mi tetszik benne, szeretné-e megvalósítani, vagy csak elmondani akarta. A legtöbb fantázia mögött egy érzés áll, például a kívánva levés vagy az irányítás átadása, és ahhoz sokféle út vezet."
+    gyakorlat:
+      cim: "Fantázialeltár"
+      tipus: reflexio
+      perc: 15
+      lepesek:
+        - "Írd le magadnak három visszatérő fantáziádat néhány mondatban. Ezt senkinek nem kell megmutatnod."
+        - "Mindegyiknél nevezd meg az érzést, amit ad: hatalom, odaadás, újdonság, kívánva lenni, tiltott dolog."
+        - "Jelöld meg: maradjon fantázia, megosztanám, vagy kipróbálnám."
+        - "Ha van, amit megosztanál, gondold át, mikor és hogyan mondanád el."
+    kviz:
+      - k: "Hány fantázia bizonyult statisztikailag ritkának az 55-ből a Joyal-féle vizsgálatban?"
+        v: ["Kettő", "Tizenöt", "Harminc"]
+        helyes: 0
+        m: "A többi 53 a válaszadók legalább 2,3%-ánál előfordult, sok közülük a többségnél."
+      - k: "Miért izgathat valakit olyan fantázia, amit a valóságban nem akarna?"
+        v: ["Mert titokban mégis akarja", "Mert a fantázia mindig korábbi élményt ismétel", "Mert a fantáziában teljes az irányítása, és nincs valódi kockázat"]
+        helyes: 2
+        m: "A képzeletben a helyzet minden elemét te szabod meg."
+      - k: "Mikor érdemes szakemberhez fordulni egy fantázia miatt?"
+        v: ["Ha szokatlan a tartalma", "Ha szenvedést okoz, vagy beleegyezés nélküli cselekvésre késztet", "Ha a partnered nem osztja"]
+        helyes: 1
+        m: "A tartalom önmagában ritkán számít. A szenvedés és a mások akarata elleni késztetés az, ami segítséget igényel."
+    szakember:
+      mikor:
+        - "A fantázia vagy a gondolat kényszeresen visszatér, és szorongást okoz."
+        - "Késztetést érzel olyan cselekvésre, amelybe a másik nem egyezett vagy nem egyezhet bele."
+        - "Csak egyetlen, szűk forgatókönyvvel tudsz izgalomba jönni, és ez zavar."
+      kihez: "Klinikai szakpszichológus vagy szexuálpszichológus. A beszélgetés titoktartás alatt áll."
+    fogalmak:
+      - ["Szexuális fantázia", "Izgalmat keltő képzeletbeli jelenet vagy gondolat."]
+      - ["Tolakodó gondolat", "Akaratlanul visszatérő, kellemetlen gondolat, amely szorongást kelt, és nem vágyat fejez ki."]
+    kapcsolodo: [L10, L12, L14]
+    forrasok:
+      - "Joyal CC, Cossette A, Lapierre V (2015). What exactly is an unusual sexual fantasy? Journal of Sexual Medicine, 12(2), 328–340."
+      - "Lehmiller JJ (2018). Tell Me What You Want: The Science of Sexual Desire and How It Can Help You Improve Your Sex Life. New York: Da Capo."
+      - "Hicks TV, Leitenberg H (2001). Sexual fantasies about one's partner versus someone else: gender differences in incidence and frequency. Journal of Sex Research, 38(1), 43–50."
+      - "Bivona J, Critelli J (2009). The nature of women's rape fantasies: an analysis of prevalence, frequency, and contents. Journal of Sex Research, 46(1), 33–45."
+
+  - id: L10
+    slug: szegyen-es-neveltetes
+    cim: "Szégyen és neveltetés"
+    osszefoglalo: "Amit gyerekként a szexről hallottál vagy nem hallottál, az felnőttként is alakítja, mit engedsz meg magadnak. A szégyen az egyik legerősebb fék, és megnevezve veszít az erejéből."
+    kulcspontok:
+      - "A bűntudat egy tettről szól, a szégyen rólad mint emberről."
+      - "A szexről alkotott képed forgatókönyvekből áll, amelyeket a családtól, a kortársaktól és a médiából tanultál."
+      - "A hallgatás is üzenet: amiről otthon nem lehetett beszélni, az szégyellnivalónak tűnik."
+      - "A szégyen csökken, ha kimondod valakinek, aki elfogadóan reagál."
+    szakaszok:
+      - cim: "Szégyen és bűntudat"
+        szoveg: |
+          A két érzés hasonlít, de máshova mutat. A bűntudat azt mondja: rosszat tettem. Ez cselekvésre késztet, jóvá lehet tenni. A szégyen azt mondja: rossz vagyok. Ez elrejtőzésre késztet, mert amit rejtegetni kell, az maga az ember. June Tangney kutatásai szerint a bűntudat többnyire hasznos jelzés, a szégyen viszont szorongással, visszahúzódással és védekező dühvel jár együtt.
+
+          A szexualitásban a szégyen fékként működik. Aki szégyelli a testét, az a szex alatt azt figyeli, hogyan néz ki. Aki szégyelli a vágyait, az nem kér. Aki szégyelli, hogy valami nem megy, az nem megy orvoshoz.
+      - cim: "Honnan jönnek a forgatókönyvek"
+        szoveg: |
+          William Simon és John Gagnon szociológusok írták le, hogy a szexuális viselkedést tanult forgatókönyvek irányítják. A kultúra megmondja, ki kezdeményezhet, mi számít szexnek, mi a sorrend és mikor van vége. Ezeket a családban, a kortársak között és a képernyőn sajátítod el, többnyire úgy, hogy senki nem mondja ki őket.
+
+          A hagyományos férfi forgatókönyv szerint mindig készen kell állnod, neked kell kezdeményezned, tudnod kell, mit csinálsz, és a partnered kielégülése a te teljesítményed. A hagyományos női forgatókönyv szerint a nő a kapuőr, aki nem mutathat túl sok vágyat. Mindkettő szűk, és mindkettő szégyent termel, amint valaki kilóg belőle.
+
+          Magyarországon az iskolai felvilágosítás többnyire a biológiára és a veszélyekre szorítkozik. Az örömről, a kommunikációról és a beleegyezésről a legtöbben a pornóból és egymástól tanultak.
+      - cim: "Mit lehet kezdeni vele"
+        szoveg: |
+          Az első lépés a megnevezés. Mondd ki magadnak pontosan, mit szégyellsz, és honnan jön: ki mondta, ki nézett úgy, mikor tanultad meg. A szégyen nagy része egy régi helyzetből származó ítélet, amelyet felnőttként felül lehet vizsgálni.
+
+          A második a pontos információ. Sok szégyen egyszerű tévedésre épül arról, hogy mi számít átlagosnak. A méretük miatt aggódó férfiak többsége például az átlagos tartományba esik.
+
+          A harmadik a megosztás. A szégyen a titokban erősödik, és gyengül, ha elmondod valakinek, aki nem ítél el. Ez lehet a partnered, egy barát vagy egy terapeuta.
+        kiemeles:
+          tipus: tipp
+          szoveg: "Az önkielégítés miatti szégyen az egyik leggyakoribb. Az önkielégítés egészséges, minden életkorban és kapcsolatban is, és nincs olyan gyakorisága, amely önmagában helyes vagy helytelen volna."
+    tevhitek:
+      - tevhit: "Aki sok mindent szeretne az ágyban, azzal valami nincs rendben."
+        teny: "A vágyak változatossága az emberi szexualitás alapvonása. Probléma akkor van, ha valami szenvedést okoz, vagy másnak árt."
+      - tevhit: "Az igazi férfi mindig kész a szexre."
+        teny: "A férfiak vágya ugyanúgy függ a fáradtságtól, a stressztől és a hangulattól. Nemet mondani férfiként is teljesen rendben van."
+    gyik:
+      - k: "Vallásos családban nőttem fel, és máig bűntudatom van szex után. Elmúlik ez?"
+        v: "Csökkenthető. Segít, ha különválasztod, mit hiszel ma felnőttként, és mit tanultál gyerekként. Sokan úgy találják, hogy a hitük megfér egy örömteli szexuális élettel. Ha az érzés erős és tartós, olyan terapeutát érdemes keresni, aki tiszteli a hitedet."
+      - k: "Szégyellem a testem, és emiatt csak sötétben megy. Mit tehetek?"
+        v: "A testkép és a szexuális elégedettség között erős a kapcsolat, főleg azon keresztül, hogy mire figyelsz közben. Gyakorold, hogy a figyelmedet az érzetekre viszed: mit érzel a bőrödön, mit hallasz. A lépcsőzetes szoktatás is működik, például gyertyafénnyel kezdve."
+      - k: "Hogyan beszéljek a gyerekemmel úgy, hogy ne adjam tovább a saját szégyenemet?"
+        v: "Nevezd néven a testrészeket, válaszolj röviden és igazat arra, amit kérdez, és ne büntesd a kíváncsiságot. Sok rövid beszélgetés többet ér, mint egy nagy felvilágosítás."
+    gyakorlat:
+      cim: "A szégyen eredete"
+      tipus: reflexio
+      perc: 15
+      lepesek:
+        - "Írd le, mit mondtak a szexről a szüleid, és mit nem mondtak soha."
+        - "Írj le egy emléket, amikor megszégyenítettek a tested vagy a kíváncsiságod miatt."
+        - "Fogalmazd meg, milyen szabályt vontál le belőle akkor."
+        - "Írd mellé, mit gondolsz erről a szabályról ma, felnőttként."
+    kviz:
+      - k: "Mi a különbség a szégyen és a bűntudat között?"
+        v: ["A bűntudat erősebb érzés", "A bűntudat egy tettre vonatkozik, a szégyen az egész személyre", "Nincs különbség, a két szó ugyanazt jelenti"]
+        helyes: 1
+        m: "A bűntudat jóvátételre késztet, a szégyen rejtőzködésre."
+      - k: "Mik a szexuális forgatókönyvek?"
+        v: ["Tanult minták arról, ki mit tehet, és mi a szex menete", "Velünk született viselkedési programok", "Pornófilmek szövegkönyvei"]
+        helyes: 0
+        m: "A forgatókönyveket a kultúrából sajátítjuk el, ezért változtathatók."
+      - k: "Mi gyengíti leginkább a szégyent?"
+        v: ["Ha nem gondolsz rá", "Ha titokban tartod", "Ha elmondod valakinek, aki elfogadóan reagál"]
+        helyes: 2
+        m: "A titok erősíti a szégyent, az elfogadó reakció gyengíti."
+    szakember:
+      mikor:
+        - "A szégyen megakadályoz abban, hogy intim kapcsolatot alakíts ki."
+        - "Szex után rendszeresen erős bűntudat, undor vagy szomorúság tör rád."
+        - "A szégyen mögött bántalmazás vagy megalázás emléke áll."
+      kihez: "Pszichológus vagy szexuálpszichológus. Traumás háttérnél traumaterápiában jártas szakember."
+    fogalmak:
+      - ["Szexuális forgatókönyv", "Tanult elképzelés arról, hogyan zajlik a szex, ki mit tehet benne, és mi számít helyénvalónak."]
+      - ["Szégyen", "Fájdalmas érzés, amely azt sugallja, hogy az ember egészében hibás vagy értéktelen."]
+      - ["Testkép", "Ahogyan a saját testedet látod és értékeled. Erősen hat a szexuális elégedettségre."]
+    kapcsolodo: [L09, L11, L14]
+    forrasok:
+      - "Tangney JP, Dearing RL (2002). Shame and Guilt. New York: Guilford Press."
+      - "Simon W, Gagnon JH (1986). Sexual scripts: permanence and change. Archives of Sexual Behavior, 15(2), 97–120."
+      - "Woertman L, van den Brink F (2012). Body image and female sexual functioning and behavior: a review. Journal of Sex Research, 49(2–3), 184–211."
+      - "Veale D, Miles S, Bramley S, Muir G, Hodsoll J (2015). Am I normal? A systematic review and construction of nomograms for flaccid and erect penis length and circumference in up to 15 521 men. BJU International, 115(6), 978–986."
+
+  - id: L11
+    slug: teljesitmenyszorongas
+    cim: "Teljesítményszorongás"
+    osszefoglalo: "A szorongás a kudarc jeleire irányítja a figyelmet, ettől romlik a testi válasz, ami igazolja a félelmet. A kör megszakítható, ha a cél a teljesítményről az érzetekre kerül át."
+    kulcspontok:
+      - "A szorongás önmagában kevésbé árt, mint az, hogy mire figyelsz közben."
+      - "Az önmegfigyelés kivesz a helyzetből: nézővé válsz a saját együttlétedben."
+      - "Egy-egy rosszul sikerült alkalom mindenkivel előfordul."
+      - "Az érzéki fókusz gyakorlatsor leveszi a teljesítménykényszert, és újratanítja a figyelmet."
+    szakaszok:
+      - cim: "Hogyan épül fel a kör"
+        szoveg: |
+          Masters és Johnson nevezte el önmegfigyelésnek azt, amikor valaki szex közben kívülről figyeli magát: elég kemény-e, tart-e még, mit gondol a másik. David Barlow később kísérletekkel mutatta meg, mi a különbség. A jól működő emberek figyelme szorongva is az erotikus ingeren marad. A szexuális zavarral élők figyelme a kudarc jeleire és következményeire vált, és ez a figyelemváltás rontja a testi választ.
+
+          A kör így zárul. Egyszer nem sikerült. Legközelebb már figyeled, sikerül-e. A figyelés elvonja a figyelmet az érzetekről, és bekapcsolja a készenléti idegrendszert. A tested gyengébben reagál. Ez megerősíti a félelmet, és a következő alkalomra már szorongva érkezel.
+
+          Nőknél ugyanez a kör az orgazmus, a nedvesedés vagy a test látványa körül forog.
+      - cim: "Mi segít azonnal"
+        szoveg: |
+          Mondd ki. A „kicsit izgulok” mondat leveszi a titkolás terhét, és a legtöbb partner megkönnyebbül tőle, mert addig azt hitte, vele van a baj.
+
+          Vidd vissza a figyelmedet az érzetekre. Amikor észreveszed, hogy értékelsz, válassz egy konkrét érzetet: a másik bőrének hőmérsékletét, a légzését, az illatát. Ez a jelenlét gyakorlása, amelynek hatásosságát szexuális zavarokban több vizsgálat igazolta.
+
+          Vedd le a tétet. Ha a merevedés lankad, folytasd kézzel, szájjal, csókkal. A merevedés jön és megy, és többnyire visszatér, ha nem ez áll a középpontban.
+        kiemeles:
+          tipus: tipp
+          szoveg: "Az elég jó szex modellje szerint a jól működő pároknál az együttlétek egy része átlagos, néhány pedig gyenge. Aki ezt természetesnek veszi, annak egy rossz alkalom után sem indul be a kör."
+      - cim: "Érzéki fókusz"
+        szoveg: |
+          A szexuálterápia legrégebbi és máig használt módszere egy lépcsőzetes érintési gyakorlatsor. Az első hetekben a pár megegyezik, hogy behatolás és orgazmus nem lesz. Felváltva érintik egymást, eleinte a nemi szervek és a mellek kihagyásával. Aki érint, a saját érzeteire figyel: felület, hőmérséklet, nyomás. Nem a másik izgalmát próbálja kiváltani.
+
+          A következő lépcsőkben bekerülnek a nemi szervek, majd a kölcsönös érintés, végül a behatolás, mozgás nélkül, aztán mozgással. Minden szint addig tart, amíg szorongás nélkül megy.
+
+          A gyakorlat azért hat, mert megszünteti azt a helyzetet, amelyben kudarcot lehet vallani. Merevedésre vagy orgazmusra nincs szükség hozzá.
+    tevhitek:
+      - tevhit: "Ha egyszer nem sikerült, valami baj van velem."
+        teny: "Az alkalmi kudarc teljesen hétköznapi: fáradtság, alkohol, stressz, új helyzet. Akkor lesz belőle tartós gond, ha a következő alkalmakra félelemmel készülsz."
+      - tevhit: "A szorongást le kell győzni, mielőtt ágyba bújnál."
+        teny: "A szorongás mellett is lehet jó az együttlét, ha a figyelmed az érzeteken marad. A harc a szorongás ellen ugyanúgy elvonja a figyelmet."
+    gyik:
+      - k: "Új partnerrel nem megy a merevedés, egyedül igen. Mi ez?"
+        v: "Ez nagy valószínűséggel teljesítményszorongás. A tested működik, a helyzet tétje gátolja. Segít a lassabb tempó, a kimondás, és az, ha az első alkalmakon a behatolás nem cél."
+      - k: "Szedjek potencianövelőt szorongás ellen?"
+        v: "Az orvos által felírt készítmény néha segít megtörni a kört, mert néhány sikeres alkalom visszaadja a bizalmat. A szorongást nem szünteti meg, és kizárólag orvosi vizsgálat után, receptre szedhető. Interneten rendelt szer veszélyes lehet."
+      - k: "A partnerem szorong, én mit tehetek?"
+        v: "Ne nyugtatgasd azzal, hogy nem számít, mert azt úgy hallja, hogy mégis téma. Mutasd meg, hogy az együttlét neked merevedés vagy orgazmus nélkül is jó. Javasolj olyan alkalmakat, ahol előre megbeszélitek, hogy nincs cél."
+    gyakorlat:
+      cim: "Érzéki fókusz, első lépcső"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Egyezzetek meg: ma nincs behatolás és nincs orgazmus, a nemi szervek és a mellek kimaradnak."
+        - "Az egyikőtök 15 percig érinti a másikat, és közben a saját tenyere érzeteire figyel."
+        - "Akit érintenek, csak akkor szól, ha valami kellemetlen."
+        - "Cseréljetek. A végén mindketten mondjatok el egy dolgot, amit észrevettetek."
+    kviz:
+      - k: "Mi rontja a testi választ Barlow modellje szerint?"
+        v: ["Maga a szorongás, bármire is figyelsz", "A túl erős vágy", "Hogy a figyelem a kudarc jeleire vált az erotikus ingerekről"]
+        helyes: 2
+        m: "A jól működő embereknél szorongás mellett is megmarad a figyelem az ingeren."
+      - k: "Mi az érzéki fókusz első szakaszának szabálya?"
+        v: ["Nincs behatolás és orgazmus, az érintés a nemi szerveket kihagyja", "A cél a partner minél gyorsabb izgalomba hozása", "A gyakorlat teljes csendben, sötétben zajlik"]
+        helyes: 0
+        m: "A szabály megszünteti azt a helyzetet, amelyben kudarcot lehet vallani."
+      - k: "Mit érdemes tenni, ha együttlét közben lankad a merevedés?"
+        v: ["Azonnal abbahagyni", "Folytatni másféle érintéssel, a figyelmet az érzetekre vinni", "Erősen koncentrálni a merevedésre"]
+        helyes: 1
+        m: "A merevedés természetesen hullámzik, és többnyire visszatér, ha nem ez áll a középpontban."
+    szakember:
+      mikor:
+        - "A szorongás miatt hónapok óta kerülöd az együttlétet vagy az ismerkedést."
+        - "A merevedés vagy az izgalom egyedül sem megy, vagy a reggeli merevedések is elmaradtak."
+        - "A szorongás az élet más területein is erős."
+      kihez: "Szexuálpszichológus. Ha a testi működés egyedül is romlott, előbb urológus vagy nőgyógyász."
+    fogalmak:
+      - ["Teljesítményszorongás", "Félelem attól, hogy az együttléten nem tudsz megfelelni a saját vagy a másik elvárásainak."]
+      - ["Érzéki fókusz", "Lépcsőzetes érintési gyakorlatsor, amely a figyelmet az érzetekre irányítja, és kiiktatja a teljesítménykényszert."]
+      - ["Jelenlét", "A figyelem szándékos, ítélkezés nélküli ráirányítása arra, ami éppen történik."]
+    kapcsolodo: [L04, L08, L21]
+    forrasok:
+      - "Barlow DH (1986). Causes of sexual dysfunction: the role of anxiety and cognitive interference. Journal of Consulting and Clinical Psychology, 54(2), 140–148."
+      - "Masters WH, Johnson VE (1970). Human Sexual Inadequacy. Boston: Little, Brown."
+      - "Weiner L, Avery-Clark C (2017). Sensate Focus in Sex Therapy: The Illustrated Manual. New York: Routledge."
+      - "Metz ME, McCarthy BW (2007). The „Good-Enough Sex” model for couple sexual satisfaction. Sexual and Relationship Therapy, 22(3), 351–362."
+      - "Brotto LA (2018). Better Sex Through Mindfulness. Vancouver: Greystone Books."
+
+  - id: L12
+    slug: porno
+    cim: "Pornó: hatások és tévhitek"
+    osszefoglalo: "A pornó szórakoztatóipari termék, amelyből rossz tananyag lesz. A legtöbb felhasználónak nem okoz gondot, néhányaknál viszont kiszorít fontosabb dolgokat."
+    kulcspontok:
+      - "A pornó megrendezett, vágott előadás, amelyből kimarad a kommunikáció, a védekezés és a valódi női öröm."
+      - "A „pornófüggőség” nem hivatalos diagnózis. A kényszeres szexuális viselkedés zavara az, és ritka."
+      - "A pornóhasználat gyakorisága önmagában nem jelez problémát."
+      - "A merevedési zavarral való kapcsolatról a kutatások nem adnak egységes képet."
+    szakaszok:
+      - cim: "Mit látsz valójában"
+        szoveg: |
+          A pornófilm rendezett jelenet. A szereplőket testalkat alapján válogatják, a felvétel órákig tart, a kész anyag perceit ebből vágják össze, a merevedést sokszor gyógyszer tartja fenn. A pozíciókat a kamera látószöge határozza meg, a szereplők kényelme és öröme mellékes.
+
+          Ami kimarad belőle: a megbeszélés, a rákérdezés, az óvszer, a síkosító, a nevetés, a szünet. Egy tartalomelemzés a legnézettebb videókban a férfi szereplők 78%-ánál, a nőknek viszont csak 18%-ánál talált orgazmust, és a női orgazmust többnyire behatolás váltotta ki, ami a valóságban ritka.
+
+          Aki ebből tanul, az azt tanulja meg, hogy a szex gyors, szótlan, a behatolásról szól, és a nő bármitől elélvez.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A legnézettebb pornóvideók elemzésében a férfiak 78%-ánál, a nők 18%-ánál volt látható orgazmus (Séguin és mtsai, 2018)."
+      - cim: "Függőség vagy szokás"
+        szoveg: |
+          A WHO betegségosztályozása 2019 óta tartalmazza a kényszeres szexuális viselkedés zavarát. A diagnózis feltétele, hogy valaki legalább hat hónapja nem tudja kontrollálni a késztetéseit, a viselkedés az élete középpontjába került, elhanyagolja miatta az egészségét, a munkáját vagy a kapcsolatait, és a káros következmények ellenére folytatja. A gyakoriság önmagában nem számít. A leírás külön kimondja, hogy az erkölcsi rosszallásból fakadó szorongás nem elég a diagnózishoz.
+
+          Ez azért fontos, mert Joshua Grubbs kutatásai szerint azok közül, akik függőnek érzik magukat, sokan nem használnak több pornót az átlagnál. Az érzés abból fakad, hogy a saját értékrendjük szerint helytelen, amit tesznek.
+
+          A merevedési zavarról: egy több ezer fiatal férfit vizsgáló európai kutatás nem talált következetes összefüggést a pornóhasználat gyakorisága és a szexuális zavarok között. Egyéni szinten előfordulhat, hogy valaki egy nagyon szűk ingerhez vagy az erős kézszorításhoz szokik hozzá, és a partnerrel való együttlét ehhez képest kevés.
+      - cim: "Mikor érdemes változtatni"
+        szoveg: |
+          Figyelmeztető jelek: többször megpróbáltad csökkenteni, és nem ment. Rendszeresen fontosabb dolgok helyett nézed. A partnerrel való szex helyett választod. Egyre szélsőségesebb tartalom kell, és ez zavar. Titkolod, és a titok feszültséget okoz.
+
+          Ha szeretnél változtatni, a teljes tiltás helyett kísérletezz. Tarts négy hét szünetet, és figyeld meg, mi változik a vágyadban és a közérzetedben. Önkielégítéskor használd a képzeletedet, lazíts a szorításon, lassíts. Nézd meg, milyen helyzetekben nyúlsz a pornóhoz: unalom, stressz, magány, álmatlanság.
+
+          A közös nézés egy párnak lehet jó közös élmény, ha mindketten akarják. Érdemes ilyenkor olyan forrást választani, ahol a szereplők beleegyezése és fizetése rendezett.
+    tevhitek:
+      - tevhit: "A pornó megmutatja, hogyan kell jól csinálni."
+        teny: "A pornó a kamerának készül. Amit ott látsz, az a valóságban gyakran kényelmetlen, a legtöbb nőnek pedig kevés az orgazmushoz."
+      - tevhit: "A pornó és az önkielégítés elhagyása megemeli a tesztoszteront, és különleges energiát ad."
+        teny: "Erre nincs megbízható bizonyíték. A tartós tesztoszteronszintet az önmegtartóztatás nem növeli. Aki jobban érzi magát szünet alatt, annál többnyire a visszanyert idő és az önkontroll érzése hat."
+    gyik:
+      - k: "Hetente többször nézek pornót. Sok ez?"
+        v: "A gyakoriság önmagában nem mérce. Az számít, hogy kontrollálod-e, kiszorít-e fontosabb dolgokat, és hat-e a partnerrel való szexre. Ha ezek rendben vannak, nincs ok aggodalomra."
+      - k: "A partnerem pornót néz. Megcsalás ez?"
+        v: "Ezt a kapcsolat szabályai döntik el, amelyeket ti alakítotok ki. Sok párnál belefér, másoknál nem. Érdemes vádaskodás nélkül megbeszélni, mit jelent ez neki, és neked mi fáj benne."
+      - k: "Úgy érzem, a pornó miatt nem megy partnerrel. Mit tegyek?"
+        v: "Tarts néhány hét szünetet, és önkielégítéskor is hagyd el. Közben lassíts, használd a fantáziádat, és próbálj ki gyengédebb érintést. Ha hat hét alatt nincs javulás, urológus és szexuálpszichológus tud továbblépni veled."
+    gyakorlat:
+      cim: "Négy hét megfigyelés"
+      tipus: egyeni
+      perc: 3
+      lepesek:
+        - "Egy hétig csak jegyezd fel, mikor és milyen állapotban nézel pornót: fáradtan, unottan, feszülten, izgatottan."
+        - "Nézd meg a mintát: melyik helyzet a leggyakoribb?"
+        - "A következő három hétben a leggyakoribb helyzetben próbálj ki mást: mozgást, zuhanyt, alvást, önkielégítést képernyő nélkül."
+        - "A végén írd le, mi változott a vágyadban és a közérzetedben."
+    kviz:
+      - k: "Mi a feltétele a kényszeres szexuális viselkedés zavara diagnózisának?"
+        v: ["Napi pornóhasználat", "Tartós kontrollvesztés, amely kárt okoz az élet fontos területein", "Erkölcsi bűntudat a pornó miatt"]
+        helyes: 1
+        m: "A gyakoriság és az erkölcsi rosszallás önmagában nem elég hozzá."
+      - k: "A legnézettebb videókban a női szereplők mekkora részénél volt látható orgazmus?"
+        v: ["Kb. 18%", "Kb. 50%", "Kb. 80%"]
+        helyes: 0
+        m: "18%, szemben a férfi szereplők 78%-ával."
+      - k: "Melyik figyelmeztető jel?"
+        v: ["Hetente többször nézel pornót", "Néha a partnereddel együtt nézed", "Többször próbáltad csökkenteni, és nem sikerült"]
+        helyes: 2
+        m: "A kontroll elvesztése számít, a gyakoriság nem."
+    szakember:
+      mikor:
+        - "Többször próbáltad csökkenteni vagy abbahagyni, sikertelenül."
+        - "A használat miatt elhanyagolod a munkád, az alvásod vagy a kapcsolataid."
+        - "A tartalom, amit keresel, téged is megijeszt, vagy törvénybe ütközik."
+      kihez: "Klinikai szakpszichológus vagy szexuálpszichológus."
+    fogalmak:
+      - ["Kényszeres szexuális viselkedés zavara", "A WHO osztályozásában szereplő állapot, amelyben valaki tartósan nem tudja kontrollálni szexuális késztetéseit, és ez kárt okoz az életében."]
+      - ["Erkölcsi ellentmondás", "Az a helyzet, amikor valaki a saját értékrendjével ellentétesen cselekszik. Ez akkor is okozhat függőségérzést, ha a viselkedés mennyisége átlagos."]
+    kapcsolodo: [L09, L10, L21]
+    forrasok:
+      - "Séguin LJ, Rodrigue C, Lavigne J (2018). Consuming ecstasy: representations of male and female orgasm in mainstream pornography. Journal of Sex Research, 55(3), 348–356."
+      - "Grubbs JB, Perry SL, Wilt JA, Reid RC (2019). Pornography problems due to moral incongruence: an integrative model with a systematic review and meta-analysis. Archives of Sexual Behavior, 48(2), 397–415."
+      - "Landripet I, Štulhofer A (2015). Is pornography use associated with sexual difficulties and dysfunctions among younger heterosexual men? Journal of Sexual Medicine, 12(5), 1136–1139."
+      - "World Health Organization (2019). ICD-11: 6C72 Compulsive sexual behaviour disorder. | https://icd.who.int/"

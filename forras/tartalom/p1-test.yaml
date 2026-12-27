@@ -1,0 +1,521 @@
+piller:
+  id: test
+  cim: "Test és élettan"
+  leiras: "Hogyan épül fel a női és a férfi nemi szerv, mi történik a testben izgalom és orgazmus közben, és mi hat rá a hormonoktól az alvásig."
+
+leckek:
+  - id: L01
+    slug: noi-anatomia
+    cim: "Női anatómia: vulva, csikló, hüvely"
+    osszefoglalo: "A külső nemi szerv neve vulva, a hüvely csak a belső járat. A csikló nagy része a testben van, és a legtöbb nőnél ez az öröm fő forrása."
+    kulcspontok:
+      - "A vulva a külső rész, a hüvely a belső járat. A kettőt a köznyelv összemossa."
+      - "A csikló a belső részeivel együtt 9–11 cm hosszú merevedő szerv."
+      - "A nők többségének csiklóingerlés kell az orgazmushoz, a behatolás önmagában ritkán elég."
+      - "A nedvesség mennyisége rosszul jelzi a vágyat."
+    szakaszok:
+      - cim: "Vulva és hüvely: két külön dolog"
+        szoveg: |
+          A külső nemi szerv neve vulva. Ide tartozik a szeméremdomb, a nagyajkak, a kisajkak, a csikló látható része, a húgycsőnyílás és a hüvelybemenet. A hüvely a belső, izmos falú járat, amely a méhnyakig vezet. Nyugalomban nagyjából 7–10 cm hosszú, a falai összesimulnak. Izgalomkor megnyúlik, a belső része pedig kitágul.
+
+          A kisajkak mérete, színe és formája emberenként nagyon eltér. A nagyajkak közül kilógó vagy aszimmetrikus kisajak ugyanolyan egészséges, mint bármelyik másik forma. Amit a pornóban látsz, az válogatás, sokszor műtét eredménye.
+      - cim: "A csikló nagy része nem látszik"
+        szoveg: |
+          Kívülről csak a csikló makkja látható, a fitymája alatt. Belül folytatódik: van teste, két szára, amelyek a medencecsont mentén futnak, és két duzzadóteste a hüvelybemenet két oldalán. Az egész szerv 9–11 cm hosszú, merevedő szövetből áll, és ugyanabból a magzati szövetből fejlődik, mint a pénisz. A makkot ellátó idegben egy 2023-as szövettani vizsgálat több mint tízezer idegrostot számolt.
+
+          Ebből következik, hogy a behatolás a legtöbb nőnek kevés az orgazmushoz. A sokat emlegetett G-pont sem külön szerv. Az elülső hüvelyfalon keresztül a csikló belső részei, a húgycső és a körülötte lévő mirigyszövet együtt ingerelhető, ez adja az érzékeny területet.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Egy 1055 fős amerikai reprezentatív felmérésben a nők 18,4%-a mondta, hogy a behatolás önmagában elég az orgazmusához. 36,6%-nak ehhez csiklóingerlés kell, további 36% szerint az orgazmus jobb vele (Herbenick, 2018)."
+      - cim: "Nedvesedés, szűzhártya, tisztálkodás"
+        szoveg: |
+          Izgalomkor a hüvelyfal ereiből folyadék szűrődik át, ez a nedvesedés. A mennyisége függ a ciklustól, az életkortól, a gyógyszerektől és a stressztől, ezért rosszul jelzi a vágyat. Lehet valaki nedves vágy nélkül, és száraz erős vágy mellett. A síkosító használata ezért nem kudarc, hanem eszköz.
+
+          A szűzhártya rugalmas nyálkahártya-perem a hüvelybemenetnél, a legtöbb embernél eleve nyitott. Az első behatolásnál sokaknál nincs vérzés, és a „szüzesség” belőle nem állapítható meg.
+
+          A hüvely öntisztító. Savas közege (pH 3,8–4,5) és a tejsavbaktériumok védik a fertőzésektől. A belső mosás és az illatosított termékek ezt az egyensúlyt borítják fel. Kívül elég a víz vagy egy kímélő lemosó.
+    abrak:
+      - cim: "A vulva részei"
+        leiras: "Sematikus elölnézet feliratokkal: szeméremdomb, nagyajkak, kisajkak, csiklófityma, csiklómakk, húgycsőnyílás, hüvelybemenet, gát. Érdemes három-négy eltérő formát egymás mellett mutatni, hogy a változatosság látsszon."
+      - cim: "A csikló teljes szerkezete"
+        leiras: "Félig átlátszó medence-sziluettben a csikló egésze: makk, test, két szár, két duzzadótest a hüvelybemenet két oldalán. Mellette méretarány (9–11 cm)."
+    tevhitek:
+      - tevhit: "A hüvelyi orgazmus az érettebb, igazi orgazmus."
+        teny: "Ez Freud 1905-ös elképzelése, amelyet az anatómia nem igazol. A behatolás közbeni orgazmus is nagyrészt a csikló belső részeinek ingerléséből ered."
+      - tevhit: "A sok szextől kitágul a hüvely."
+        teny: "A hüvely izmos, rugalmas szerv, együttlét után visszaáll. Tartós változást a szülés és az életkor okozhat a medencefenék izmaiban, a partnerek száma nem."
+    gyik:
+      - k: "Normális, ha a kisajkak kilógnak vagy nem egyformák?"
+        v: "Igen. A kisajkak hossza néhány millimétertől több centiméterig terjed, és a két oldal ritkán egyforma. Orvoshoz akkor érdemes menni, ha fájdalmat, dörzsölődést vagy hirtelen változást tapasztalsz."
+      - k: "Miért nem megy el a partnerem behatolástól?"
+        v: "Mert a nők többségének ehhez közvetlen csiklóingerlés kell. Segít a kéz, az orális szex, egy vibrátor, vagy olyan pozíció, amelyben a csikló is ingert kap. Ez anatómiai adottság, és semmit nem mond a vonzalomról vagy az ügyességedről."
+      - k: "Baj, ha vágy mellett is kevés a nedvesség?"
+        v: "Nem. Gyakori ok a ciklus adott szakasza, a hormonális fogamzásgátló, az antihisztamin, a szoptatás és a változókor. A síkosító megoldja. Ha a szárazság tartós és fájdalommal jár, nőgyógyász tud segíteni."
+    gyakorlat:
+      cim: "Térképezés"
+      tipus: paros
+      perc: 15
+      lepesek:
+        - "Nézzétek meg együtt a vulva ábráját, és nevezzétek meg hangosan a részeket."
+        - "A partnered mutassa meg a saját testén vagy az ábrán, hol esik jól az érintés, és hol túl érzékeny."
+        - "Kérdezz rá három dologra: mekkora nyomás, milyen tempó, körkörös vagy egyenes mozdulat."
+        - "Írjatok fel két dolgot, amit eddig nem tudtál."
+    kviz:
+      - k: "Milyen hosszú a csikló a belső részeivel együtt?"
+        v: ["1–2 cm", "9–11 cm", "Kb. 20 cm"]
+        helyes: 1
+        m: "A látható makk csak a csúcsa. A test, a két szár és a két duzzadótest a testben fut."
+      - k: "Mit jelez megbízhatóan a hüvely nedvessége?"
+        v: ["Hogy a nő kívánja a szexet", "Hogy közel az orgazmus", "Önmagában egyiket sem"]
+        helyes: 2
+        m: "A nedvesedés testi reakció, amelyet a ciklus, a gyógyszerek és a stressz is alakít. A vágyról kérdezni kell."
+      - k: "A nők mekkora részének elég a behatolás az orgazmushoz egy amerikai reprezentatív felmérés szerint?"
+        v: ["Kb. 18%", "Kb. 50%", "Kb. 80%"]
+        helyes: 0
+        m: "18,4%. A többségnek csiklóingerlés kell hozzá, vagy azzal jobb."
+    szakember:
+      mikor:
+        - "Tartós viszketés, égő érzés, szokatlan szagú vagy színű folyás."
+        - "Fájdalom behatoláskor vagy utána."
+        - "Csomó, seb, szemölcs vagy színváltozás a vulván."
+      kihez: "Nőgyógyász. Fertőzés gyanújánál bőr- és nemigyógyász is."
+    fogalmak:
+      - ["Vulva", "A külső női nemi szerv összefoglaló neve: ajkak, csikló, húgycsőnyílás, hüvelybemenet."]
+      - ["Csikló", "Merevedő szövetből álló szerv, amelynek egyetlen ismert feladata az öröm. Nagy része a testben van."]
+      - ["Szűzhártya", "Rugalmas nyálkahártya-perem a hüvelybemenetnél. Alakja változatos, a szexuális múltról nem árul el semmit."]
+    kapcsolodo: [L03, L04, L23]
+    forrasok:
+      - "O'Connell HE, Sanjeevan KV, Hutson JM (2005). Anatomy of the clitoris. Journal of Urology, 174(4), 1189–1195."
+      - "Herbenick D, Fu TC, Arter J, Sanders SA, Dodge B (2018). Women's experiences with genital touching, sexual pleasure, and orgasm: results from a U.S. probability sample of women ages 18 to 94. Journal of Sex & Marital Therapy, 44(2), 201–212."
+      - "Uloko M, Isabey EP, Peters BR (2023). How many nerve fibers innervate the human glans clitoris: a histomorphometric evaluation of the dorsal nerve of the clitoris. Journal of Sexual Medicine, 20(3), 247–252."
+      - "Jannini EA, Buisson O, Rubio-Casillas A (2014). Beyond the G-spot: clitourethrovaginal complex anatomy in female orgasm. Nature Reviews Urology, 11(9), 531–538."
+
+  - id: L02
+    slug: ferfi-anatomia
+    cim: "Férfi anatómia: pénisz, prosztata, medencefenék"
+    osszefoglalo: "A merevedés hidraulikus folyamat, amelyhez nyugodt idegrendszer és ép erek kellenek. A méret miatti aggodalom gyakoribb, mint a valódi eltérés."
+    kulcspontok:
+      - "A merevedést beáramló vér hozza létre, izom és csont nem vesz részt benne."
+      - "A merev pénisz átlagos hossza 13,1 cm. A petyhüdt méret keveset árul el a merevről."
+      - "Az orgazmus és a magömlés két külön folyamat, amely általában egyszerre zajlik."
+      - "A medencefenék izmai edzhetők, és hatnak a merevedésre és a magömlés feletti kontrollra."
+    szakaszok:
+      - cim: "Hogyan működik a merevedés"
+        szoveg: |
+          A péniszben három hengeres test fut végig: két barlangos test felül, és egy szivacsos test alul, a húgycső körül. Ez utóbbi a makkban végződik. A pénisz nagyjából harmada a testben rögzül, kívülről nem látszik.
+
+          Szexuális inger hatására az idegvégződések nitrogén-monoxidot szabadítanak fel. Ettől a barlangos testek simaizmai ellazulnak, az artériák kitágulnak, a szövet megtelik vérrel. A megduzzadt szövet összenyomja a vénákat, így a vér bent marad. A folyamatot a paraszimpatikus idegrendszer vezérli, ezért a stressz és a szorongás közvetlenül rontja.
+
+          Az alvás REM-szakaszaiban éjszakánként többször is létrejön merevedés. A reggeli merevedés ennek a maradéka, és azt jelzi, hogy az erek és az idegek rendben vannak.
+      - cim: "Méret, herék, ondó"
+        szoveg: |
+          Egy 15 521 férfi mérési adatait összesítő áttekintés szerint a merev pénisz átlagos hossza 13,12 cm, a kerülete 11,66 cm. A petyhüdt állapot átlaga 9,16 cm, de ez rosszul jósolja meg a merev méretet. A méret miatt aggódó férfiak többsége az átlagos tartományba esik.
+
+          A herék spermiumot és tesztoszteront termelnek, és a testhőmérsékletnél pár fokkal hűvösebben működnek jól. Természetes, hogy az egyik lejjebb lóg. Az ondó nagy részét az ondóhólyag és a prosztata váladéka adja, a spermiumok csak néhány százalékát teszik ki. Egy magömlés jellemzően 1,5–5 ml.
+
+          Az izgalom alatt megjelenő előváladékban is lehet spermium, ezért a megszakítás gyenge fogamzásgátló módszer.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A merev pénisz átlagos hossza 13,12 cm, kerülete 11,66 cm (Veale és mtsai, 2015, 15 521 férfi orvos által mért adatai alapján)."
+      - cim: "Prosztata és medencefenék"
+        szoveg: |
+          A prosztata dió nagyságú mirigy a húgyhólyag alatt. A végbél elülső fala felől, nagyjából 5 cm mélyen tapintható, és sok férfinak érzékeny, kellemes terület. Az iránta való érdeklődés semmit nem mond a szexuális orientációról.
+
+          A medencefenék izmai a pénisz tövét fogják körül. Megfeszülésük növeli a merevedés keménységét, ritmikus összehúzódásuk hajtja ki az ondót. Ugyanezekkel az izmokkal állítod meg a vizeletsugarat. Edzésük egy vizsgálatban a merevedési zavarral élő férfiak 40%-ánál hat hónap alatt helyreállította a normális működést.
+
+          Magömlés után refrakter idő következik, amikor újabb merevedés és orgazmus egy ideig nem jön létre. Ez fiatalon percekben, később órákban mérhető.
+    abrak:
+      - cim: "A pénisz keresztmetszete és hosszmetszete"
+        leiras: "Sematikus ábra: két barlangos test, szivacsos test a húgycsővel, makk, fityma, fék, a pénisz testben futó gyökere. Két állapot egymás mellett: petyhüdt és merev, a véráramlás nyilakkal jelölve."
+      - cim: "Belső szervek oldalnézetből"
+        leiras: "Medence-oldalmetszet: herék, mellékhere, ondóvezeték, ondóhólyag, prosztata, húgyhólyag, végbél, medencefenék izmai kiemelve."
+    tevhitek:
+      - tevhit: "A petyhüdt méretből látszik, mekkora lesz mereven."
+        teny: "A két méret között gyenge az összefüggés. A kisebb petyhüdt pénisz arányosan többet nő merevedéskor."
+      - tevhit: "A merevedés akarat kérdése."
+        teny: "A merevedés reflex, amelyet az akarat nem tud közvetlenül előidézni. A görcsös akarás szorongást kelt, az pedig éppen gátolja."
+    gyik:
+      - k: "Normális, hogy a péniszem ferde?"
+        v: "Enyhe görbület nagyon gyakori és ártalmatlan. Ha a görbület felnőttkorban alakul ki, fájdalommal vagy tapintható csomóval jár, az Peyronie-kór lehet, és urológushoz érdemes menni vele."
+      - k: "Elmúlt a reggeli merevedésem. Baj?"
+        v: "Néhány nap kimaradás nem jelent semmit, rossz alvás vagy stressz is okozhatja. Ha hetek óta nincs, és együttlétkor is gyengébb a merevedés, az érrendszeri vagy hormonális okra utalhat. Ilyenkor érdemes kivizsgáltatni."
+      - k: "Lehet orgazmus magömlés nélkül?"
+        v: "Igen. A kettőt külön idegi folyamat vezérli. Előfordul orgazmus magömlés nélkül, például bizonyos gyógyszerek mellett vagy tudatos gyakorlással, és magömlés orgazmusérzés nélkül is."
+    gyakorlat:
+      cim: "Medencefenék-torna"
+      tipus: egyeni
+      perc: 5
+      lepesek:
+        - "Keresd meg az izmot: feszítsd meg úgy, mintha a vizeletsugarat állítanád meg. A has, a far és a comb maradjon laza."
+        - "Feszítsd 5 másodpercig, engedd el 5 másodpercre. Ismételd tízszer."
+        - "Utána tíz gyors, egy másodperces feszítés következik."
+        - "Végezd naponta kétszer, legalább hat héten át. A teljes ellazítás ugyanolyan fontos, mint a feszítés."
+    kviz:
+      - k: "Mi hozza létre a merevedést?"
+        v: ["A barlangos testekbe áramló vér", "A pénisz izmainak megfeszülése", "A tesztoszteronszint hirtelen megugrása"]
+        helyes: 0
+        m: "A simaizmok ellazulnak, a szövet megtelik vérrel, a vénák pedig összenyomódnak."
+      - k: "Mekkora a merev pénisz átlagos hossza a legnagyobb mérési áttekintés szerint?"
+        v: ["Kb. 10 cm", "Kb. 13 cm", "Kb. 16 cm"]
+        helyes: 1
+        m: "13,12 cm. A pornóban látott méretek erősen válogatottak."
+      - k: "Miért gyenge fogamzásgátló a megszakítás?"
+        v: ["Mert a spermiumok órákig élnek a bőrön", "Mert csökkenti az élvezetet", "Mert az előváladékban is lehet spermium, és az időzítés könnyen csúszik"]
+        helyes: 2
+        m: "Átlagos használat mellett évente nagyjából minden ötödik pár teherbe esik vele."
+    szakember:
+      mikor:
+        - "Négy óránál tovább tartó, fájdalmas merevedés: azonnal sürgősségi osztály."
+        - "Hirtelen, erős herefájdalom: órákon belül orvos, mert herecsavarodás lehet."
+        - "Tapintható csomó a herében, újonnan kialakult görbület, véres ondó."
+      kihez: "Urológus vagy andrológus. Sürgős esetben a 112 vagy a legközelebbi sürgősségi osztály."
+    fogalmak:
+      - ["Barlangos testek", "A pénisz két merevedő szövetoszlopa. Vérrel telve ezek adják a merevedést."]
+      - ["Refrakter idő", "Magömlés utáni időszak, amikor újabb merevedés és orgazmus átmenetileg nem jön létre."]
+      - ["Prosztata", "Dió nagyságú mirigy a húgyhólyag alatt. Az ondó folyadékának egy részét termeli."]
+    kapcsolodo: [L03, L21, L22]
+    forrasok:
+      - "Veale D, Miles S, Bramley S, Muir G, Hodsoll J (2015). Am I normal? A systematic review and construction of nomograms for flaccid and erect penis length and circumference in up to 15 521 men. BJU International, 115(6), 978–986."
+      - "Dorey G, Speakman MJ, Feneley RCL, Swinkels A, Dunn CDR (2005). Pelvic floor exercises for erectile dysfunction. BJU International, 96(4), 595–597."
+      - "Salonia A és mtsai. EAU Guidelines on Sexual and Reproductive Health. European Association of Urology (évente frissül). | https://uroweb.org/guidelines/sexual-and-reproductive-health"
+
+  - id: L03
+    slug: izgalmi-ciklus
+    cim: "Az izgalmi ciklus: mi történik a testben"
+    osszefoglalo: "Az izgalom a vérbőségre és az izomfeszülésre épül, és nyugodt idegrendszer kell hozzá. A test reakciója és az, hogy valaki mit akar, két külön dolog."
+    kulcspontok:
+      - "A klasszikus modell négy szakasza: izgalom, plató, orgazmus, oldódás."
+      - "A vágy sokszor az izgalom után érkezik, főleg hosszú kapcsolatban."
+      - "A nemi szervek reakciója nem bizonyítja a vágyat, a hiánya pedig nem cáfolja."
+      - "A testi izgalom csúcsához mindkét nemnél nagyjából tíz perc kell."
+    szakaszok:
+      - cim: "A négy szakasz"
+        szoveg: |
+          Masters és Johnson az 1960-as években laboratóriumban figyelte meg több száz ember szexuális reakcióit, és négy szakaszt írt le. Az izgalom alatt vér áramlik a nemi szervekbe, nő a pulzus és az izomtónus. A platón ez az állapot tartósan fennmarad és fokozódik. Az orgazmus néhány másodperces ritmikus izom-összehúzódás. Az oldódás alatt a test visszatér a nyugalmi állapotba.
+
+          Nőknél az izgalom jelei a nedvesedés, a csikló és az ajkak megduzzadása és a hüvely belső részének kitágulása. Férfiaknál a merevedés, a herék megemelkedése és az előváladék. Mindkét nemnél megkeményedhet a mellbimbó, és kipirulhat a mellkas bőre.
+      - cim: "A vágy nem mindig az első lépés"
+        szoveg: |
+          A négyszakaszos modellből hiányzik a vágy. Helen Kaplan ezt a ciklus elejére illesztette. Rosemary Basson később megmutatta, hogy sok embernél a sorrend fordított. Semleges állapotból indulnak, elkezdődik az érintés, megjelenik a testi izgalom, és a vágy csak ezután ébred fel. Ezt hívják válaszvágynak, és ugyanolyan egészséges, mint a hirtelen rátörő vágy.
+
+          Az izgalomhoz a paraszimpatikus idegrendszer működése kell, amely nyugalomban és biztonságban aktív. A stressz a szimpatikus idegrendszert kapcsolja be, ami szűkíti az ereket. Ezért nehéz izgalomba jönni határidő, vita vagy szorongás közepette.
+      - cim: "A test és a fej nem mindig egyezik"
+        szoveg: |
+          A nemi szervek reakciója és az átélt izgalom között lazább a kapcsolat, mint gondolnánk. Egy 132 vizsgálatot összesítő elemzés szerint férfiaknál a kettő közötti együttjárás erős (0,66), nőknél gyenge (0,26). A hüvely szexuális ingerre akkor is nedvesedhet, ha az illető semmit nem kíván, sőt akkor is, ha az inger kifejezetten kellemetlen neki.
+
+          A gyakorlati következmény egyszerű. A merevedés vagy a nedvesség nem beleegyezés, és a hiánya nem elutasítás. Hogy a másik mit akar, azt tőle tudod meg.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Hőkamerás mérések szerint a testi izgalom csúcsát a férfiak átlagosan 11, a nők 12 perc alatt érték el. A különbség nem volt jelentős (Kukkonen és mtsai, 2007)."
+    abrak:
+      - cim: "Lineáris és körkörös modell"
+        leiras: "Két diagram egymás mellett. Balra a Masters–Johnson-görbe négy szakasszal az idő függvényében. Jobbra Basson körkörös modellje: semleges állapot → nyitottság → inger → izgalom → vágy → kielégülés → érzelmi közelség, vissza a nyitottsághoz."
+    tevhitek:
+      - tevhit: "Ha merev vagy nedves, akkor akarja."
+        teny: "A nemi szervek reflexszerűen reagálnak szexuális ingerre. Ez a reakció a vágyról és a beleegyezésről semmit nem mond."
+      - tevhit: "A nőknek sokkal több idő kell az izgalomhoz, mint a férfiaknak."
+        teny: "A testi izgalom csúcsához mérések szerint hasonló idő kell. A különbség inkább abból adódik, hogy a megszokott forgatókönyv a férfi tempójához és a behatoláshoz igazodik."
+    gyik:
+      - k: "Miért lankad le a merevedésem együttlét közben?"
+        v: "A merevedés természetes módon hullámzik, főleg hosszabb együttlétnél vagy ha a figyelmed elkalandozik. Ha nem ijedsz meg tőle, és az inger folytatódik, többnyire visszatér. A pánik az, ami tartóssá teszi."
+      - k: "Kell előjáték, ha már nedves a partnerem?"
+        v: "A nedvesség az izgalom korai jele. A hüvely kitágulása és a csikló megduzzadása később következik. Ha kivárod, a behatolás neki kényelmesebb, és az orgazmus is valószínűbb."
+      - k: "Normális, hogy csak akkor kívánom meg, amikor már elkezdtük?"
+        v: "Igen. Ez a válaszvágy, amely hosszú kapcsolatban a leggyakoribb működés. Annyit jelent, hogy nálad a vágy az ingerre érkezik."
+    gyakorlat:
+      cim: "Saját izgalmi görbe"
+      tipus: reflexio
+      perc: 10
+      lepesek:
+        - "Idézd fel a legutóbbi jó együttlétet vagy önkielégítést."
+        - "Rajzolj görbét: a vízszintes tengely az idő, a függőleges az izgalom 0-tól 10-ig."
+        - "Jelöld be, mi emelte meg az izgalmat, és mi törte meg."
+        - "Írj fel egy dolgot, amit legközelebb máshogy csinálnál."
+    kviz:
+      - k: "Melyik idegrendszeri állapot kell a testi izgalomhoz?"
+        v: ["Készenléti, stresszes állapot", "Nyugodt, biztonságos állapot", "Mindegy, az izgalom ettől független"]
+        helyes: 1
+        m: "A vérbőséget a paraszimpatikus idegrendszer vezérli, a stressz szűkíti az ereket."
+      - k: "Mit jelent a válaszvágy?"
+        v: ["A vágy az inger és az izgalom után jelenik meg", "A vágy csak a partner kérésére jelentkezik", "A vágy hiányát, amely kezelést igényel"]
+        helyes: 0
+        m: "Basson modellje szerint ez sok embernél az alapműködés."
+      - k: "Mit bizonyít a nemi szervek reakciója?"
+        v: ["Hogy az illető beleegyezik", "Hogy az illető vágyat érez", "Csak azt, hogy a test ingert kapott"]
+        helyes: 2
+        m: "A testi reakció és az átélt vágy között nőknél kifejezetten gyenge az együttjárás."
+    szakember:
+      mikor:
+        - "Hónapok óta megfelelő inger mellett sem jön létre testi izgalom."
+        - "Az izgalom fájdalommal jár."
+        - "A változás új gyógyszer szedése után jelentkezett."
+      kihez: "Háziorvos, urológus vagy nőgyógyász a testi okok kizárására, utána szexuálpszichológus."
+    fogalmak:
+      - ["Válaszvágy", "Olyan vágy, amely az inger és a testi izgalom hatására ébred fel."]
+      - ["Vérbőség", "A nemi szervek ereinek megtelése vérrel. Ez okozza a merevedést, a duzzadást és a nedvesedést."]
+      - ["Izgalmi eltérés", "Az a jelenség, hogy a nemi szervek reakciója és az átélt izgalom nem esik egybe."]
+    kapcsolodo: [L04, L07, L13]
+    forrasok:
+      - "Masters WH, Johnson VE (1966). Human Sexual Response. Boston: Little, Brown."
+      - "Basson R (2000). The female sexual response: a different model. Journal of Sex & Marital Therapy, 26(1), 51–65."
+      - "Chivers ML, Seto MC, Lalumière ML, Laan E, Grimbos T (2010). Agreement of self-reported and genital measures of sexual arousal in men and women: a meta-analysis. Archives of Sexual Behavior, 39(1), 5–56."
+      - "Kukkonen TM, Binik YM, Amsel R, Carrier S (2007). Thermography as a physiological measure of sexual arousal in both men and women. Journal of Sexual Medicine, 4(1), 93–105."
+
+  - id: L04
+    slug: orgazmus
+    cim: "Orgazmus: típusok, különbségek, az orgazmusrés"
+    osszefoglalo: "Az orgazmus reflex, amelyet megfelelő és elég hosszú inger vált ki. A férfiak és a nők közötti különbség nagy részét a szokások magyarázzák."
+    kulcspontok:
+      - "Az orgazmus néhány másodperces ritmikus izom-összehúzódás, erős agyi aktivitással."
+      - "Heteroszexuális együttlétben a férfiak 95%-a, a nők 65%-a jut el rendszeresen orgazmusig."
+      - "A leszbikus nők 86%-os aránya mutatja, hogy a különbség tanult gyakorlatból ered."
+      - "Az orgazmus hajszolása rontja az esélyét."
+    szakaszok:
+      - cim: "Mi történik orgazmuskor"
+        szoveg: |
+          Az orgazmus alatt a medencefenék izmai ritmikusan összehúzódnak, eleinte nagyjából 0,8 másodpercenként. Megugrik a pulzus és a vérnyomás, az agy jutalmazó területei erősen aktívak, majd oxitocin és prolaktin szabadul fel. Ez utóbbi adja az utána következő ellazulást és álmosságot.
+
+          Férfiaknál az orgazmus többnyire magömléssel jár, utána refrakter idő következik. Nőknél nincs kötelező refrakter idő, ezért egymás után több orgazmus is lehetséges, bár sokaknál a csikló közvetlenül utána túl érzékeny az érintésre.
+
+          A nagyobb mennyiségű folyadék kilövellése orgazmuskor valós jelenség. Ultrahangos vizsgálat szerint a folyadék nagyrészt a húgyhólyagból származik, kis részben a húgycső melletti mirigyekből.
+      - cim: "Az orgazmusrés"
+        szoveg: |
+          Egy több mint 52 ezer amerikai felnőtt adatait elemző vizsgálatban a heteroszexuális férfiak 95%-a mondta, hogy együttlétkor általában vagy mindig eljut az orgazmusig. A heteroszexuális nőknél ez 65%, a leszbikus nőknél 86% volt. Ugyanaz a test tehát más partnerrel és más gyakorlattal egészen más eredményt ad.
+
+          Ugyanez a vizsgálat azt is megmutatta, mi jár együtt a gyakoribb női orgazmussal: az orális szex, a hosszabb együttlét, a kézzel való ingerlés, a mély csók, és az, hogy a pár beszél arról, mi esik jól. A behatolás hossza önmagában keveset számít.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Orgazmus együttlétkor általában vagy mindig: heteroszexuális férfiak 95%, meleg férfiak 89%, biszexuális férfiak 88%, leszbikus nők 86%, biszexuális nők 66%, heteroszexuális nők 65% (Frederick és mtsai, 2018)."
+      - cim: "Ami rontja és ami segíti"
+        szoveg: |
+          Az orgazmus reflex, ezért megfelelő inger és elég idő kell hozzá, akarattal nem siettethető. Ha célként kezeled, megjelenik az önmegfigyelés, vagyis kívülről kezded figyelni magad vagy a partneredet, és ez a figyelem maga a fék. A „na, megvolt?” típusú kérdés ugyanezt a nyomást teszi a másikra.
+
+          A színlelés gyakori, egy egyetemista mintán a nők nagyjából kétharmada, a férfiak negyede tette már meg. Érthető, hogy valaki így akarja megkímélni a másikat, hosszú távon viszont rossz visszajelzést ad arról, mi működik.
+
+          Segít, ha az együttlét menüjében a csiklóingerlés ugyanolyan súlyú, mint a behatolás, ha van elég idő, és ha az orgazmus elmaradása nem számít kudarcnak.
+    abrak:
+      - cim: "Az orgazmusrés oszlopdiagramon"
+        leiras: "Hat vízszintes oszlop a Frederick-vizsgálat adataival, csoportonként (95, 89, 88, 86, 66, 65%). A két szélső érték kiemelve."
+    tevhitek:
+      - tevhit: "A jó szex egyszerre elért orgazmussal végződik."
+        teny: "Az egyidejű orgazmus ritka, és külön figyelmet igényel, ami sokaknak rontja az élményt. Az egymás utáni orgazmus ugyanolyan teljes értékű."
+      - tevhit: "Ha a partnerem nem megy el, velem van a baj."
+        teny: "Az orgazmus függ a fáradtságtól, a stressztől, a ciklustól, a gyógyszerektől és az inger fajtájától. Egy alkalom kimaradása semmit nem mond rólad."
+    gyik:
+      - k: "A partnerem még soha nem élt át orgazmust. Mit tehetünk?"
+        v: "Becslések szerint nagyjából minden tizedik nő van így. Az első lépés többnyire az önfelfedezés: egyedül, nyomás nélkül megtalálni, milyen érintés működik. Egy vibrátor sokat segít. Ha ez sem hoz változást, szexuálterapeuta célzott programmal tud dolgozni vele."
+      - k: "Baj, ha gyorsabban megyek el, mint a partnerem?"
+        v: "Nem, ha az együttlét ettől nem ér véget. Folytathatod kézzel, szájjal vagy eszközzel, vagy kezdhetitek az ő orgazmusával. A sorrend szabadon alakítható."
+      - k: "Miért nem tudok elmenni partnerrel, ha egyedül megy?"
+        v: "Gyakori ok az önmegfigyelés és a megfelelési nyomás, vagy az, hogy az önkielégítésnél megszokott inger erősebb vagy más, mint amit együttlétkor kapsz. Segít, ha megmutatod a partnerednek, mi működik, és ha változatosabbá teszed az egyéni szokásaidat."
+    gyakorlat:
+      cim: "Orgazmus nélküli alkalom"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Beszéljétek meg előre: ezen az alkalmon az orgazmus nem cél, ha megtörténik, rendben van, ha nem, az is."
+        - "Húsz percig csak érintés, csók, kéz vagy száj, behatolás nélkül."
+        - "Közben mindketten mondjatok legalább két visszajelzést arról, mi esik jól."
+        - "Utána beszéljétek meg, miben volt más, mint máskor."
+    kviz:
+      - k: "Heteroszexuális nők mekkora része jut el együttlétkor általában vagy mindig orgazmusig a Frederick-vizsgálat szerint?"
+        v: ["Kb. 35%", "Kb. 65%", "Kb. 95%"]
+        helyes: 1
+        m: "65%, szemben a heteroszexuális férfiak 95%-ával."
+      - k: "Mire utal, hogy a leszbikus nőknél ez az arány 86%?"
+        v: ["Hogy a különbség biológiai", "Hogy a leszbikus nők vágya erősebb", "Hogy a különbség nagyrészt a szexuális gyakorlatból ered"]
+        helyes: 2
+        m: "Ugyanaz az anatómia más gyakorlattal más eredményt ad."
+      - k: "Mi rontja leginkább az orgazmus esélyét?"
+        v: ["Ha célként kezeled, és közben figyeled magad", "Ha előtte túl hosszú az előjáték", "Ha síkosítót használtok"]
+        helyes: 0
+        m: "Az önmegfigyelés elvonja a figyelmet az érzetekről, és szorongást kelt."
+    szakember:
+      mikor:
+        - "Az orgazmus korábban megvolt, és hónapok óta elmaradt vagy erősen meggyengült."
+        - "Az orgazmus fájdalommal jár."
+        - "Az elmaradása szenvedést okoz, vagy feszültséget a kapcsolatban."
+      kihez: "Szexuálpszichológus. Hirtelen változásnál előbb háziorvos, mert gyógyszer, főleg antidepresszáns is állhat mögötte."
+    fogalmak:
+      - ["Orgazmusrés", "A férfiak és a nők orgazmusgyakorisága közötti különbség heteroszexuális együttlétekben."]
+      - ["Önmegfigyelés", "Amikor valaki szex közben kívülről figyeli és értékeli magát, ahelyett hogy az érzetekre figyelne."]
+      - ["Anorgazmia", "Az orgazmus tartós elmaradása megfelelő inger mellett."]
+    kapcsolodo: [L01, L11, L17]
+    forrasok:
+      - "Frederick DA, St. John HK, Garcia JR, Lloyd EA (2018). Differences in orgasm frequency among gay, lesbian, bisexual, and heterosexual men and women in a U.S. national sample. Archives of Sexual Behavior, 47(1), 273–288."
+      - "Muehlenhard CL, Shippee SK (2010). Men's and women's reports of pretending orgasm. Journal of Sex Research, 47(6), 552–567."
+      - "Salama S, Boitrelle F, Gauquelin A, Malagrida L, Thiounn N, Desvaux P (2015). Nature and origin of „squirting” in female sexuality. Journal of Sexual Medicine, 12(3), 661–666."
+      - "Mah K, Binik YM (2001). The nature of human orgasm: a critical review of major trends. Clinical Psychology Review, 21(6), 823–856."
+
+  - id: L05
+    slug: hormonok-es-ciklus
+    cim: "Hormonok és a ciklus hatása a vágyra"
+    osszefoglalo: "A hormonok megteremtik a vágy feltételeit, de a normál tartományon belül keveset magyaráznak belőle. A hirtelen változás mögött viszont érdemes hormonális okot keresni."
+    kulcspontok:
+      - "A tesztoszteron mindkét nemnél hat a vágyra, de a normál tartományon belül a több nem jelent erősebb vágyat."
+      - "A női ciklusban a vágy átlagosan az ovuláció körül a legerősebb, nagy egyéni eltérésekkel."
+      - "Szoptatás és változókor idején az alacsony ösztrogénszint szárazságot okoz, ami kezelhető."
+      - "Az antidepresszánsok gyakran csökkentik a vágyat és nehezítik az orgazmust."
+    szakaszok:
+      - cim: "Tesztoszteron: küszöb, nem gázpedál"
+        szoveg: |
+          A tesztoszteron férfiaknál és nőknél is részt vesz a vágy szabályozásában. Úgy működik, mint egy küszöb: ha a szint túl alacsony, a vágy csökken, a normál tartományon belül viszont a magasabb érték már nem jár erősebb vággyal.
+
+          Férfiaknál egy nagy európai vizsgálat akkor találta megalapozottnak a hiány diagnózisát, ha a szint 11 nmol/l alatt van, és mellette legalább három szexuális tünet áll fenn: ritkább reggeli merevedés, kevesebb szexuális gondolat, merevedési zavar. Az ilyen, életkorral összefüggő hiány a 40–79 éves férfiak nagyjából 2%-át érinti.
+
+          A szint napszakonként ingadozik, reggel a legmagasabb. Vérvételre ezért reggel 7 és 10 óra között, éhgyomorra érdemes menni, és egy alacsony eredményt meg kell ismételni.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "A tesztoszteronpótlás orvosi kezelés. Kivizsgálás nélkül szedve leállítja a saját termelést, rontja a termékenységet, és elfedheti a valódi okot."
+      - cim: "A női ciklus"
+        szoveg: |
+          A ciklus első felében az ösztrogén emelkedik, az ovuláció körül tetőzik. A második felében a progeszteron dominál. Naplózáson és hormonmérésen alapuló vizsgálatok szerint a vágy átlagosan az ovuláció előtti napokban a legerősebb, az ösztrogén emeli, a progeszteron csökkenti. Ez átlag, és sok nő a saját ciklusában egészen más mintát lát.
+
+          A hormonális fogamzásgátló a legtöbb nőnél nem változtat a vágyon. Egy áttekintés szerint nagyjából 15%-uknál csökkenti, néhányuknál növeli. Ha a tabletta elkezdése után tartósan visszaesik a vágy, érdemes a nőgyógyásszal másik készítményről vagy módszerről beszélni.
+
+          A menstruáció alatti szex biztonságos. A fertőzések átadásának kockázata ilyenkor valamivel nagyobb, a teherbeesés esélye alacsony, de létezik.
+      - cim: "Életszakaszok és gyógyszerek"
+        szoveg: |
+          Szülés után és szoptatás alatt a prolaktin magas, az ösztrogén alacsony. A hüvely szárazabb, a vágy kisebb, és ehhez hozzáadódik a kialvatlanság. Ez átmeneti állapot.
+
+          A változókorban az ösztrogén tartósan lecsökken. A hüvelyfal elvékonyodik és szárazabb lesz, ami fájdalmassá teheti a behatolást. Síkosító, hüvelyhidratáló és helyileg alkalmazott ösztrogén jól kezeli.
+
+          A gyógyszerek közül a szerotoninszintet emelő antidepresszánsok a leggyakoribb okai a csökkent vágynak és a késő vagy elmaradó orgazmusnak. A pajzsmirigy alul- vagy túlműködése és a magas prolaktinszint szintén ronthatja a szexuális működést.
+    abrak:
+      - cim: "Hormonszintek a ciklus alatt"
+        leiras: "28 napos időtengely az ösztrogén és a progeszteron görbéjével, a menstruáció és az ovuláció jelölésével. Alatta halvány sáv az átlagos vágyszinttel, felirattal: átlag, egyénenként eltér."
+    tevhitek:
+      - tevhit: "Akinek erős a vágya, annak magas a tesztoszteronszintje."
+        teny: "A normál tartományon belül a tesztoszteronszint és a vágy erőssége alig függ össze. A különbségeket inkább a stressz, a kapcsolat és a tanult minták magyarázzák."
+      - tevhit: "A fogamzásgátló tabletta mindenkinél megöli a libidót."
+        teny: "A többségnél nem változtat rajta. Egy kisebbségnél csökkenti, ilyenkor készítményváltás segíthet."
+    gyik:
+      - k: "Mérethessek tesztoszteront, ha kevés a vágyam?"
+        v: "Akkor érdemes, ha a csökkent vágy mellett ritkábbak a reggeli merevedések, tartósan fáradt vagy, vagy csökkent az izomtömeged. Ha a vágy helyzetfüggő, például önkielégítésnél megvan, az ok valószínűbben lelki vagy kapcsolati."
+      - k: "Antidepresszánst szedek, és eltűnt a vágyam. Mit tehetek?"
+        v: "Ne hagyd abba magadtól. Mondd el a kezelőorvosodnak: sokszor segít az adag módosítása, másik hatóanyag vagy kiegészítő gyógyszer. Ez gyakori és ismert mellékhatás, az orvosod számít a kérdésre."
+      - k: "Miért kívánja a partnerem jobban a szexet a ciklusa bizonyos napjain?"
+        v: "Sok nőnél a vágy az ovuláció körüli napokban erősebb, a menstruáció előtt gyengébb. Ha együtt megfigyelitek a mintát, könnyebb jól időzíteni, és a gyengébb napokat sem veszed személyes elutasításnak."
+    gyakorlat:
+      cim: "Vágynapló egy hónapig"
+      tipus: egyeni
+      perc: 2
+      lepesek:
+        - "Minden este jegyezd fel 0–10 skálán a napi vágyszintedet."
+        - "Írd mellé az alvás hosszát, a stressz szintjét és azt, hogy edzettél-e."
+        - "Ha a partnerednek van ciklusa, és benne van, ő is vezethet hasonló naplót a ciklusnappal együtt."
+        - "Négy hét után nézd meg, mi mozog együtt a vágyaddal."
+    kviz:
+      - k: "Mikor a legmegbízhatóbb a tesztoszteron-vérvétel?"
+        v: ["Reggel 7 és 10 között, éhgyomorra", "Délután, edzés után", "Bármikor, a szint napközben állandó"]
+        helyes: 0
+        m: "A szint reggel a legmagasabb, a referenciaértékek is erre az időszakra vonatkoznak."
+      - k: "Hogyan hat a hormonális fogamzásgátló a vágyra a legtöbb nőnél?"
+        v: ["Erősen csökkenti", "Erősen növeli", "Nem változtat rajta"]
+        helyes: 2
+        m: "Egy áttekintés szerint a többségnél nincs változás, nagyjából 15%-nál csökken."
+      - k: "Mi okozza a hüvelyszárazságot szoptatás alatt?"
+        v: ["A kevés folyadékbevitel", "Az alacsony ösztrogénszint", "A magas tesztoszteronszint"]
+        helyes: 1
+        m: "Szoptatáskor a prolaktin magas, az ösztrogén alacsony. Az állapot átmeneti, a síkosító segít."
+    szakember:
+      mikor:
+        - "A vágy hirtelen és tartósan visszaesett, különösebb élethelyzeti ok nélkül."
+        - "A csökkent vágy mellett fáradtság, hangulatromlás, súlyváltozás vagy ciklusrendellenesség jelentkezik."
+        - "A változás új gyógyszer szedésével esik egybe."
+      kihez: "Háziorvos a laborvizsgálathoz, szükség esetén endokrinológus, nőgyógyász vagy urológus."
+    fogalmak:
+      - ["Tesztoszteron", "Mindkét nemnél termelődő hormon, amely a vágy alapfeltétele. Férfiaknál a szintje sokszorosa a nőkének."]
+      - ["Prolaktin", "A tejtermelést serkentő hormon. Orgazmus után és szoptatáskor magas, tartósan emelkedett szintje csökkenti a vágyat."]
+      - ["Változókori hüvelyszárazság", "Az ösztrogénszint csökkenése miatt elvékonyodó, szárazabb hüvelyfal. Helyi kezeléssel jól rendezhető."]
+    kapcsolodo: [L06, L07, L23]
+    forrasok:
+      - "Wu FCW, Tajar A, Beynon JM és mtsai (2010). Identification of late-onset hypogonadism in middle-aged and elderly men. New England Journal of Medicine, 363(2), 123–135."
+      - "Roney JR, Simmons ZL (2013). Hormonal predictors of sexual motivation in natural menstrual cycles. Hormones and Behavior, 63(4), 636–645."
+      - "Pastor Z, Holla K, Chmel R (2013). The influence of combined oral contraceptives on female sexual desire: a systematic review. European Journal of Contraception & Reproductive Health Care, 18(1), 27–43."
+      - "Bhasin S, Brito JP, Cunningham GR és mtsai (2018). Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. Journal of Clinical Endocrinology & Metabolism, 103(5), 1715–1744."
+
+  - id: L06
+    slug: eletmod-es-eletkor
+    cim: "Alvás, edzés, alkohol, életkor"
+    osszefoglalo: "A szexuális működés az érrendszer, az idegrendszer és a hormonok állapotát tükrözi. Amit az alvásodért és a keringésedért teszel, azt a szexuális életedért is teszed."
+    kulcspontok:
+      - "Egy hét öt órás alvás 10–15%-kal csökkentette fiatal férfiak tesztoszteronszintjét."
+      - "A rendszeres aerob edzés mérhetően javítja a merevedést."
+      - "Az alkohol kis adagban oldja a gátlást, nagyobb adagban rontja a merevedést, a nedvesedést és az orgazmust."
+      - "A szexuális élet idős korban is megmarad, csak lassabb és több közvetlen ingert kíván."
+    szakaszok:
+      - cim: "Alvás és stressz"
+        szoveg: |
+          A tesztoszteron nagy része alvás közben termelődik. Egy kísérletben egészséges fiatal férfiak egy héten át éjszakánként öt órát aludtak, és a nappali tesztoszteronszintjük 10–15%-kal csökkent. Nőknél egy naplózáson alapuló vizsgálat azt találta, hogy minden plusz óra alvás 14%-kal növelte a másnapi együttlét esélyét.
+
+          A tartós stressz magasan tartja a kortizolszintet és bekapcsolva a készenléti idegrendszert. Mindkettő a szexuális válasz ellen dolgozik. A kezeletlen alvási apnoé külön kockázat, gyakran jár együtt merevedési zavarral.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Egy hét alvásmegvonás (éjszakánként 5 óra) 10–15%-kal csökkentette a nappali tesztoszteronszintet egészséges fiatal férfiaknál (Leproult és Van Cauter, 2011)."
+      - cim: "Mozgás, testsúly, alkohol, dohányzás"
+        szoveg: |
+          A merevedés érrendszeri teljesítmény, ezért minden, ami az ereknek jó, a merevedésnek is jó. A pénisz erei vékonyabbak a szív ereinél, így az érkárosodás itt hamarabb okoz tünetet, akár évekkel a szívpanaszok előtt. Beavatkozásos vizsgálatok áttekintése szerint heti négy alkalommal 40 perc közepes vagy erős aerob edzés hat hónap alatt javítja a merevedést. Egy olasz vizsgálatban a túlsúlyos, merevedési zavarral élő férfiak közel harmadánál a fogyás és a mozgás önmagában helyreállította a működést.
+
+          Az alkohol kis mennyiségben oldja a szorongást. Nagyobb mennyiségben tompítja az idegrendszert: gyengébb a merevedés, kevesebb a nedvesség, nehezebb az orgazmus, és romlik az ítélőképesség a beleegyezés és a védekezés körül. A dohányzás az erek károsításával növeli a merevedési zavar kockázatát.
+
+          A túl sok edzés kevés kalóriával párosítva viszont visszaveti a hormontermelést és a vágyat.
+      - cim: "Mi változik a korral"
+        szoveg: |
+          Egy amerikai országos felmérésben az 57–64 évesek 73%-a, a 65–74 évesek 53%-a, a 75–85 évesek 26%-a élt szexuális életet. Az aktivitást leginkább az egészségi állapot és az határozta meg, hogy van-e partner.
+
+          Férfiaknál a korral a merevedés lassabban alakul ki, több közvetlen érintést igényel, a refrakter idő megnyúlik. Nőknél a változókor után gyakoribb a szárazság. Ezek alkalmazkodást kívánnak: több idő, síkosító, kevesebb hangsúly a behatoláson.
+
+          A merevedési zavar 40 éves kor után gyakori. Egy bostoni vizsgálatban a 40–70 éves férfiak 52%-a számolt be valamilyen fokú zavarról.
+    tevhitek:
+      - tevhit: "Egy-két pohár ital jobb szeretővé tesz."
+        teny: "A gátlást oldja, a testi választ viszont rontja. A bátorságot kommunikációval is meg lehet szerezni, mellékhatás nélkül."
+      - tevhit: "Idős korban a szex magától megszűnik."
+        teny: "A hetvenes éveikben járók fele szexuálisan aktív. A gyakoriság csökken, az igény és az öröm megmarad."
+    gyik:
+      - k: "Mennyi mozgás kell ahhoz, hogy a merevedésemen is érezzem?"
+        v: "A vizsgálatokban heti négyszer 40 perc közepes vagy erős intenzitású aerob mozgás hozott javulást hat hónap alatt. A gyors gyaloglás, a futás, a kerékpár és az úszás egyaránt megfelel."
+      - k: "Árt a kerékpározás a potenciának?"
+        v: "A heti több órás tekerés keskeny, kemény nyeregben zsibbadást okozhat a gát idegeinek nyomása miatt. Szélesebb vagy kivágott nyereg és a rendszeres felállás megoldja. A mérsékelt kerékpározás inkább javítja a keringést."
+      - k: "A vérnyomáscsökkentőm rontja a merevedésemet. Mit tegyek?"
+        v: "Egyes készítmények, főleg a vízhajtók és a régebbi béta-blokkolók, okozhatnak ilyen mellékhatást. Ne hagyd abba a szedését, kérd meg az orvosodat, hogy váltson másik hatóanyagra. A kezeletlen magas vérnyomás maga is rontja a merevedést."
+    gyakorlat:
+      cim: "Egy változtatás négy hétre"
+      tipus: egyeni
+      perc: 5
+      lepesek:
+        - "Válassz egyet: fél órával több alvás, heti három mozgás, vagy alkoholmentes hétköznapok."
+        - "Írd fel a jelenlegi állapotot: energia, reggeli merevedés vagy vágy gyakorisága, hangulat."
+        - "Tartsd négy hétig, hetente egyszer jegyezd fel ugyanezeket."
+        - "A végén döntsd el, megtartod-e."
+    kviz:
+      - k: "Mit tett egy hét öt órás alvás fiatal férfiak tesztoszteronszintjével?"
+        v: ["Nem változtatott rajta", "10–15%-kal csökkentette", "A felére csökkentette"]
+        helyes: 1
+        m: "Ez nagyjából annyi, amennyi 10–15 év öregedéssel jár."
+      - k: "Miért jelezheti a merevedési zavar a szív- és érrendszer állapotát?"
+        v: ["Mert a pénisz erei vékonyak, és korán megmutatják az érkárosodást", "Mert a szív hormonokat termel", "Nincs összefüggés a kettő között"]
+        helyes: 0
+        m: "A merevedési zavar évekkel megelőzheti a szívbetegség tüneteit, ezért érdemes kivizsgáltatni."
+      - k: "Hogyan hat a nagyobb mennyiségű alkohol a szexuális működésre?"
+        v: ["Erősíti a merevedést", "Csak a vágyat növeli", "Rontja a merevedést, a nedvesedést és az orgazmust"]
+        helyes: 2
+        m: "Az alkohol tompítja az idegrendszert, és az ítélőképességet is rontja."
+    szakember:
+      mikor:
+        - "Hangos horkolás légzéskimaradással és nappali álmosság: alvási apnoé gyanúja."
+        - "Tartós merevedési zavar 40 éves kor felett, főleg magas vérnyomás, cukorbetegség vagy dohányzás mellett."
+        - "A szexuális működés új gyógyszer mellett romlott meg."
+      kihez: "Háziorvos, aki szükség esetén alváslaborba, kardiológushoz vagy urológushoz küld."
+    fogalmak:
+      - ["Aerob edzés", "Tartós, a pulzust megemelő mozgás, például futás, úszás, kerékpározás."]
+      - ["Kortizol", "Stresszhormon. Tartósan magas szintje gátolja a nemi hormonok termelését és a vágyat."]
+      - ["Alvási apnoé", "Alvás közbeni ismétlődő légzéskimaradás, amely rontja az alvás minőségét és a hormontermelést."]
+    kapcsolodo: [L05, L21, L08]
+    forrasok:
+      - "Leproult R, Van Cauter E (2011). Effect of 1 week of sleep restriction on testosterone levels in young healthy men. JAMA, 305(21), 2173–2174."
+      - "Kalmbach DA, Arnedt JT, Pillai V, Ciesla JA (2015). The impact of sleep on female sexual response and behavior: a pilot study. Journal of Sexual Medicine, 12(5), 1221–1232."
+      - "Gerbild H, Larsen CM, Graugaard C, Areskoug Josefsson K (2018). Physical activity to improve erectile function: a systematic review of intervention studies. Sexual Medicine, 6(2), 75–89."
+      - "Esposito K, Giugliano F, Di Palo C és mtsai (2004). Effect of lifestyle changes on erectile dysfunction in obese men: a randomized controlled trial. JAMA, 291(24), 2978–2984."
+      - "Lindau ST, Schumm LP, Laumann EO és mtsai (2007). A study of sexuality and health among older adults in the United States. New England Journal of Medicine, 357(8), 762–774."
+      - "Feldman HA, Goldstein I, Hatzichristou DG, Krane RJ, McKinlay JB (1994). Impotence and its medical and psychosocial correlates: results of the Massachusetts Male Aging Study. Journal of Urology, 151(1), 54–61."

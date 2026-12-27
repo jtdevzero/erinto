@@ -1,0 +1,510 @@
+piller:
+  id: kommunikacio
+  cim: "Kommunikáció és beleegyezés"
+  leiras: "Hogyan kérdezz, kérj, mondj nemet és fogadd el a nemet, mit kezdjetek a vágykülönbséggel, és mi tartja életben a vágyat évek múltán."
+
+leckek:
+  - id: L13
+    slug: beleegyezes
+    cim: "Beleegyezés a gyakorlatban"
+    osszefoglalo: "A beleegyezés folyamatos egyeztetés arról, hogy mindketten akarjátok, ami történik. Kérdezni lehet úgy is, hogy a hangulat megmarad."
+    kulcspontok:
+      - "A beleegyezés szabadon adott, visszavonható, tájékozott, lelkes és konkrét."
+      - "A csend, a mozdulatlanság és a testi reakció nem beleegyezés."
+      - "Aki erősen ittas, alszik vagy fél, az nem tud beleegyezni."
+      - "A rákérdezés a figyelem jele, és a legtöbb ember vonzónak találja."
+    szakaszok:
+      - cim: "Öt ismérv"
+        szoveg: |
+          Egy elterjedt nemzetközi összefoglalás öt ismérvet ad. Szabadon adott: nincs mögötte nyomás, zsarolás, függő helyzet. Visszavonható: bármikor meggondolhatja magát, az együttlét közepén is. Tájékozott: tudja, mibe megy bele, például hogy lesz-e óvszer. Lelkes: akarja, és nem csak eltűri. Konkrét: az igen arra vonatkozik, amire kimondták. A csókra mondott igen nem jelent igent a többire.
+
+          Az óvszer titokban történő levétele ezért a beleegyezés megsértése: a másik a védett együttlétbe egyezett bele.
+
+          A magyar Büntető Törvénykönyv szexuális erőszaknak minősíti azt is, ha valaki a másik védekezésre vagy akaratnyilvánításra képtelen állapotát használja ki. Ilyen az alvás, az eszméletlenség és a súlyos ittasság.
+      - cim: "Miért nem elég, hogy nem mondott nemet"
+        szoveg: |
+          Fenyegető helyzetben az emberi test egyik alapreakciója a lefagyás. Egy svéd vizsgálatban a szexuális erőszak után sürgősségi ellátásra jelentkező nők 70%-a számolt be arról, hogy a támadás alatt megbénult, és nem tudott sem védekezni, sem megszólalni. Az ellenállás hiánya tehát nem jelent beleegyezést.
+
+          A testbeszéd is félrevezethet. Kutatások szerint a férfiak inkább a nem verbális jelekre hagyatkoznak, a nők inkább szóban jeleznek, és a kettő között sok a félreértés. A nedvesség és a merevedés reflex, a szándékról nem árul el semmit.
+
+          Hosszú kapcsolatban ugyanez érvényes. A házasság vagy az együttélés nem ad állandó igent, és a kötelességből vállalt szex hosszú távon a vágyat rombolja.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Ha a másik elcsendesedik, megmerevedik, elfordul vagy gépiesen reagál, állj meg, és kérdezd meg, mi van vele. A bizonytalan jel megállást jelent."
+      - cim: "Hogyan kérdezz"
+        szoveg: |
+          A rákérdezés akkor töri meg a hangulatot, ha hivatali hangon hangzik el. Működő mondatok: „Jó így?” „Szeretnéd, hogy folytassam?” „Mit szeretnél most?” „Kipróbálnánk ezt?” Ezek az együttlét részei, és a legtöbb ember azt hallja ki belőlük, hogy figyelsz rá.
+
+          A válaszok közül az igen a lelkes igen. A „talán”, a „nem tudom”, a „hát jó” azt jelenti, hogy most nem. Ilyenkor lassíts, vagy válts másra.
+
+          Betty Martin modellje egy további szempontot ad: minden érintésnél érdemes tudni, ki cselekszik, és kinek a kedvéért történik. Ha te érinted a másikat a saját örömödre, az más helyzet, mint ha az ő kedvéért teszed, és mindkettőhöz az ő igenje kell.
+    tevhitek:
+      - tevhit: "Ha rákérdezek, elrontom a hangulatot."
+        teny: "A jól időzített kérdés izgató, mert azt mutatja, hogy a másik öröme érdekel. A hangulatot az rontja el, ha valaki olyasmit kap, amit nem akart."
+      - tevhit: "Ha egyszer belement, akkor végig kell csinálnia."
+        teny: "A beleegyezés bármikor visszavonható. Aki megáll, amikor a másik kéri, az bizalmat épít, és ettől a következő alkalom jobb lesz."
+    gyik:
+      - k: "Mindketten ittunk. Ilyenkor hogy van a beleegyezés?"
+        v: "Egy-két ital mellett lehet érvényes igent mondani. Ha a másik zavartan beszél, bizonytalanul jár, nem követi, mi történik, vagy elalszik, akkor nem tud beleegyezni, bármit mondott korábban. Kétség esetén várjatok másnapig."
+      - k: "A partnerem sosem mond nemet, de nem is lelkes. Mit kezdjek ezzel?"
+        v: "Ez jel, amelyet érdemes komolyan venni. Kérdezd meg semleges helyzetben, hogy mit élvez, és mi az, amit csak a kedvedért tesz. Mondd ki, hogy a nem neked rendben van. Sokan azért nem mondanak nemet, mert korábban megtanulták, hogy ára van."
+      - k: "Mit tegyek, ha közben meggondolom magam?"
+        v: "Mondd ki egyszerűen: „Álljunk meg.” Indokolnod nem kell. Ha szeretnél, ajánlj fel mást, például összebújást. Aki tisztel, megáll, és nem tesz szemrehányást."
+    gyakorlat:
+      cim: "Három kérdés, amely hozzád illik"
+      tipus: reflexio
+      perc: 10
+      lepesek:
+        - "Írj le öt rákérdező mondatot a saját szavaiddal, úgy, ahogy tényleg kimondanád."
+        - "Olvasd fel őket hangosan, és húzd ki, amelyik idegenül hangzik."
+        - "A megmaradtakból válassz hármat, és a következő együttléten használd legalább az egyiket."
+        - "Utána jegyezd fel, hogyan reagált a másik."
+    kviz:
+      - k: "Melyik válasz jelent beleegyezést?"
+        v: ["A hallgatás", "A lelkes, kimondott vagy egyértelműen kifejezett igen", "A „hát jó, legyen”"]
+        helyes: 1
+        m: "A bizonytalan vagy kelletlen válasz azt jelenti, hogy most nem."
+      - k: "Miért nem bizonyítja a beleegyezést, hogy valaki nem ellenkezett?"
+        v: ["Mert fenyegető helyzetben a lefagyás gyakori testi reakció", "Mert az ellenkezés udvariatlanság", "De, bizonyítja"]
+        helyes: 0
+        m: "A vizsgált áldozatok 70%-a számolt be bénultságról a támadás alatt."
+      - k: "Mit jelent, hogy a beleegyezés konkrét?"
+        v: ["Hogy írásba kell foglalni", "Hogy egy alkalomra szól, de mindenre", "Hogy arra vonatkozik, amire kimondták, másra nem"]
+        helyes: 2
+        m: "Az egyik dologra mondott igen nem terjed ki a következőre."
+    szakember:
+      mikor:
+        - "Olyan együttlét történt veled, amelyet nem akartál, és azóta is nyomaszt."
+        - "Felismered, hogy rendszeresen nyomást gyakorolsz a partneredre, vagy rád gyakorolnak."
+        - "Friss szexuális erőszak után: orvosi ellátás 72 órán belül, a fertőzések és a terhesség megelőzése miatt is."
+      kihez: "Áldozatsegítő Vonal: 06 80 225 225 (ingyenes, éjjel-nappal). NANE segélyvonal: 06 80 505 101. Veszélyben: 112."
+    fogalmak:
+      - ["Beleegyezés", "Szabadon adott, tájékozott és visszavonható igen egy konkrét szexuális cselekvésre."]
+      - ["Lefagyás", "Akaratlan mozgás- és beszédképtelenség fenyegető helyzetben. A test védekező reakciója."]
+    kapcsolodo: [L03, L15, L14]
+    forrasok:
+      - "Planned Parenthood. Sexual consent. | https://www.plannedparenthood.org/learn/relationships/sexual-consent"
+      - "Möller A, Söndergaard HP, Helström L (2017). Tonic immobility during sexual assault – a common reaction predicting post-traumatic stress disorder and severe depression. Acta Obstetricia et Gynecologica Scandinavica, 96(8), 932–938. | https://doi.org/10.1111/aogs.13174"
+      - "Jozkowski KN, Peterson ZD, Sanders SA, Dennis B, Reece M (2014). Gender differences in heterosexual college students' conceptualizations and indicators of sexual consent. Journal of Sex Research, 51(8), 904–916."
+      - "Martin B, Dalzen R (2021). The Art of Receiving and Giving: The Wheel of Consent. Eugene: Luminare Press."
+      - "2012. évi C. törvény a Büntető Törvénykönyvről, 196–197. §. | https://net.jogtar.hu/jogszabaly?docid=a1200100.tv"
+
+  - id: L14
+    slug: igenyek-kimondasa
+    cim: "Igények kimondása"
+    osszefoglalo: "Aki elmondja, mit szeret, az elégedettebb a szexuális életével, és a partnere is az. A nehézséget többnyire a szégyen és a másik megbántásától való félelem okozza."
+    kulcspontok:
+      - "A szexuális önfeltárás két úton növeli az elégedettséget: a partnered megtudja, mi kell neked, és nő köztetek a közelség."
+      - "A gondolatolvasás elvárása a csalódás leggyakoribb forrása."
+      - "A kérés ott működik a legjobban, ahol nincs tétje: nem az ágyban, és nem kudarc után."
+      - "A pozitív, konkrét megfogalmazás könnyebben talál nyitott fülre, mint a kritika."
+    szakaszok:
+      - cim: "Miért éri meg"
+        szoveg: |
+          Sheila MacNeil és Sandra Byers hosszú ideje együtt élő párokat vizsgált, és azt találta, hogy aki többet árul el arról, mit szeret és mit nem, az elégedettebb. Ennek két oka van. Az egyik gyakorlati: a partner megtudja, mit érdemes csinálni. A másik érzelmi: a megosztás közelséget teremt, és ez önmagában javítja az együttlétet.
+
+          Egy közel 39 ezer fős felmérésben a szexuálisan elégedett párok abban tértek el a legjobban az elégedetlenektől, hogy beszéltek a szexről: kérdeztek, kértek, dicsértek, és visszajelzést adtak.
+
+          A kérés előtt érdemes tudnod, mit szeretsz. Ha erre nincs válaszod, az első lépés az önfelfedezés: egyedül, sietség nélkül megfigyelni, milyen érintés, tempó és helyzet működik neked.
+      - cim: "Mikor és hol"
+        szoveg: |
+          A legrosszabb időpont a rosszul sikerült együttlét utáni perc. Ilyenkor mindketten sebezhetők vagytok, és bármilyen javaslat kritikának hangzik. Az együttlét közepe rövid irányításra alkalmas, hosszabb beszélgetésre nem.
+
+          Jobb a semleges helyzet: séta, autóút, vacsora utáni beszélgetés. Könnyít, ha nem kell egymás szemébe nézni. Vezesd be előre: „Szeretnék beszélni arról, hogy mi esik jól az ágyban. Nincs baj, csak kíváncsi vagyok rád, és el is mondanék pár dolgot.”
+        kiemeles:
+          tipus: tipp
+          szoveg: "Kezdd azzal, ami jó. „Nagyon szeretem, amikor lassan kezded” után a „kipróbálnám, hogy még tovább húzzuk” már folytatásnak hangzik."
+      - cim: "Hogyan fogalmazz"
+        szoveg: |
+          Beszélj magadról. „Nekem az esik jól, ha…” A „te mindig”, a „te soha” és az összehasonlítás egy korábbi partnerrel védekezést vált ki.
+
+          Kérj konkrétan. A „legyél gyengédebb” homályos. A „szeretném, ha az elején csak a kezeddel érnél hozzám, lassan” követhető.
+
+          Kérj kicsit. Egy alkalomra egy dolog elég. Ha az megvan, jöhet a következő.
+
+          Használj segédeszközt, ha a szavak nehezen jönnek. Megmutathatod a saját kezeddel, vezetheted az övét, adhattok egymásnak pontszámot egytől tízig, vagy kitölthettek külön-külön egy „igen / talán / nem” listát, amelyet utána összevettek.
+
+          Amikor te vagy a hallgató, köszönd meg, és kérdezz vissza. A kérés meghallgatása nem kötelez a teljesítésére.
+    tevhitek:
+      - tevhit: "Ha igazán illünk egymáshoz, magától tudja, mit szeretek."
+        teny: "Az érintési preferenciák annyira egyéniek, hogy kitalálni lehetetlen őket. A jól működő párok abban különböznek, hogy megbeszélik."
+      - tevhit: "Ha elmondom, mit szeretnék, megbántom, mert azt hallja, hogy eddig rosszul csinálta."
+        teny: "A megfogalmazáson múlik. A pozitív, konkrét kérést a legtöbb ember megkönnyebbüléssel fogadja, mert végre tudja, mit tegyen."
+    gyik:
+      - k: "Évek óta ugyanúgy csináljuk, és nem mertem szólni. Hogy kezdjek hozzá most?"
+        v: "Vállald fel a késést: „Régóta szeretnék valamit elmondani, csak nem tudtam, hogyan.” Mondd el, mi jó, aztán egyetlen dolgot, amit kipróbálnál. Ne az elmúlt évekről beszélj, hanem arról, amit ezután szeretnél."
+      - k: "A partnerem megsértődik, ha bármit kérek. Mit tegyek?"
+        v: "Valószínűleg a saját bizonytalanságát érinti a kérés. Mondd ki külön, hogy vonzónak találod, és hogy a kérésed kíváncsiság. Ha így sem megy, kérdezd meg, ő hogyan szeretne ilyesmit hallani tőled."
+      - k: "Nem tudom, mit szeretek. Mit kérjek?"
+        v: "Ilyenkor a kérés maga a kísérletezés: „Próbáljunk ki pár dolgot, és közben mondom, melyik jó.” Az egyéni önfelfedezés is segít, mert ott senkinek nem kell megfelelned."
+    gyakorlat:
+      cim: "Igen / talán / nem lista"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Írjatok közösen egy 20–30 tételes listát érintésekről, helyzetekről és játékokról, a hétköznapitól a merészebbig."
+        - "Külön-külön jelöljétek meg mindegyiket: igen, talán, nem."
+        - "Vessétek össze. A közös igenek az új menü, a közös talánokról érdemes beszélgetni."
+        - "A nemeket nem kell megindokolni, és nem lehet róluk alkudni."
+    kviz:
+      - k: "Mikor a legalkalmasabb hosszabban beszélni a szexuális igényekről?"
+        v: ["Semleges helyzetben, például séta közben", "Közvetlenül egy rosszul sikerült együttlét után", "Vita közben, amikor úgyis minden előjön"]
+        helyes: 0
+        m: "Tét nélküli helyzetben a javaslat nem hangzik kritikának."
+      - k: "Melyik megfogalmazás a leginkább követhető?"
+        v: ["„Legyél figyelmesebb.”", "„Te sosem figyelsz rám.”", "„Szeretném, ha az elején lassan, csak a kezeddel érnél hozzám.”"]
+        helyes: 2
+        m: "A konkrét, pozitív kérésből kiderül, mit kell tenni."
+      - k: "Mit talált MacNeil és Byers a szexuális önfeltárásról?"
+        v: ["Hogy rontja a kapcsolatot, mert sérti a partnert", "Hogy növeli a szexuális elégedettséget", "Hogy csak a kapcsolat elején számít"]
+        helyes: 1
+        m: "A megosztás gyakorlati információt és érzelmi közelséget is ad."
+    szakember:
+      mikor:
+        - "A szexről szóló beszélgetés rendszeresen veszekedésbe vagy hallgatásba fullad."
+        - "Félsz a partnered reakciójától, ha kérsz vagy nemet mondasz."
+        - "A szégyen miatt egyáltalán nem tudsz megszólalni a témában."
+      kihez: "Párterapeuta vagy szexuálpszichológus. Ha félsz a partneredtől, a NANE segélyvonal (06 80 505 101) is segít."
+    fogalmak:
+      - ["Szexuális önfeltárás", "Annak megosztása a partnerrel, hogy mit szeretsz és mit nem a szexben."]
+      - ["Én-üzenet", "Olyan mondat, amely a saját érzésedről és igényedről szól, és nem a másikat minősíti."]
+    kapcsolodo: [L15, L17, L10]
+    forrasok:
+      - "MacNeil S, Byers ES (2009). Role of sexual self-disclosure in the sexual satisfaction of long-term heterosexual couples. Journal of Sex Research, 46(1), 3–14."
+      - "Frederick DA, Lever J, Gillespie BJ, Garcia JR (2017). What keeps passion alive? Sexual satisfaction is associated with sexual communication, mood setting, sexual variety, oral sex, orgasm, and sex frequency in a national U.S. study. Journal of Sex Research, 54(2), 186–201."
+      - "Herbenick D, Fu TC, Arter J, Sanders SA, Dodge B (2018). Women's experiences with genital touching, sexual pleasure, and orgasm: results from a U.S. probability sample of women ages 18 to 94. Journal of Sex & Marital Therapy, 44(2), 201–212."
+
+  - id: L15
+    slug: hatarok
+    cim: "Határok: nemet mondani és nemet fogadni"
+    osszefoglalo: "A határ információ arról, mi jó neked. Ahogyan kimondod, és ahogyan a másikét fogadod, az dönti el, mennyire biztonságos kettőtök között a szex."
+    kulcspontok:
+      - "A nem egy cselekvésre vonatkozik, a másik személyét nem utasítja el."
+      - "A kedves, megnyugtató nem jobbat tesz a kapcsolatnak, mint a kelletlen igen."
+      - "A duzzogás, az alkudozás és a bűntudatkeltés nyomásgyakorlás."
+      - "A határok változnak. Ami tavaly nem volt, idén lehet igen, és fordítva."
+    szakaszok:
+      - cim: "Hogyan mondj nemet"
+        szoveg: |
+          Röviden és egyértelműen. „Ma nincs kedvem.” „Ezt nem szeretném.” Indokolnod nem kötelező, és minél hosszabban magyarázol, annál inkább vitaalapnak tűnik a döntésed.
+
+          Ha a nem a helyzetnek szól, és a másikat szereted, mondd hozzá. „Fáradt vagyok, de szívesen összebújnék.” „Ma nem, szombat délelőtt viszont nagyon.” Kanadai kutatók azt találták, hogy a megnyugtató módon közölt elutasítás után a kapcsolati elégedettség megmarad. A konfliktus elkerülése végett vállalt, kelletlen szex viszont rontja.
+
+          A saját határaidat a testedből ismered fel. Összeszorul a gyomrod, visszatartod a levegőt, megfeszül a vállad, elkalandozik a figyelmed. Ezek jelzik, hogy valami nem jó, még mielőtt megfogalmaznád.
+      - cim: "Hogyan fogadd a nemet"
+        szoveg: |
+          A visszautasítás fáj, és ez rendben van. Az érzésed a tiéd, a te dolgod kezelni, a másik nem tartozik érte jóvátétellel.
+
+          A jó válasz rövid: „Rendben, köszönöm, hogy szóltál.” Utána ne húzódj el sértetten, mert a másik abból azt tanulja meg, hogy a nemnek ára van. Legközelebb igent mond, miközben nemet gondol, és ettől mindkettőtöknek rosszabb lesz a szex.
+
+          Nyomásgyakorlásnak számít a könyörgés, az ismételt rákérdezés, a duzzogás, a „ha szeretnél, megtennéd”, a korábbi szívességek felemlegetése, és az is, ha valaki itatja a másikat. Ezek mind a szabad döntést veszik el.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Ha a partnered a nemed után rendszeresen büntet, megfélemlít vagy erőlteti, amit akar, az bántalmazás. Ilyenkor nem a kommunikációdon kell javítanod. Segítség: NANE segélyvonal, 06 80 505 101."
+      - cim: "Eszközök a határok kezeléséhez"
+        szoveg: |
+          Kemény határ az, amit semmiképp nem akarsz. Puha határ az, ami bizonyos feltételekkel beleférhet. Ha ezeket előre elmondjátok egymásnak, kevesebb a kínos pillanat.
+
+          A közlekedési lámpa egyszerű közös nyelv. Zöld: jó, mehet tovább. Sárga: lassíts, vagy maradj ennél. Piros: állj. Új dolgok kipróbálásakor és intenzívebb játéknál különösen hasznos, mert egy szóval is egyértelmű.
+
+          Új élmény után érdemes néhány mondatban megbeszélni, kinek mi volt jó, és mi nem. A határok tapasztalattal alakulnak, ezért ugyanarra a kérdésre idővel más választ adhatsz.
+    tevhitek:
+      - tevhit: "Ha nemet mondok, megbántom, és eltávolodunk."
+        teny: "A kedvesen közölt nem bizalmat épít, mert a másik tudja, hogy az igened valódi. A távolságot az elfojtott kelletlenség növeli."
+      - tevhit: "Egy kis győzködés belefér, a végén úgyis élvezni fogja."
+        teny: "A győzködéssel kicsikart igen nem szabad döntés. A másik megtanulja belőle, hogy a szava nem számít, és ez a vágyát hosszú távon kioltja."
+    gyik:
+      - k: "Mindig én vagyok, aki nemet mond, és már bűntudatom van. Mit tegyek?"
+        v: "A bűntudat azt jelzi, hogy fontos neked a másik. Segít, ha a nem mellé rendszeresen ajánlasz valamit, ami neked is jó, és ha kimondod, mikor és hogyan lenne kedved. Ha a különbség tartós, a vágykülönbségről szóló lecke ad további eszközöket."
+      - k: "Hogyan kezeljem, hogy a visszautasítás nagyon rosszul esik?"
+        v: "Nevezd meg magadban az érzést: csalódás, szégyen, félelem attól, hogy nem kívánnak. Vegyél pár mély levegőt, és emlékeztesd magad, hogy a nem a mai estének szól. Később, nyugodtan elmondhatod, mit éreztél, szemrehányás nélkül."
+      - k: "Kipróbáltunk valamit, közben rájöttem, hogy mégsem jó. Szólhatok utólag?"
+        v: "Igen, és érdemes. „Azt hittem, tetszeni fog, de nem esett jól, ezt máskor hagyjuk ki.” Ez hasznos információ, és nem vád a másik ellen."
+    gyakorlat:
+      cim: "Nemet mondani kicsiben"
+      tipus: paros
+      perc: 10
+      lepesek:
+        - "Üljetek le egymással szemben. Az egyikőtök kér valami apróságot: megfoghatom a kezed, megölelhetlek, megsimogathatom az arcod."
+        - "A másik felváltva mond igent és nemet, függetlenül attól, mit akarna."
+        - "Aki a nemet kapja, csak ennyit mond: „Köszönöm, hogy szóltál.”"
+        - "Cseréljetek, majd beszéljétek meg, melyik szerep volt nehezebb."
+    kviz:
+      - k: "Mi tesz jobbat a kapcsolatnak a kutatások szerint?"
+        v: ["A kelletlen igen a béke kedvéért", "A megnyugtató módon közölt nem", "A hallgatás"]
+        helyes: 1
+        m: "A konfliktuskerülésből vállalt szex rontja a kapcsolati elégedettséget."
+      - k: "Melyik számít nyomásgyakorlásnak?"
+        v: ["A nem elfogadása egy köszönömmel", "Egy másik időpont felajánlása", "A duzzogás és az ismételt rákérdezés"]
+        helyes: 2
+        m: "Minden, ami árat szab a nemnek, elveszi a szabad döntést."
+      - k: "Mit jelent a sárga a közlekedési lámpa jelrendszerében?"
+        v: ["Lassíts, vagy maradj ennél", "Mehet tovább, erősebben", "Azonnal állj meg"]
+        helyes: 0
+        m: "A sárga figyelmeztetés, a piros a megállás."
+    szakember:
+      mikor:
+        - "Nem tudsz nemet mondani, akkor sem, ha valamit nem akarsz."
+        - "A partnered nem fogadja el a nemet, vagy büntet érte."
+        - "Észreveszed magadon, hogy nyomást gyakorolsz, és nem tudod abbahagyni."
+      kihez: "Pszichológus vagy párterapeuta. Bántalmazás esetén NANE segélyvonal (06 80 505 101) vagy Áldozatsegítő Vonal (06 80 225 225)."
+    fogalmak:
+      - ["Kemény határ", "Olyan dolog, amelyet semmilyen körülmények között nem szeretnél."]
+      - ["Puha határ", "Olyan dolog, amely bizonyos feltételekkel vagy megfelelő helyzetben beleférhet."]
+      - ["Nyomásgyakorlás", "Minden olyan viselkedés, amely árat szab a nemnek, és ezzel elveszi a szabad döntést."]
+    kapcsolodo: [L13, L14, L16]
+    forrasok:
+      - "Kim JJ, Muise A, Impett EA (2018). The relationship implications of rejecting a partner for sex kindly versus having sex reluctantly. Journal of Social and Personal Relationships, 35(4), 485–508."
+      - "Martin B, Dalzen R (2021). The Art of Receiving and Giving: The Wheel of Consent. Eugene: Luminare Press."
+      - "Planned Parenthood. Sexual consent. | https://www.plannedparenthood.org/learn/relationships/sexual-consent"
+
+  - id: L16
+    slug: libidokulonbseg
+    cim: "Libidókülönbség a kapcsolatban"
+    osszefoglalo: "Szinte minden hosszú kapcsolatban eltér, ki mennyit kíván. A különbség kettőtök közös ügye, és a nyomás csak növeli."
+    kulcspontok:
+      - "A vágykülönbség az egyik leggyakoribb ok, amiért párok szexuálterapeutához fordulnak."
+      - "A nyomás fékként hat: minél jobban sürgeted a másikat, annál kevésbé kívánja."
+      - "A heti egynél gyakoribb szex átlagosan már nem jár nagyobb elégedettséggel."
+      - "A szex fogalmának tágítása több megoldást ad, mint a gyakoriságról folytatott alku."
+    szakaszok:
+      - cim: "Miért alakul ki, és miért nem hiba"
+        szoveg: |
+          A vágy függ a hormonoktól, a stressztől, az alvástól, a gyógyszerektől, a testképtől és attól, hogy ki működik spontán vágyból és ki válaszvágyból. Két embernél ezek ritkán esnek egybe, és az évek során változnak is. A különbség ezért várható állapot.
+
+          Az sem igaz, hogy mindig a férfi kíván többet. A kutatások szerint a párok jelentős részében a nő vágya az erősebb, és ilyenkor a helyzetet a nemi szerepek miatti szégyen is nehezíti mindkét oldalon.
+
+          A különbség kettőtök között áll fenn. Egyikőtök vágya sem a helyes mérce, amelyhez a másiknak igazodnia kellene.
+      - cim: "Az üldözés és a visszahúzódás köre"
+        szoveg: |
+          A tipikus kör így néz ki. Aki többet kíván, kezdeményez, visszautasítást kap, megbántódik, és vagy még többször próbálkozik, vagy sértetten visszahúzódik. Aki kevesebbet kíván, az minden érintésben kérést lát, ezért az ölelést és a csókot is kerülni kezdi. Eltűnik a gyengédség, és ezzel az a közeg is, amelyben a vágya megjöhetne.
+
+          Mindketten magányosak lesznek. Az egyik úgy érzi, nem kívánják. A másik úgy, hogy csak a teste kell.
+
+          A kör megszakításához a nyomásnak kell megszűnnie. Ez sokszor azt jelenti, hogy egy időre kimondottan leveszitek a szexet az asztalról, és visszahozzátok a szándék nélküli érintést.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Több mint 30 ezer amerikai adatai szerint a kapcsolatban élők jólléte a heti egy alkalomig nő a szex gyakoriságával, afölött már nem (Muise és mtsai, 2016)."
+      - cim: "Mi működik"
+        szoveg: |
+          Keressétek meg a fékeket. Aki kevesebbet kíván, annál mi áll a vágy útjában: fáradtság, sérelem, fájdalom, unalom, egyenlőtlen teherviselés otthon?
+
+          Tágítsátok a menüt. Ha a szex egyetlen forgatókönyvet jelent, amely behatolással és orgazmussal végződik, akkor arra csak igen vagy nem mondható. Ha belefér a közös zuhany, a masszázs, a kézzel vagy szájjal adott öröm és az, hogy az egyik fél csak jelen van, miközben a másik kielégíti magát, sokkal több alkalomra lehet igent mondani.
+
+          Az önkielégítés legitim megoldás a különbség egy részére, és semmit nem vesz el a kapcsolatból.
+
+          Tervezzetek. A megbeszélt időpont a többet kívánónak biztonságot ad, a kevesebbet kívánónak felkészülési időt.
+
+          Kutatások szerint tartósabb a vágy azoknál a pároknál, ahol mindketten szívesen tesznek a másik öröméért. Ez addig igaz, amíg közben a saját igényeiket sem adják fel.
+    tevhitek:
+      - tevhit: "Akinek kevesebb a vágya, annak kell változnia."
+        teny: "A különbséghez ketten kelletek. A megoldások többsége a helyzeten és a közös szokásokon változtat."
+      - tevhit: "Ha kevesebbet szexelünk, mint mások, baj van a kapcsolatunkkal."
+        teny: "Nincs helyes gyakoriság. Az számít, hogy mindketten elégedettek vagytok-e azzal, ami van."
+    gyik:
+      - k: "A párom hónapok óta nem kíván. Hogyan hozzam szóba vádaskodás nélkül?"
+        v: "Beszélj a saját érzésedről és a kíváncsiságodról: „Hiányzik a közelséged, és szeretném megérteni, mi van veled.” Kérdezd meg, mi nehezíti meg neki. Ne kérj azonnal megoldást, az első beszélgetés célja a megértés."
+      - k: "Én vagyok, aki kevesebbet kíván, és folyton bűntudatom van. Mit tehetek?"
+        v: "A bűntudat fék, tehát tovább csökkenti a vágyat. Segít, ha kimondod a partnerednek, hogy vonzónak találod, és külön azt, hogy mi kellene ahhoz, hogy több kedved legyen. Kezdeményezz te olyan közelséget, amely neked jó."
+      - k: "Megoldás lehet, hogy néha a kedvéért belemegyek?"
+        v: "Lehet, ha jó szívvel teszed, és közben neked is jó, vagy legalább semleges. Ha kelletlenül, a béke kedvéért teszed, az idővel averziót épít. A határ ott van, hogy örömmel adsz-e, vagy áldozatot hozol."
+    gyakorlat:
+      cim: "Szándék nélküli érintés két hétig"
+      tipus: paros
+      perc: 10
+      lepesek:
+        - "Egyezzetek meg: két hétig nincs szex és nincs kezdeményezés."
+        - "Naponta legalább tíz percig érintsétek egymást úgy, hogy nem vezet tovább: ölelés, masszázs, összebújás."
+        - "A harmadik-negyedik napon beszéljétek meg, mi változott a feszültségben."
+        - "A két hét végén döntsétek el közösen, hogyan folytatjátok."
+    kviz:
+      - k: "Hogyan hat a nyomás a kevesebbet kívánó fél vágyára?"
+        v: ["Tovább csökkenti", "Növeli", "Nincs rá hatással"]
+        helyes: 0
+        m: "A nyomás fék, és a gyengédséget is kiszorítja a kapcsolatból."
+      - k: "Mit mutattak ki a szex gyakoriságáról és a jóllétről?"
+        v: ["Minél több, annál jobb, határ nélkül", "A gyakoriság egyáltalán nem számít", "Heti egy alkalomig nő a jóllét, afölött nem"]
+        helyes: 2
+        m: "A több mint 30 ezer fős adatbázisban a heti egy alkalom volt a fordulópont."
+      - k: "Miért segít a szex fogalmának tágítása?"
+        v: ["Mert így ritkábban kell együtt lenni", "Mert több féle közelségre lehet igent mondani", "Mert a behatolás káros"]
+        helyes: 1
+        m: "Egyetlen forgatókönyvre csak igen vagy nem mondható, egy bővebb menüből könnyebb választani."
+    szakember:
+      mikor:
+        - "A téma minden beszélgetésnél veszekedésbe torkollik."
+        - "Fél éve vagy régebb óta nincs szexuális együttlét, és ez legalább egyikőtöket bántja."
+        - "A vágy hirtelen tűnt el, vagy fájdalom, gyógyszer, betegség áll mögötte."
+      kihez: "Párterapeuta vagy szexuálpszichológus. Testi ok gyanújánál háziorvos."
+    fogalmak:
+      - ["Vágykülönbség", "Az az állapot, amikor a pár két tagja tartósan eltérő gyakorisággal vagy módon kívánja a szexet."]
+      - ["Szexuális menü", "Mindazon közös tevékenységek köre, amelyek a pár számára szexnek vagy intim együttlétnek számítanak."]
+    kapcsolodo: [L07, L08, L18]
+    forrasok:
+      - "Mark KP (2015). Sexual desire discrepancy. Current Sexual Health Reports, 7(3), 198–202."
+      - "Muise A, Schimmack U, Impett EA (2016). Sexual frequency predicts greater well-being, but more is not always better. Social Psychological and Personality Science, 7(4), 295–302."
+      - "Muise A, Impett EA, Kogan A, Desmarais S (2013). Keeping the spark alive: being motivated to meet a partner's sexual needs sustains sexual desire in long-term romantic relationships. Social Psychological and Personality Science, 4(3), 267–273."
+
+  - id: L17
+    slug: visszajelzes
+    cim: "Visszajelzés szex közben és után"
+    osszefoglalo: "A partnered abból tud dolgozni, amit jelzel neki. Néhány szó vagy hang közben, és pár mondat utána többet javít az együttléten, mint bármilyen technika."
+    kulcspontok:
+      - "A szóbeli és a nem szóbeli jelzés is együtt jár a nagyobb elégedettséggel."
+      - "Közben rövid, pozitív irányítás működik: ott, lassabban, pont így."
+      - "Az együttlét utáni gyengédség mérhetően növeli a kapcsolati elégedettséget."
+      - "A fájdalmat és a kellemetlenséget azonnal jelezni kell."
+    szakaszok:
+      - cim: "Közben: röviden és pozitívan"
+        szoveg: |
+          Szex közben nincs helye hosszú mondatoknak. Elég egy-két szó, amely megmondja, merre: „Ott.” „Lassabban.” „Maradj így.” „Erősebben.” A pozitív irányítás azt mondja meg, mit csináljon a másik. A „ne így” után viszont találgatnia kell.
+
+          A hangok, a légzés és a mozdulatok ugyanúgy jelzések. Ha vezeted a másik kezét, vagy a csípőddel jelzed a tempót, szavak nélkül is egyértelmű vagy.
+
+          Egy vizsgálat szerint az elégedettebbek többet jeleznek szóban és szavak nélkül is. Akik szoronganak a szexről való beszédtől, azok kevesebbet jeleznek, és kevésbé elégedettek.
+        kiemeles:
+          tipus: tipp
+          szoveg: "Kérdezz úgy, hogy könnyű legyen válaszolni. A „jó így?” kérdésre szinte mindenki igent mond. A „lassabban vagy gyorsabban?” és az „itt vagy feljebb?” valódi információt hoz."
+      - cim: "Után: a perc, amelyik sokat számít"
+        szoveg: |
+          Az együttlét utáni percek hatnak arra, hogyan emlékeztek rá. Kanadai kutatók azt találták, hogy azok a párok, akik utána összebújnak, simogatják egymást és beszélgetnek, elégedettebbek a szexuális életükkel és a kapcsolatukkal is. A hatás a nőknél és a gyerekes pároknál volt a legerősebb.
+
+          Egy másik vizsgálat szerint a szex utáni elégedettségérzés nagyjából két napig mérhető, és akiknél ez erősebb, azok hónapokkal később is elégedettebbek a házasságukkal.
+
+          Intenzívebb vagy új élmény után különösen fontos az utógondozás: takaró, víz, ölelés, néhány megnyugtató mondat.
+      - cim: "Megbeszélés másnap"
+        szoveg: |
+          A részletesebb visszajelzésnek másnap vagy pár nappal később van itt az ideje, semleges helyzetben. Egyszerű szerkezet: két dolog, ami jó volt, és egy, amit legközelebb máshogy próbálnál. A sorrend számít, mert aki előbb azt hallja, mi működött, az nyitottabban hallgatja a javaslatot.
+
+          Ha te kapsz visszajelzést, hallgasd végig, és köszönd meg. A magyarázkodás és a védekezés azt üzeni, hogy legközelebb jobb, ha hallgat.
+
+          Egy dolog nem várhat másnapig. Ha valami fáj, vagy kifejezetten rossz, szólj azonnal. A fájdalom eltűrése megtanítja a testedet, hogy a szextől tartani kell.
+    tevhitek:
+      - tevhit: "Aki közben beszél, az nincs benne igazán."
+        teny: "A rövid jelzés a jelenlét része. A partnered ettől tudja, hogy jó úton jár, és ez őt is felszabadítja."
+      - tevhit: "Ha utólag megbeszéljük, elvész a varázs."
+        teny: "A megbeszélés az, amitől a következő alkalom jobb lesz. A párok, akik beszélnek a szexről, tartósan elégedettebbek."
+    gyik:
+      - k: "Zavarban vagyok, ha hangot kell adnom. Hogyan kezdjem?"
+        v: "Kezdd a légzéssel: engedd, hogy hallható legyen. Utána jöhet egy-egy halk „igen” vagy „mm”. Egyedül, önkielégítés közben is gyakorolhatod, hogy megszokd a saját hangodat."
+      - k: "A partnerem semmit nem jelez. Honnan tudjam, mi jó neki?"
+        v: "Kérdezz választós kérdéseket, és figyeld a testét: a légzés gyorsulását, az izmok megfeszülését, azt, hogy közelebb húzódik-e. Semleges helyzetben mondd el, hogy segítene, ha jelezne, és hogy egy szó vagy egy mozdulat is elég."
+      - k: "Hogyan mondjam el, hogy valami évek óta nem jó, és eddig hallgattam róla?"
+        v: "Vállald a magad részét: „Ezt már korábban el kellett volna mondanom.” Aztán mondd el, mit szeretnél helyette. A hangsúly a jövőn legyen."
+    gyakorlat:
+      cim: "Kettő meg egy"
+      tipus: paros
+      perc: 10
+      lepesek:
+        - "Egy együttlét utáni napon üljetek le tíz percre."
+        - "Mindketten mondjatok két dolgot, ami jó volt, a lehető legkonkrétabban."
+        - "Mindketten mondjatok egy dolgot, amit legközelebb kipróbálnátok vagy máshogy csinálnátok."
+        - "A másik csak ennyit válaszol: „Köszönöm, ezt megjegyzem.”"
+    kviz:
+      - k: "Melyik jelzés a leghasznosabb együttlét közben?"
+        v: ["„Ne így.”", "„Maradj ott, kicsit lassabban.”", "Egy részletes magyarázat arról, mi nem működik"]
+        helyes: 1
+        m: "A rövid, pozitív irányítás megmondja, mit tegyen a másik."
+      - k: "Mit találtak a kutatók az együttlét utáni gyengédségről?"
+        v: ["Nincs mérhető hatása", "Csak a férfiaknak fontos", "Együtt jár a nagyobb szexuális és kapcsolati elégedettséggel"]
+        helyes: 2
+        m: "Az összebújás és a beszélgetés hatása a nőknél és a gyerekes pároknál volt a legerősebb."
+      - k: "Mit kell azonnal jelezni, és nem másnap megbeszélni?"
+        v: ["A fájdalmat", "Hogy más pozíciót próbálnál ki", "Hogy legközelebb más zenét szeretnél"]
+        helyes: 0
+        m: "A fájdalom eltűrése félelmet épít a szex köré."
+    szakember:
+      mikor:
+        - "A szexről szóló visszajelzés rendszeresen sértődéssel vagy veszekedéssel végződik."
+        - "Együttlét után gyakran tör rád szomorúság, ingerültség vagy üresség."
+        - "A fájdalmat rendszeresen eltűröd, mert nem mersz szólni."
+      kihez: "Párterapeuta vagy szexuálpszichológus. Fájdalom esetén előbb nőgyógyász vagy urológus."
+    fogalmak:
+      - ["Utógondozás", "Az együttlét utáni gyengéd figyelem: ölelés, megnyugtató szavak, pihenés."]
+      - ["Pozitív irányítás", "Olyan visszajelzés, amely azt mondja meg, mit csináljon a másik, és nem azt, hogy mit ne."]
+    kapcsolodo: [L14, L04, L15]
+    forrasok:
+      - "Babin EA (2013). An examination of predictors of nonverbal and verbal communication of pleasure during sex and sexual satisfaction. Journal of Social and Personal Relationships, 30(3), 270–292."
+      - "Muise A, Giang E, Impett EA (2014). Post sex affectionate exchanges promote sexual and relationship satisfaction. Archives of Sexual Behavior, 43(7), 1391–1402."
+      - "Meltzer AL, Makhanova A, Hicks LL, French JE, McNulty JK, Bradbury TN (2017). Quantifying the sexual afterglow: the lingering benefits of sex and their implications for pair-bonded relationships. Psychological Science, 28(5), 587–598."
+
+  - id: L18
+    slug: vagy-hosszu-kapcsolatban
+    cim: "Vágy fenntartása hosszú kapcsolatban"
+    osszefoglalo: "A kezdeti szenvedély csökkenése természetes folyamat. A vágy hosszú távon abból táplálkozik, amit tesztek érte: újdonság, figyelem, beszélgetés, saját élet."
+    kulcspontok:
+      - "A spontán vágy az évek során a legtöbb párnál csökken, és ez várható folyamat."
+      - "A tartósan elégedett párok változatosabban szexelnek, többet beszélnek róla, és hangulatot teremtenek."
+      - "A közös új élmények a hálószobán kívül is növelik a vágyat."
+      - "Aki a jó szexet közös munka eredményének tartja, az jobban viseli a nehezebb időszakokat."
+    szakaszok:
+      - cim: "Mi történik az évek alatt"
+        szoveg: |
+          Egy német vizsgálat a kapcsolat hosszának függvényében nézte a vágyat. A nők szexuális vágya a kapcsolat előrehaladtával csökkent, a férfiaké stabilabb maradt. A gyengédség iránti igény fordítva alakult: a nőknél megmaradt, a férfiaknál csökkent. Ezek átlagok, de jól mutatják, hogy az idő önmagában átrendezi az igényeket.
+
+          A kapcsolat elején az újdonság és a bizonytalanság hajtja a vágyat. Ezek helyére később a biztonság és az ismerősség kerül, amelyek a kötődésnek jót tesznek, a vágynak kevésbé. Esther Perel párterapeuta szerint a vágyhoz némi távolság kell: az, hogy a másikat külön emberként lásd, akinek saját világa van.
+      - cim: "Mit csinálnak másként az elégedett párok"
+        szoveg: |
+          Egy felmérés közel 39 ezer, legalább három éve együtt élő embert kérdezett. Azok, akiknek a szenvedélye megmaradt, többféle dolgot csináltak az ágyban, gyakrabban adtak és kaptak orális szexet, törődtek a hangulattal (zene, fény, üzenet napközben), beszéltek a szexről, és az együttlét alatt is kimondták, hogy szeretik egymást.
+
+          Egy másik kutatás a hálószobán kívül nézett szét. Azokon a napokon, amikor a párok valami újat, kihívást jelentőt csináltak együtt, erősebb volt a vágyuk, és nagyobb eséllyel szexeltek. Egy új útvonal, egy közös tanfolyam, egy ismeretlen város ugyanazt az élményt adja vissza, mint a kapcsolat eleje: újat tanulsz a másikról és magadról.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Azokon a napokon, amikor a párok új, tágító élményt éltek át együtt, erősebb vágyról számoltak be, és nagyobb eséllyel volt együttlétük (Muise és mtsai, 2019)."
+      - cim: "Szemlélet és szokások"
+        szoveg: |
+          Számít, mit gondolsz arról, honnan jön a jó szex. Akik szerint ez a megfelelő partner megtalálásán múlik, azok a nehezebb időszakot a kapcsolat hibájának látják. Akik szerint a jó szex közös erőfeszítés eredménye, azok ilyenkor dolgozni kezdenek rajta, és kutatások szerint elégedettebbek maradnak.
+
+          Néhány szokás, amely működik: rendszeres, védett idő kettesben. Érintés a hétköznapokban, amely nem vezet tovább. Időnként egy új elem: másik helyszín, másik napszak, egy játék, egy kimondott fantázia. Saját hobbi, barátok és célok, hogy legyen mit hozni a kapcsolatba.
+
+          Kisgyerek, betegség, munkahelyi válság idején a vágy visszaesése természetes. Ilyenkor a gyengédség megtartása a cél, a gyakoriság később rendeződik.
+    tevhitek:
+      - tevhit: "Ha elmúlt a kezdeti szenvedély, elmúlt a szerelem."
+        teny: "A kezdeti intenzitás csökkenése szinte minden kapcsolatban bekövetkezik. A vágy más formában, tudatos odafigyeléssel fenntartható."
+      - tevhit: "A jó szexnek spontánnak kell lennie."
+        teny: "Hosszú kapcsolatban a legtöbb jó együttlétet megelőzi valamilyen készülés: időpont, hangulat, ráhangolódás."
+    gyik:
+      - k: "Tíz éve vagyunk együtt, és unalmas lett. Hol kezdjük?"
+        v: "Egy apró változtatással, amely nem ijesztő: másik szoba, másik napszak, lámpafény helyett gyertya. Mellé egy beszélgetés arról, mit próbálnátok ki. A nagy, egyszeri gesztusoknál többet ér a kis újdonságok sora."
+      - k: "Kisgyerekünk van, és nincs se idő, se energia. Reménytelen?"
+        v: "Nem, de ez az időszak más szabályok szerint működik. A rövid, tervezett alkalmak és a szex nélküli gyengédség tartja életben a kapcsolatot. Az alvás visszatérésével a vágy is visszajön, ha addig megmarad köztetek az érintés."
+      - k: "Segít, ha egy időre külön programokat csinálunk?"
+        v: "Igen. Ha saját élményeid vannak, a partnered újra kíváncsi lehet rád. A külön töltött idő akkor árt, ha menekülés a kapcsolatból. Ha feltöltődés, akkor használ."
+    gyakorlat:
+      cim: "Egy új dolog havonta"
+      tipus: paros
+      perc: 20
+      lepesek:
+        - "Írjatok külön-külön öt dolgot, amit még nem csináltatok együtt, és kipróbálnátok. Legalább kettő ne a hálószobáról szóljon."
+        - "Olvassátok fel egymásnak, és válasszatok egyet, amelyre mindketten igent mondtok."
+        - "Tűzzetek ki rá időpontot két héten belül."
+        - "Utána beszéljétek meg, milyen volt, és válasszátok ki a következőt."
+    kviz:
+      - k: "Mi jellemezte a tartósan szenvedélyes párokat a nagy felmérésben?"
+        v: ["Kevesebbet beszéltek a szexről", "Mindig spontán szexeltek", "Változatosság, hangulatteremtés és beszélgetés a szexről"]
+        helyes: 2
+        m: "A szenvedély megmaradása a szokásaikkal függött össze."
+      - k: "Hogyan hatnak a közös új élmények a vágyra?"
+        v: ["Növelik, a hálószobán kívüli élmények is", "Csökkentik, mert elfárasztanak", "Csak akkor hatnak, ha szexuális jellegűek"]
+        helyes: 0
+        m: "Az újdonság a kapcsolat elejének élményét adja vissza."
+      - k: "Melyik szemlélet jár nagyobb elégedettséggel?"
+        v: ["A jó szex a megfelelő partneren múlik", "A jó szex közös erőfeszítés eredménye", "A jó szex szerencse dolga"]
+        helyes: 1
+        m: "Aki munkának és tanulásnak látja, az a nehéz időszakokban cselekszik, és nem a kapcsolatot kérdőjelezi meg."
+    szakember:
+      mikor:
+        - "Egy éve vagy régebb óta nincs szexuális együttlét, és ez legalább egyikőtöket bántja."
+        - "A közelség hiánya miatt felmerült a szakítás vagy a kapcsolaton kívüli viszony."
+        - "A vágy elvesztése mögött kimondatlan sérelem vagy bizalomvesztés áll."
+      kihez: "Párterapeuta vagy szexuálpszichológus."
+    fogalmak:
+      - ["Tágító élmény", "Új, kihívást jelentő közös tevékenység, amely által többet tudsz meg magadról és a másikról."]
+      - ["Fejlődési szemlélet", "Az a meggyőződés, hogy a jó szex tanulható, és közös munkával alakítható."]
+    kapcsolodo: [L16, L14, L07]
+    forrasok:
+      - "Klusmann D (2002). Sexual motivation and the duration of partnership. Archives of Sexual Behavior, 31(3), 275–287."
+      - "Frederick DA, Lever J, Gillespie BJ, Garcia JR (2017). What keeps passion alive? Sexual satisfaction is associated with sexual communication, mood setting, sexual variety, oral sex, orgasm, and sex frequency in a national U.S. study. Journal of Sex Research, 54(2), 186–201."
+      - "Muise A, Harasymchuk C, Day LC, Bacev-Giles C, Gere J, Impett EA (2019). Broadening your horizons: self-expanding activities promote desire and satisfaction in established romantic relationships. Journal of Personality and Social Psychology, 116(2), 237–258."
+      - "Maxwell JA, Muise A, MacDonald G, Day LC, Rosen NO, Impett EA (2017). How implicit theories of sexuality shape sexual and relationship well-being. Journal of Personality and Social Psychology, 112(2), 238–279."
+      - "Perel E (2006). Mating in Captivity: Reconciling the Erotic and the Domestic. New York: HarperCollins."

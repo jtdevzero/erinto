@@ -1,0 +1,530 @@
+piller:
+  id: sokfeleseg
+  cim: "Sokféleség"
+  leiras: "Orientáció és identitás, aszexualitás, kink, nem-monogám kapcsolatok, szex betegséggel és fogyatékossággal, és az, hogyan alakítja a kultúra, amit természetesnek tartunk."
+  felulvizsgalva: "2026-12-25"
+
+leckek:
+  - id: L31
+    slug: orientacio-es-identitas
+    cim: "Szexuális orientáció és nemi identitás"
+    osszefoglalo: "Az, hogy kihez vonzódsz, és az, hogy milyen neműnek éled meg magad, két külön dolog. Mindkettő sokféle lehet, és egyik sem betegség."
+    kulcspontok:
+      - "Az orientációnak három rétege van, amelyek nem mindig esnek egybe: vonzalom, viselkedés és önazonosság."
+      - "A WHO 1990-ben törölte a homoszexualitást a betegségek közül, és a transzneműséget ma már nem sorolja a mentális zavarok közé."
+      - "Az orientáció megváltoztatását ígérő „terápiák” hatástalanok, és ártanak."
+      - "A rosszabb lelki egészségi mutatók oka a kirekesztés okozta tartós stressz."
+    szakaszok:
+      - cim: "Három réteg"
+        szoveg: |
+          Az orientáció három dologból áll. A vonzalom az, hogy kihez húz érzelmileg és szexuálisan. A viselkedés az, hogy kivel van szexuális kapcsolatod. Az önazonosság az, hogy minek nevezed magad. Sok embernél ez a három egybeesik, sokaknál nem: van, akinek volt azonos nemű élménye, és heteroszexuálisnak tartja magát, és van, aki soha nem élte meg a vonzalmát.
+
+          Egy 30 országra kiterjedő 2023-as felmérésben a felnőttek átlagosan 9%-a sorolta magát az LMBT+ közösséghez. Az orientációk közül a biszexuális volt a leggyakoribb válasz.
+
+          Az orientáció okairól szóló legalaposabb áttekintés szerint egyetlen ok nem ismert. Öröklött és magzati tényezők bizonyítottan szerepet játszanak, a nevelési stílus és a választás viszont nem magyarázza. Az orientáció az élet során változhat is: egy tízéves követéses vizsgálatban a nem heteroszexuális nők kétharmada legalább egyszer más címkét választott magának.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "30 ország felnőttjeinek átlagosan 9%-a azonosítja magát az LMBT+ közösség tagjaként: 3% leszbikus vagy meleg, 4% biszexuális, 1% pánszexuális, 1% aszexuális (Ipsos, 2023)."
+      - cim: "A nemi identitás külön kérdés"
+        szoveg: |
+          Négy dolgot érdemes szétválasztani. A biológiai nem a test jellemzőit jelenti. A nemi identitás az, hogy belül milyen neműnek éled meg magad. A nemi kifejezés az, ahogyan ezt megmutatod. Az orientáció pedig az, hogy kihez vonzódsz. A cisznemű ember nemi identitása megegyezik a születésekor megállapított nemével, a transznemű emberé eltér tőle, a nem bináris ember egyik kategóriába sem sorolja magát teljesen.
+
+          A WHO betegségosztályozása a nemi identitás eltérését 2019 óta a szexuális egészséggel kapcsolatos állapotok között tartja számon, a mentális zavarok fejezetéből kikerült.
+
+          Egy transznemű ember orientációja bármilyen lehet. Ha a partnered transznemű, a legfontosabb, hogy megkérdezd, milyen szavakat használ a testére, és milyen érintés esik jól neki.
+      - cim: "Kisebbségi stressz és elfogadás"
+        szoveg: |
+          A leszbikus, meleg, biszexuális és transznemű emberek körében gyakoribb a szorongás és a depresszió. Ilan Meyer modellje szerint ennek oka a tartós, többletként jelentkező stressz: az előítélet, a rejtőzködés terhe, a visszautasítástól való félelem és a magukra vett rosszallás. Elfogadó közegben a különbség csökken.
+
+          Az orientáció megváltoztatását ígérő beavatkozásokról az Amerikai Pszichológiai Társaság áttekintése megállapította, hogy hatásosságukra nincs bizonyíték, és lelki károkat okozhatnak.
+
+          Az előbújás mindenkinek a saját döntése és a saját tempója. Ha valaki neked mondja el, köszönd meg a bizalmát, kérdezd meg, mire van szüksége, és ne add tovább, amit megtudtál. Magyarországon a Háttér Társaság lelkisegély-szolgálata naponta 18 és 23 óra között hívható a 137 37-es ingyenes számon.
+    tevhitek:
+      - tevhit: "A homoszexualitás választás vagy a nevelés eredménye."
+        teny: "A kutatások szerint az orientáció nem választás, és a nevelési stílus nem magyarázza. Öröklött és magzati tényezők szerepet játszanak, egyetlen ok nem ismert."
+      - tevhit: "A biszexualitás átmeneti állapot vagy bizonytalanság."
+        teny: "A biszexualitás önálló orientáció. A felmérésekben ez a leggyakoribb nem heteroszexuális önazonosság."
+    gyik:
+      - k: "Volt azonos nemű élményem vagy fantáziám. Akkor meleg vagyok?"
+        v: "Ebből még nem következik semmi. Egy élmény vagy egy fantázia nem azonos az önazonossággal. A címkét te választod, akkor, amikor hasznosnak érzed, és meg is változtathatod."
+      - k: "Hogyan reagáljak, ha valaki előbújik nekem?"
+        v: "Köszönd meg, hogy elmondta. Kérdezd meg, kinek mondta még el, és mire van szüksége tőled. Ne tégy fel a testére vagy a szexuális életére vonatkozó kérdéseket, amelyeket másnak sem tennél fel, és ne add tovább."
+      - k: "Milyen szavakat használjak egy transznemű partner testére?"
+        v: "Azokat, amelyeket ő használ. Kérdezd meg egyszer, nyugodt helyzetben, és tartsd magad hozzá. Sok transznemű embernek egyes testrészei érintése kellemetlen érzést kelt, ezért itt a szokásosnál is többet ér a rákérdezés."
+    gyakorlat:
+      cim: "Három vonal"
+      tipus: reflexio
+      perc: 10
+      lepesek:
+        - "Húzz három vízszintes vonalat, és írd föléjük: vonzalom, viselkedés, önazonosság."
+        - "Mindegyiken jelöld be, hol állsz ma a „csak az ellenkező nem” és a „csak a saját nemem” végpontok között."
+        - "Más színnel jelöld be, hol álltál tíz évvel ezelőtt."
+        - "Írd le egy mondatban, mit gondolsz a különbségről, ha van."
+    kviz:
+      - k: "Melyik három réteget érdemes megkülönböztetni az orientációban?"
+        v: ["Vonzalom, viselkedés, önazonosság", "Gének, hormonok, nevelés", "Múlt, jelen, jövő"]
+        helyes: 0
+        m: "A három nem mindig esik egybe, ezért az élmény vagy a fantázia még nem jelent önazonosságot."
+      - k: "Mi magyarázza a kisebbségi stressz modellje szerint a rosszabb lelki egészségi mutatókat?"
+        v: ["Maga az orientáció", "Az előítélet és a rejtőzködés okozta tartós többletstressz", "A kevesebb párkapcsolat"]
+        helyes: 1
+        m: "Elfogadó közegben a különbség csökken."
+      - k: "Mit állapított meg a szakmai áttekintés az orientáció megváltoztatását ígérő beavatkozásokról?"
+        v: ["Az esetek felében hatásosak", "Csak fiataloknál működnek", "Hatásosságukra nincs bizonyíték, és árthatnak"]
+        helyes: 2
+        m: "Az Amerikai Pszichológiai Társaság 2009-es jelentése szerint."
+    szakember:
+      mikor:
+        - "Az orientációd vagy a nemi identitásod miatt tartós szorongást vagy szégyent érzel."
+        - "A családod vagy a környezeted elutasít, zaklat vagy fenyeget."
+        - "A tested és a megélt nemed közötti eltérés szenvedést okoz."
+      kihez: "LMBTQ-elfogadó szemléletű pszichológus. Háttér Társaság lelkisegély-szolgálata: 137 37 (naponta 18–23 óra)."
+    fogalmak:
+      - ["Szexuális orientáció", "Az, hogy valaki kihez vonzódik érzelmileg és szexuálisan."]
+      - ["Nemi identitás", "Az, hogy valaki belül milyen neműnek éli meg magát."]
+      - ["Cisznemű", "Olyan ember, akinek a nemi identitása megegyezik a születésekor megállapított nemével."]
+      - ["Kisebbségi stressz", "Az előítéletből, a rejtőzködésből és a kirekesztéstől való félelemből fakadó tartós többletstressz."]
+    kapcsolodo: [L09, L10, L32]
+    forrasok:
+      - "Bailey JM, Vasey PL, Diamond LM, Breedlove SM, Vilain E, Epprecht M (2016). Sexual orientation, controversy, and science. Psychological Science in the Public Interest, 17(2), 45–101."
+      - "Meyer IH (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: conceptual issues and research evidence. Psychological Bulletin, 129(5), 674–697."
+      - "Diamond LM (2008). Sexual Fluidity: Understanding Women's Love and Desire. Cambridge: Harvard University Press."
+      - "American Psychological Association (2009). Report of the APA Task Force on Appropriate Therapeutic Responses to Sexual Orientation. Washington: APA."
+      - "Ipsos (2023). LGBT+ Pride 2023: A 30-Country Ipsos Global Advisor Survey."
+      - "World Health Organization (2019). ICD-11: Conditions related to sexual health. | https://icd.who.int/"
+      - "Háttér Társaság. Információs és Lelkisegély Szolgálat. | https://en.hatter.hu/about-us/contact-us"
+
+  - id: L32
+    slug: aszexualitas
+    cim: "Aszexualitás és a vágy spektruma"
+    osszefoglalo: "Vannak, akik ritkán vagy soha nem éreznek szexuális vonzalmat. Ez orientáció, amely mellett lehet szerelem, párkapcsolat és akár szexuális élet is."
+    kulcspontok:
+      - "Az aszexualitás a szexuális vonzalom hiánya. A szex elutasítása nem feltétele."
+      - "Egy brit országos mintában az emberek nagyjából 1%-a mondta, hogy soha senki iránt nem érzett szexuális vonzalmat."
+      - "A romantikus és a szexuális vonzalom külön utakon jár."
+      - "Az alacsony vágy akkor orvosi kérdés, ha szenvedést okoz, vagy hirtelen változásként jelentkezik."
+    szakaszok:
+      - cim: "Mi az, és mi nem"
+        szoveg: |
+          Aszexuális az, aki nem vagy csak nagyon ritkán érez szexuális vonzalmat mások iránt. Egy több mint 18 ezer fős brit országos felmérésben a válaszadók 1,05%-a mondta ezt magáról.
+
+          Az aszexualitás nem azonos a cölibátussal, amely döntés. Nem azonos a vágyzavarral sem, amely szenvedéssel jár, és többnyire változásként jelentkezik. A kutatások szerint az aszexuális emberek teste ugyanúgy reagál a szexuális ingerre, mint másoké, a hormonszintjük átlagos. Sokan közülük végeznek önkielégítést, és van, aki a partnere kedvéért, a közelségért vagy gyerekvállalás miatt szexuális életet is él.
+
+          A pszichiátriai diagnosztika is figyelembe veszi ezt: ha valaki aszexuálisként azonosítja magát, a vágy hiánya nála nem minősül zavarnak.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Egy több mint 18 ezer fős brit országos mintában a válaszadók 1,05%-a mondta, hogy soha senki iránt nem érzett szexuális vonzalmat (Bogaert, 2004)."
+      - cim: "A spektrum"
+        szoveg: |
+          Az aszexualitás és a szokásos értelemben vett szexuális vonzalom között átmenetek vannak. A demiszexuális ember csak akkor érez szexuális vonzalmat, ha előbb erős érzelmi kötődés alakult ki. A szürke-aszexuális ember ritkán, gyengén vagy csak különleges körülmények között.
+
+          A romantikus vonzalom külön dimenzió. Lehet valaki aszexuális, és közben szerelmes, kapcsolatra vágyó, akár az ellenkező, akár a saját neme iránt. Az aromantikus ember a szerelmi vonzalmat nem éli meg, ami nem zárja ki a mély barátságot és a ragaszkodást.
+
+          A szexhez való viszony is eltérő. Van, akit a szex gondolata taszít, van, akinek közömbös, és van, aki bizonyos helyzetekben szívesen vesz részt benne.
+      - cim: "Kapcsolatban"
+        szoveg: |
+          Ha egy párban az egyik fél aszexuális, a kérdés ugyanaz, mint bármely vágykülönbségnél, csak élesebben: mi fér bele mindkettőtöknek? Ehhez őszintén ki kell mondani, mit jelent kinek a szex, és milyen közelségre van igény. Sok ilyen pár talál működő megoldást: az érintés és a gyengédség más formái, megegyezés a gyakoriságról, önkielégítés, néhányuknál nyitott megállapodás.
+
+          A nyomás itt sem működik. Az aszexualitás nem múlik el attól, hogy valaki „megpróbálja megszokni”.
+
+          Honnan tudhatod, hogy aszexuális vagy, vagy alacsony a vágyad? Ha mindig is így működtél, és ez nem okoz neked szenvedést, az inkább orientációra utal. Ha a vágyad korábban megvolt, és eltűnt, annak érdemes az okát megkeresni.
+    tevhitek:
+      - tevhit: "Az aszexuális ember csak még nem találta meg az igazit."
+        teny: "Az aszexualitás tartós orientáció. A megfelelő partner hiánya ugyanúgy nem magyarázza, ahogy a heteroszexualitást sem."
+      - tevhit: "Az aszexualitás hormonzavar vagy trauma következménye."
+        teny: "Az aszexuális emberek hormonszintje és testi szexuális válasza a vizsgálatok szerint nem tér el az átlagtól, és a többségük nem élt át traumát."
+    gyik:
+      - k: "Lehet valaki aszexuális úgy, hogy közben élvezi a szexet?"
+        v: "Igen. Az aszexualitás a vonzalomról szól, vagyis arról, hogy vágyódsz-e valakire szexuálisan. A testi öröm ettől független, és van, aki a közelség vagy az érzetek miatt szívesen vesz részt benne."
+      - k: "A partnerem aszexuális. Szeret engem?"
+        v: "A szerelem és a szexuális vonzalom két külön rendszer. Az, hogy nem kíván szexuálisan, a kötődéséről és az érzéseiről semmit nem mond. Kérdezd meg, ő miből érzi a közelséget, és mondd el, te miből."
+      - k: "Hogyan mondjam el egy új ismerősnek?"
+        v: "Akkor, amikor a kapcsolat kezd komolyra fordulni, egyszerű szavakkal: nem érzek szexuális vonzalmat, ez nálam így működik, és ezt jelenti a gyakorlatban. Érdemes hozzátenni, mi az, ami neked fontos egy kapcsolatban."
+    gyakorlat:
+      cim: "Vonzalmak szétválasztása"
+      tipus: reflexio
+      perc: 10
+      lepesek:
+        - "Írj fel három embert, akihez valaha erősen vonzódtál."
+        - "Mindegyiknél jelöld meg, milyen vonzalom volt: esztétikai (szép volt ránézni), érzéki (hozzá akartál érni), romantikus (vele akartál lenni), szexuális (kívántad)."
+        - "Nézd meg, melyik fajta ismétlődik, és melyik hiányzik."
+        - "Írd le egy mondatban, mit mond ez arról, mire vágysz egy kapcsolatban."
+    kviz:
+      - k: "Mit jelent az aszexualitás?"
+        v: ["A szex elutasítását", "A szexuális vonzalom hiányát vagy ritkaságát", "Az orgazmusra való képtelenséget"]
+        helyes: 1
+        m: "A testi válasz és az öröm ettől függetlenül működhet."
+      - k: "Ki a demiszexuális?"
+        v: ["Aki mindkét nemhez vonzódik", "Aki soha nem érez vonzalmat", "Aki csak erős érzelmi kötődés után érez szexuális vonzalmat"]
+        helyes: 2
+        m: "A demiszexualitás az aszexuális spektrum része."
+      - k: "Mi utal inkább vágyzavarra, mint aszexualitásra?"
+        v: ["Ha a vágy korábban megvolt, eltűnt, és ez szenvedést okoz", "Ha valaki mindig is így működött", "Ha valaki szerelmes tud lenni"]
+        helyes: 0
+        m: "A változás és a szenvedés a két fő megkülönböztető jel."
+    szakember:
+      mikor:
+        - "A vágyad korábban megvolt, és hirtelen vagy fokozatosan eltűnt."
+        - "A vágy hiánya neked okoz szenvedést."
+        - "A kapcsolatodban nyomást gyakorolnak rád, vagy a különbség tartós feszültséget okoz."
+      kihez: "Változás esetén háziorvos. Kapcsolati kérdésben olyan párterapeuta vagy szexuálpszichológus, aki ismeri az aszexualitást."
+    fogalmak:
+      - ["Demiszexualitás", "Olyan orientáció, amelynél a szexuális vonzalom csak erős érzelmi kötődés után jelenik meg."]
+      - ["Romantikus orientáció", "Az, hogy valaki ki iránt érez szerelmi vonzalmat. Eltérhet a szexuális orientációtól."]
+      - ["Szürke-aszexualitás", "A ritkán, gyengén vagy csak különleges körülmények között megjelenő szexuális vonzalom."]
+    kapcsolodo: [L07, L16, L31]
+    forrasok:
+      - "Bogaert AF (2004). Asexuality: prevalence and associated factors in a national probability sample. Journal of Sex Research, 41(3), 279–287."
+      - "Brotto LA, Yule M (2017). Asexuality: sexual orientation, paraphilia, sexual dysfunction, or none of the above? Archives of Sexual Behavior, 46(3), 619–627."
+      - "Brotto LA, Yule MA (2011). Physiological and subjective sexual arousal in self-identified asexual women. Archives of Sexual Behavior, 40(4), 699–712."
+      - "American Psychiatric Association (2013). Diagnostic and Statistical Manual of Mental Disorders, 5. kiadás (DSM-5). Arlington: APA."
+      - "The Asexual Visibility and Education Network (AVEN). | https://www.asexuality.org"
+
+  - id: L33
+    slug: kink-es-bdsm
+    cim: "Kink és BDSM: alapok, egyeztetés, biztonság"
+    osszefoglalo: "A hatalommal, az érzetekkel és a szerepekkel való játék sokkal gyakoribb, mint hinnéd. Attól biztonságos, hogy előre megbeszélitek, közben figyeltek egymásra, utána pedig gondoskodtok egymásról."
+    kulcspontok:
+      - "Egy belga reprezentatív felmérésben a felnőttek 46,8%-a már kipróbált legalább egy ilyen jellegű dolgot."
+      - "A beleegyezésen alapuló kink nem zavar, és a gyakorlóinak lelki egészsége nem rosszabb az átlagnál."
+      - "Három alap: előzetes egyeztetés, stopszó, utógondozás."
+      - "A nyak szorításának nincs biztonságos módja."
+    szakaszok:
+      - cim: "Mennyire gyakori, és mit ad"
+        szoveg: |
+          A BDSM betűszó három párt takar: kötözés és fegyelmezés, dominancia és alávetettség, szadizmus és mazochizmus. A kink ennél tágabb szó, minden szokatlanabb szexuális érdeklődést jelöl.
+
+          Egy 1027 fős belga reprezentatív felmérésben a válaszadók 46,8%-a már kipróbált legalább egy ilyen jellegű dolgot, további 22% fantáziált róla. Rendszeresen 12,5% csinált ilyesmit, és 7,6% tartotta magát gyakorlónak.
+
+          A diagnosztikai rendszerek szerint egy szokatlan érdeklődés csak akkor zavar, ha szenvedést okoz, vagy nem beleegyező embert érint. Egy holland vizsgálatban a gyakorlók az átlagnál kevésbé voltak szorongók, nyitottabbak voltak, és jobb közérzetről számoltak be.
+
+          Akik élvezik, többnyire a bizalmat, az intenzitást, a teljes figyelmet és azt nevezik meg, hogy egy időre letehetik vagy átvehetik az irányítást.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A belga felnőttek 46,8%-a kipróbált már legalább egy BDSM-jellegű dolgot, 12,5% rendszeresen csinál ilyet, 7,6% tartja magát gyakorlónak (Holvoet és mtsai, 2017)."
+      - cim: "Egyeztetés, stopszó, utógondozás"
+        szoveg: |
+          Előtte beszéljétek meg józanul, mi fér bele és mi nem, van-e egészségi korlát (ízület, vérnyomás, szorongás), és meddig tart a játék. Az „igen / talán / nem” lista erre jó kiindulás.
+
+          A stopszó olyan szó, amely a játékon kívülről jön, és azonnali megállást jelent. A közlekedési lámpa egyszerű és egyértelmű: sárga a lassítás, piros a megállás. Ha valaki nem tud beszélni, előre megbeszélt kézjel vagy egy leejthető tárgy helyettesíti.
+
+          A keretet az alávetett fél határai adják. A vezető fél felelőssége a folyamatos figyelem: a légzés, a bőrszín, a válaszok követése és a rendszeres rákérdezés.
+
+          Utána jön az utógondozás: takaró, víz, ölelés, néhány megnyugtató mondat. Intenzív élmény után órákkal vagy egy-két nappal később hangulatesés jelentkezhet, mindkét félnél. Ez ismert jelenség, érdemes másnap rákérdezni, hogy van a másik.
+      - cim: "Biztonsági alapszabályok"
+        szoveg: |
+          Kötözésnél legyen kéznél tompa végű olló. Megkötözött embert soha ne hagyj egyedül. A kötés alá férjen be két ujj, és ne fusson a nyakon vagy közvetlenül az ízületen. Zsibbadás, hideg vagy elszíneződött végtag esetén azonnal oldjátok ki.
+
+          Ütés csak húsos területre kerüljön, vagyis a fenékre és a combra. A vesetájat, a gerincet, az ízületeket és a fejet kerülni kell.
+
+          Játék közben ne igyatok alkoholt, mert tompítja az ítélőképességet és a fájdalom jelzését.
+
+          Fotó és videó külön beleegyezést kíván, és arról is meg kell egyezni, mi lesz vele később.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "A nyak szorítása, a fojtás semmilyen formában nem biztonságos. Néhány másodperc alatt eszméletvesztést, szívritmuszavart és maradandó károsodást okozhat, figyelmeztető jel nélkül. Egy igazságügyi orvosi áttekintés szerint a BDSM-hez köthető halálesetek leggyakoribb oka."
+    tevhitek:
+      - tevhit: "Aki ilyesmit szeret, azzal gyerekkorában történt valami."
+        teny: "A vizsgálatok nem találtak több traumát vagy lelki zavart a gyakorlók között. Az érdeklődés a legtöbb embernél fiatal felnőttkor előtt megjelenik, különösebb előzmény nélkül."
+      - tevhit: "A domináns fél azt csinál, amit akar."
+        teny: "A játék kereteit az alávetett fél határai szabják meg, és bármikor megállíthatja. A vezető szerep több felelősséggel jár, nem több joggal."
+    gyik:
+      - k: "Hogyan vessem fel a partneremnek?"
+        v: "Kíváncsiságként, kis lépéssel: egy szemkötő, a kéz lefogása, egy szerep. Mondd el, mi vonz benne, és kérdezd meg, ő mit gondol. Az „igen / talán / nem” lista megkönnyíti, mert egyikőtöknek sem kell elsőként kimondania."
+      - k: "Mi a különbség a kink és a bántalmazás között?"
+        v: "A kinkben mindkét fél előre beleegyezett, a keretet megbeszéltétek, bármelyikőtök megállíthatja, és utána mindketten jól vagytok. Bántalmazásnál nincs valódi választás, a határokat átlépik, és félelem van jelen."
+      - k: "Normális, hogy egy intenzív este után másnap levert vagyok?"
+        v: "Igen, ez gyakori. Az erős izgalmi állapot után a szervezet visszaáll, és ez átmeneti rosszkedvvel, fáradtsággal járhat. Segít a pihenés, az evés és az, ha beszéltek róla. Ha a levertség napokig tart, vagy megbánással társul, beszéljétek át, mi volt sok."
+    gyakorlat:
+      cim: "Egy jelenet megtervezése"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Nézzétek meg a közös igenjeiteket az „igen / talán / nem” lista irányításról szóló részében."
+        - "Válasszatok egyet, és beszéljétek meg: mi történik, meddig tart, mi a stopszó."
+        - "Próbáljátok ki legfeljebb 15 percig, a vezető fél közben legalább kétszer kérdezzen rá."
+        - "Utána tíz perc utógondozás, másnap pedig beszéljétek meg, mi volt jó és mi volt sok."
+    kviz:
+      - k: "A belga felnőttek mekkora része próbált már ki legalább egy BDSM-jellegű dolgot?"
+        v: ["Kb. 5%", "Kb. 47%", "Kb. 90%"]
+        helyes: 1
+        m: "46,8%, további 22% fantáziált róla."
+      - k: "Mi a teendő, ha a megkötözött partnered keze zsibbadni kezd?"
+        v: ["Azonnal ki kell oldani", "Meg kell várni a jelenet végét", "Szorosabbra kell húzni a kötést"]
+        helyes: 0
+        m: "A zsibbadás ideg- vagy keringési nyomást jelez. Ezért kell kéznél lennie az ollónak."
+      - k: "Hogyan tehető biztonságossá a nyak szorítása?"
+        v: ["Ha csak rövid ideig tart", "Ha csak oldalról történik", "Sehogy, nincs biztonságos módja"]
+        helyes: 2
+        m: "Másodpercek alatt okozhat eszméletvesztést és maradandó károsodást."
+    szakember:
+      mikor:
+        - "Eszméletvesztés, nem múló zsibbadás, erős fájdalom vagy sérülés: sürgősségi osztály."
+        - "A partnered nem tartja tiszteletben a határaidat vagy a stopszót."
+        - "Az érdeklődésed neked okoz szenvedést, vagy kényszeresnek érzed."
+      kihez: "Sérülésnél sürgősségi osztály. Határsértésnél NANE segélyvonal (06 80 505 101) vagy Áldozatsegítő Vonal (06 80 225 225). Lelki kérdésben a kinket ismerő szexuálpszichológus."
+    fogalmak:
+      - ["Stopszó", "Előre megbeszélt szó vagy jel, amely azonnali megállást jelent."]
+      - ["Kink", "Gyűjtőszó a szokásostól eltérő szexuális érdeklődésekre és gyakorlatokra."]
+      - ["Hangulatesés", "Intenzív szexuális élmény után órákkal vagy napokkal jelentkező átmeneti levertség."]
+    kapcsolodo: [L09, L13, L15]
+    forrasok:
+      - "Holvoet L, Huys W, Coppens V, Seeuws J, Goethals K, Morrens M (2017). Fifty shades of Belgian gray: the prevalence of BDSM-related fantasies and activities in the general population. Journal of Sexual Medicine, 14(9), 1152–1159."
+      - "Wismeijer AAJ, van Assen MALM (2013). Psychological characteristics of BDSM practitioners. Journal of Sexual Medicine, 10(8), 1943–1952."
+      - "Richters J, de Visser RO, Rissel CE, Grulich AE, Smith AMA (2008). Demographic and psychosocial features of participants in bondage and discipline, „sadomasochism” or dominance and submission (BDSM): data from a national survey. Journal of Sexual Medicine, 5(7), 1660–1668."
+      - "Schori A, Jackowski C, Schön CA (2022). How safe is BDSM? A literature review on fatal outcome in BDSM play. International Journal of Legal Medicine, 136(1), 287–295."
+
+  - id: L34
+    slug: nem-monogamia
+    cim: "A nem-monogámia formái"
+    osszefoglalo: "A beleegyezésen alapuló nem-monogám kapcsolatban a partnerek megegyeznek abban, hogy másokkal is lehet szexuális vagy szerelmi kapcsolatuk. Ez működhet jól, de több beszélgetést és több önismeretet kíván."
+    kulcspontok:
+      - "Egy amerikai felmérésben az egyedülállók több mint ötöde élt már ilyen kapcsolatban."
+      - "A kutatások szerint az ilyen kapcsolatban élők elégedettsége hasonló a monogám párokéhoz."
+      - "A megcsalástól a nyíltság és a közös megegyezés különbözteti meg."
+      - "Egy megromlott kapcsolatot a megnyitás ritkán javít meg."
+    szakaszok:
+      - cim: "Formák"
+        szoveg: |
+          A nyitott kapcsolatban a pár tagjainak másokkal is lehet szexuális kapcsolatuk, az érzelmi kötődés a páron belül marad. A partnercserénél a pár együtt találkozik másokkal. A poliamória több, egyidejű szerelmi kapcsolatot jelent, mindenki tudtával. Sok pár ennél lazább megegyezést köt, amelyben ritka, előre megbeszélt kivételek férnek bele.
+
+          Két amerikai országos minta, összesen közel kilencezer egyedülálló felnőtt adatai szerint a válaszadók több mint ötöde élt már élete során beleegyezésen alapuló nem-monogám kapcsolatban.
+
+          A közös pont a megegyezés. Megcsalásról akkor beszélünk, ha valaki megszegi, amiben megállapodtatok, és ez egy nyitott kapcsolatban ugyanúgy megtörténhet.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Két amerikai országos mintában az egyedülálló felnőttek 21,9, illetve 21,2%-a élt már beleegyezésen alapuló nem-monogám kapcsolatban (Haupert és mtsai, 2017)."
+      - cim: "Mit mondanak a kutatások"
+        szoveg: |
+          Az áttekintések szerint a beleegyezésen alapuló nem-monogám kapcsolatban élők lelki jólléte és kapcsolati elégedettsége nem tér el lényegesen a monogám párokétól. A féltékenység náluk is megjelenik, de többet beszélnek róla. Sokan leírják ennek ellentétét is: az örömöt, amelyet a partnerük másik kapcsolatban megélt boldogsága felett éreznek.
+
+          A fertőzések szempontjából egy összehasonlító vizsgálat azt találta, hogy az ilyen kapcsolatban élők gyakrabban használnak óvszert és gyakrabban járnak szűrésre, mint azok a monogám megállapodásban élők, akik titokban lépnek félre.
+
+          A kutatások korlátja, hogy azokat érik el, akiknél a forma működik. Akiknél nem vált be, azok többnyire kimaradnak a mintákból.
+      - cim: "Ha felmerül nálatok"
+        szoveg: |
+          Az első kérdés az indíték. A kíváncsiság és a bőség érzése jó alap. A menekülés egy megromlott kapcsolatból rossz alap, mert a megnyitás felnagyítja, ami már megvan: a bizalmat is, a sérelmet is.
+
+          Ha egyikőtök szeretné, a másik nem, akkor a válasz nem. Aki nyomás alatt egyezik bele, az nem egyezett bele.
+
+          Ha mindketten nyitottak vagytok, beszéljetek hónapokig, mielőtt bármi történik. Miben egyeztek meg: kivel, milyen gyakran, mit mondtok el egymásnak, hogyan védekeztek, mikor szűrtök, van-e vétó? A megállapodást érdemes leírni, és rendszeresen újratárgyalni, mert az első tapasztalatok után szinte mindig változik.
+
+          A féltékenység információ. Azt jelzi, hogy valamitől félsz: a pótolhatóságtól, a kimaradástól, az idő elvesztésétől. Ha megnevezed, mit kérnél, hogy biztonságban érezd magad, kezelhetővé válik.
+    tevhitek:
+      - tevhit: "A nyitott kapcsolat csak engedélyezett megcsalás."
+        teny: "A megcsalás a megállapodás megszegése és a titkolózás. A beleegyezésen alapuló nem-monogámia lényege éppen a nyíltság és a közös szabályok."
+      - tevhit: "A megnyitás megment egy haldokló kapcsolatot."
+        teny: "A megnyitás több beszélgetést, bizalmat és érzelmi munkát kíván, mint a monogámia. Ahol ezek hiányoznak, ott a helyzet többnyire romlik."
+    gyik:
+      - k: "A partnerem nyitni szeretne, én nem. Mit tegyek?"
+        v: "Mondd ki egyértelműen, hogy ez neked nem fér bele, és kérdezd meg, mi hiányzik neki, amit ettől remél. Lehet, hogy az igény a kapcsolaton belül is megválaszolható. Ha ragaszkodik hozzá, az alapvető összeférhetetlenség lehet, amelyben párterapeuta segíthet tisztán látni."
+      - k: "Mennyivel nagyobb így a fertőzés kockázata?"
+        v: "Több partnerrel a kockázat nő, ezt a következetes óvszerhasználat és a rendszeres szűrés ellensúlyozza. Állapodjatok meg, hogy új partnerrel mindig van óvszer, és három-hat havonta mindketten szűrésre mentek."
+      - k: "Erős féltékenységet érzek, pedig belementem. Mit jelent ez?"
+        v: "Azt, hogy a megegyezés valamelyik pontja neked nem ad elég biztonságot. Mondd el, pontosan mikor tör rád, és mit kérnél. Jogod van a megállapodás módosítását vagy szüneteltetését kérni."
+    gyakorlat:
+      cim: "Megállapodás-vázlat"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Akkor is elvégezhetitek, ha nem terveztek nyitni: a kérdések megmutatják, mit jelent nektek a hűség."
+        - "Írjátok le külön-külön: mi számít nálatok megcsalásnak? Flört, üzenetváltás, csók, szex, érzelmi kötődés?"
+        - "Vessétek össze a két listát, és jelöljétek meg, ahol eltér."
+        - "Fogalmazzátok meg egy-két mondatban a mostani megállapodásotokat úgy, hogy mindketten egyetértsetek vele."
+    kviz:
+      - k: "Mi különbözteti meg a beleegyezésen alapuló nem-monogámiát a megcsalástól?"
+        v: ["A partnerek száma", "A nyíltság és a közös megegyezés", "Az, hogy nincs benne érzelem"]
+        helyes: 1
+        m: "A megcsalás a megállapodás megszegése, bármilyen formájú kapcsolatban."
+      - k: "Mit találtak az áttekintések a nem-monogám kapcsolatban élők elégedettségéről?"
+        v: ["Hasonló a monogám párokéhoz", "Sokkal alacsonyabb", "Sokkal magasabb"]
+        helyes: 0
+        m: "A lelki jóllét és a kapcsolati elégedettség nem tér el lényegesen."
+      - k: "Mi a teendő, ha a pár egyik tagja nyitni szeretne, a másik nem?"
+        v: ["Kompromisszumként ki kell próbálni", "A nyitni kívánó fél dönt", "Ilyenkor a válasz nem, és az igényről kell beszélni"]
+        helyes: 2
+        m: "A nyomás alatt adott beleegyezés nem beleegyezés."
+    szakember:
+      mikor:
+        - "A megnyitás kérdése ultimátummá vált."
+        - "A megállapodást valamelyikőtök visszatérően megszegi."
+        - "A féltékenység vagy a bizonytalanság a mindennapjaidat is megterheli."
+      kihez: "Olyan párterapeuta, aki ismeri és nem ítéli el a nem-monogám kapcsolatokat."
+    fogalmak:
+      - ["Beleegyezésen alapuló nem-monogámia", "Olyan kapcsolati forma, amelyben a felek tudtával és egyetértésével több szexuális vagy szerelmi kapcsolat létezik."]
+      - ["Poliamória", "Több egyidejű szerelmi kapcsolat, minden érintett tudtával."]
+      - ["Együttöröm", "Az öröm, amelyet valaki a partnere másik kapcsolatában megélt boldogsága felett érez."]
+    kapcsolodo: [L13, L15, L19]
+    forrasok:
+      - "Haupert ML, Gesselman AN, Moors AC, Fisher HE, Garcia JR (2017). Prevalence of experiences with consensual nonmonogamous relationships: findings from two national samples of single Americans. Journal of Sex & Marital Therapy, 43(5), 424–440."
+      - "Conley TD, Matsick JL, Moors AC, Ziegler A (2017). Investigation of consensually nonmonogamous relationships: theories, methods, and new directions. Perspectives on Psychological Science, 12(2), 205–232."
+      - "Rubel AN, Bogaert AF (2015). Consensual nonmonogamy: psychological well-being and relationship quality correlates. Journal of Sex Research, 52(9), 961–982."
+      - "Lehmiller JJ (2015). A comparison of sexual health history and practices among monogamous and consensually nonmonogamous sexual partners. Journal of Sexual Medicine, 12(10), 2022–2028."
+
+  - id: L35
+    slug: betegseg-es-fogyatekossag
+    cim: "Szex krónikus betegséggel és fogyatékossággal"
+    osszefoglalo: "A betegség és a fogyatékosság megváltoztatja a szexet, az igényt viszont nem szünteti meg. A legtöbb akadályra van megoldás, ha szóba kerül, az orvosnál is."
+    kulcspontok:
+      - "A WHO szerint 1,3 milliárd ember, a világ népességének 16%-a él jelentős fogyatékossággal."
+      - "A cukorbeteg férfiak felénél alakul ki merevedési zavar."
+      - "Aki két emelet lépcsőt panasz nélkül megmászik, annak a szíve a szexet is bírja."
+      - "Az orvosok ritkán kérdeznek rá, ezért többnyire neked kell szóba hoznod."
+    szakaszok:
+      - cim: "Hogyan hat a betegség"
+        szoveg: |
+          A hatás négy úton érkezik. Közvetlenül: az erek, az idegek és a hormonok állapotán keresztül, mint cukorbetegségnél, sclerosis multiplexnél vagy gerincsérülésnél. Közvetve: a fájdalom, a fáradtság és a mozgáskorlátozottság révén. A gyógyszereken át: az antidepresszánsok, egyes vérnyomáscsökkentők és az opioidok gyakran rontják a vágyat és a testi választ. És lelkileg: a megváltozott testkép, a szorongás és a depresszió útján.
+
+          Egy 145 vizsgálatot összesítő elemzés szerint a cukorbeteg férfiak 52,5%-ánál fordul elő merevedési zavar. Nőknél a cukorbetegség a nedvesedést, a vágyat és az orgazmust érinti, erről kevesebb szó esik.
+
+          A szexuális panasz sokszor a betegség korai jele vagy a kezelés mellékhatása, ezért az orvosra tartozik.
+      - cim: "Szív, fájdalom, fáradtság"
+        szoveg: |
+          Az Amerikai Szívtársaság állásfoglalása szerint a szex a szívnek nagyjából akkora terhelés, mint két emelet lépcső megmászása vagy a tempós séta. Aki ezt panasz nélkül bírja, annak a szexuális együttlét biztonságos. Szövődménymentes infarktus után, ha enyhe és közepes terhelésre nincs panasz, a szexuális élet akár egy hét múlva újrakezdhető. Egyet tudni kell: a nitrát tartalmú szívgyógyszer és a merevedést segítő készítmények együtt életveszélyes vérnyomásesést okoznak.
+
+          Krónikus fájdalomnál az időzítés a kulcs. Válaszd a nap jobb szakaszát, vedd be előtte a fájdalomcsillapítót, használj párnákat és meleget, és válassz olyan helyzetet, amely kíméli a fájó területet. Az oldalfekvés a legtöbb mozgásszervi panasznál működik.
+
+          Kimerültségnél a rövidebb, pihenés utáni alkalmak válnak be. A szex fogalmának tágítása itt különösen sokat ér: az érintés, a kéz és a száj kevesebb energiát kíván.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A szexuális együttlét 3–5 anyagcsere-egyenértéknyi terhelés, annyi, mint két emelet lépcső megmászása. Aki ezt tünet nélkül bírja, annak a szex biztonságos (Amerikai Szívtársaság, 2012)."
+      - cim: "Fogyatékosság, és hogyan hozd szóba"
+        szoveg: |
+          Mozgáskorlátozottságnál a testhelyzet, az ékpárna és a segédeszközök sokat megoldanak. Gerincvelő-sérülés után az öröm útjai átrendeződnek: a sérülés szintje feletti bőrterületek érzékenyebbé válhatnak, és sokan így is átélnek orgazmust. Az értelmi fogyatékossággal élő embereknek ugyanúgy joguk van a szexualitáshoz és a nekik szóló felvilágosításhoz.
+
+          Ha a partnered a gondozód is, a két szerepet érdemes szétválasztani: más időpont, más hely, és ha megoldható, a gondozás egy részét vegye át valaki más.
+
+          Az orvosnál elég egy mondat: „A betegségem óta megváltozott a szexuális életem, és szeretnék ezen javítani. Mit lehet tenni?” A legtöbb orvos megkönnyebbül, ha a beteg hozza szóba, és tud megoldást vagy továbbküld.
+    tevhitek:
+      - tevhit: "A fogyatékossággal élő embereknek nincs szexuális igényük."
+        teny: "A vágy, a közelség és az öröm iránti igény ugyanúgy megvan. A hozzáférést az akadályok és a környezet hozzáállása korlátozza."
+      - tevhit: "Szívbetegként a szex veszélyes."
+        teny: "Stabil állapotú szívbetegnek, aki két emelet lépcsőt panasz nélkül megmászik, a szex biztonságos. A bizonytalanságot érdemes a kardiológussal tisztázni."
+    gyik:
+      - k: "Fáj a mozgás. Milyen helyzetek kímélnek?"
+        v: "Az oldalfekvés a legtöbb hát-, csípő- és térdpanasznál működik, mert nem kell testsúlyt tartani. Sokat segít a párna a térd alatt vagy között, és az, ha a kevésbé fájós fél mozog. Gyógytornász személyre szabott tanácsot tud adni."
+      - k: "A gyógyszerem rontja a szexuális működésemet. Kérhetek másikat?"
+        v: "Igen, és érdemes. Sok gyógyszercsoporton belül van olyan készítmény, amely kevésbé hat a szexuális működésre, vagy módosítható az adag, a bevétel időpontja. Önállóan viszont ne hagyd abba a szedését."
+      - k: "A partnerem a gondozóm is. Hogyan maradhatunk szeretők?"
+        v: "Jelöljetek ki olyan időt, amikor nincs gondozási feladat, és készüljetek rá úgy, mint egy randira. Ha lehet, a testi gondozás egy részét vegye át hivatásos segítő. Beszéljetek arról, mi hiányzik mindkettőtöknek a korábbi szerepetekből."
+    gyakorlat:
+      cim: "A jó órák térképe"
+      tipus: egyeni
+      perc: 5
+      lepesek:
+        - "Egy héten át jegyezd fel naponta háromszor az energiaszintedet és a fájdalmadat 0–10 skálán."
+        - "Keresd meg, a nap melyik szakaszában vagy a legjobban."
+        - "Egyeztesd a partnereddel, hogy a közös időt erre a szakaszra tegyétek."
+        - "Írj fel egy kérdést a következő orvosi vizitre a szexuális életedről."
+    kviz:
+      - k: "A cukorbeteg férfiak mekkora részénél fordul elő merevedési zavar?"
+        v: ["Kb. 10%", "Kb. 25%", "Kb. 50%"]
+        helyes: 2
+        m: "Egy 145 vizsgálatot összesítő elemzés szerint 52,5%."
+      - k: "Mekkora terhelés a szívnek a szexuális együttlét?"
+        v: ["Akkora, mint egy maratoni futás", "Akkora, mint két emelet lépcső megmászása", "Elhanyagolható"]
+        helyes: 1
+        m: "Aki ezt panasz nélkül bírja, annak a szex biztonságos."
+      - k: "Mit nem szabad együtt szedni?"
+        v: ["Nitrát tartalmú szívgyógyszert és merevedést segítő készítményt", "Fájdalomcsillapítót és vitamint", "Vérnyomáscsökkentőt és vizet"]
+        helyes: 0
+        m: "A kettő együtt életveszélyes vérnyomásesést okozhat."
+    szakember:
+      mikor:
+        - "Mellkasi fájdalom, légszomj vagy szédülés együttlét közben."
+        - "A szexuális működés új gyógyszer vagy kezelés után romlott meg."
+        - "A betegség miatt a szex teljesen megszűnt, és ez valamelyikőtöket bántja."
+      kihez: "Kezelőorvos, szükség esetén rehabilitációs szakember, gyógytornász vagy szexuálpszichológus."
+    fogalmak:
+      - ["Anyagcsere-egyenérték", "A testi terhelés mértékegysége. Egy egység a nyugalmi állapot energiafelhasználása."]
+      - ["Lépcsőzetes segítés modellje", "Orvosi beszélgetési keret négy fokozattal: engedély a témára, alapinformáció, konkrét javaslat, célzott terápia. Angol betűszóval PLISSIT."]
+    kapcsolodo: [L06, L21, L23]
+    forrasok:
+      - "World Health Organization (2022). Global report on health equity for persons with disabilities. Geneva: WHO. | https://www.who.int/health-topics/disability"
+      - "Kouidrat Y, Pizzol D, Cosco T és mtsai (2017). High prevalence of erectile dysfunction in diabetes: a systematic review and meta-analysis of 145 studies. Diabetic Medicine, 34(9), 1185–1192."
+      - "Levine GN, Steinke EE, Bakaeen FG és mtsai (2012). Sexual activity and cardiovascular disease: a scientific statement from the American Heart Association. Circulation, 125(8), 1058–1072."
+      - "Annon JS (1976). The PLISSIT model: a proposed conceptual scheme for the behavioral treatment of sexual problems. Journal of Sex Education and Therapy, 2(1), 1–15."
+
+  - id: L36
+    slug: kultura-es-vallas
+    cim: "Kulturális és vallási háttér"
+    osszefoglalo: "Amit a szexről természetesnek tartasz, annak nagy részét a kultúrádtól és a neveltetésedtől kaptad. Az értékeid megférnek egy örömteli szexuális élettel, ha különválasztod őket a szégyentől."
+    kulcspontok:
+      - "A szexuális szokások kultúránként nagyon eltérnek. A „természetes” többnyire azt jelenti: megszokott."
+      - "A vallásosság önmagában nem rontja a szexuális elégedettséget, a szex miatti bűntudat igen."
+      - "Aki a szexet a kapcsolata értékes részének látja, az vallásosan is elégedettebb."
+      - "Eltérő hátterű pároknál a kimondatlan elvárások okozzák a legtöbb súrlódást."
+    szakaszok:
+      - cim: "Mennyire változó a normális"
+        szoveg: |
+          Egy antropológiai vizsgálat 168 kultúrát nézett végig, és a romantikus, szexuális jellegű csókot ezek 46%-ában találta meg. Ami nálunk magától értetődő, az a kultúrák nagyobbik felében ismeretlen vagy furcsa.
+
+          Hasonlóan változik az idővel az is, mit tartunk egészségesnek. A 18. és 19. században orvosi könyvek írták le az önkielégítést súlyos betegségek okaként, ma az egészséges szexuális élet részének számít. A házasság előtti szex, a fogamzásgátlás és az orális szex megítélése néhány évtized alatt is nagyot fordult.
+
+          Ebből nem következik, hogy minden mindegy. Az következik belőle, hogy amit helyesnek tartasz, arról érdemes tudnod, honnan származik, és hogy felnőttként is vállalod-e.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "168 vizsgált kultúra 46%-ában volt jelen a romantikus, szexuális jellegű csók (Jankowiak és mtsai, 2015)."
+      - cim: "Vallás, bűntudat, érték"
+        szoveg: |
+          A vallásosság és a szexuális elégedettség kapcsolatát vizsgáló kutatások kettős képet mutatnak. Egy amerikai vizsgálat szerint a vallásosság két ellentétes úton hat. Ahol bűntudattal társul, ott csökkenti az elégedettséget. Ahol viszont a hívő a szexet a kapcsolata értékes, akár szent részének tekinti, ott növeli. A hit tehát önmagában nem akadály, a szégyen az.
+
+          A szex miatti bűntudat a vágyat is fékezi. Egy kanadai vizsgálatban ez magyarázta, miért számoltak be a kelet-ázsiai hátterű nők alacsonyabb vágyról, mint az európai hátterűek.
+
+          Szexuálterapeuták gyakran találkoznak olyan párokkal, akik a házasságig vártak, és utána nehezen váltanak. Ami évekig tilos volt, az a testnek egyetlen nap alatt nem válik kívánatossá. Ez tanulási folyamat, amelyhez idő és türelem kell.
+      - cim: "Mit kezdj a saját örökségeddel"
+        szoveg: |
+          Válaszd külön az értéket és a szégyent. Az érték az, amit ma, felnőttként, átgondolva vallasz: hűség, tisztelet, a szex helye az életedben. A szégyen az, amit gyerekként vettél magadra, mielőtt mérlegelni tudtad volna. Az előbbit érdemes megtartani, az utóbbit felülvizsgálni.
+
+          Eltérő hátterű pároknál a legtöbb súrlódást az okozza, amit egyikőtök magától értetődőnek hisz. Beszéljétek meg kimondva: szex a házasság előtt, fogamzásgátlás, önkielégítés, szex menstruáció alatt, mennyi köze van a családnak a kapcsolatotokhoz.
+
+          Ha a hited fontos neked, kereshetsz olyan terapeutát vagy lelkigondozót, aki tiszteli. A jó segítő nem akar lebeszélni az értékeidről, a szégyen terhétől segít megszabadulni.
+    tevhitek:
+      - tevhit: "A vallásos emberek szexuális élete rosszabb."
+        teny: "A vallásosság önmagában nem jár alacsonyabb elégedettséggel. A különbséget az dönti el, hogy a hit bűntudattal vagy a szex megbecsülésével társul-e."
+      - tevhit: "Ami nálunk szokás, az a természetes."
+        teny: "A szexuális szokások kultúránként és koronként nagyon eltérnek. Még a csók sem általános."
+    gyik:
+      - k: "A házasságig vártunk, és most nem megy. Mit tegyünk?"
+        v: "Ez gyakori, és megoldható. A testnek idő kell, hogy átírja, amit évekig tanult. Haladjatok lépésenként, cél nélküli érintéssel kezdve, és ne tekintsétek kudarcnak, ha a behatolás hetekig várat magára. Ha fájdalom vagy erős szorongás jelentkezik, szexuálterapeuta célzottan segít."
+      - k: "A partnerem más kultúrából jön, és másként gondolkodik a szexről. Hogyan közelítsünk?"
+        v: "Kíváncsisággal. Kérdezd meg, mit tanult otthon, mi számított illendőnek, és ebből mit tart ma is. Mondd el a sajátodat ugyanígy. A cél az, hogy közösen döntsétek el, nálatok mi a szabály."
+      - k: "Összefér a hitemmel, amit itt olvasok?"
+        v: "Ezt te döntöd el. A leckék információt adnak a testről, a vágyról és a kommunikációról, és nem írják elő, hogyan élj. Amit a hited szerint nem tennél, azt nyugodtan hagyd ki."
+    gyakorlat:
+      cim: "Örökölt szabályok leltára"
+      tipus: reflexio
+      perc: 15
+      lepesek:
+        - "Írj le öt szabályt a szexről, amelyet a családodtól, a vallásodtól vagy a környezetedtől kaptál."
+        - "Mindegyik mellé írd oda, kitől származik, és kimondták-e, vagy csak érezted."
+        - "Jelöld meg: megtartom, átfogalmazom, elengedem."
+        - "Az átfogalmazandókat írd le a saját szavaiddal, úgy, ahogy ma vállalnád."
+    kviz:
+      - k: "A vizsgált kultúrák mekkora részében volt jelen a romantikus csók?"
+        v: ["Mindegyikben", "Kb. a felében", "Kb. a tizedében"]
+        helyes: 1
+        m: "168 kultúra 46%-ában."
+      - k: "Mi rontja a szexuális elégedettséget a vallásos embereknél a kutatás szerint?"
+        v: ["A szex miatti bűntudat", "Maga a hit", "A templomba járás gyakorisága"]
+        helyes: 0
+        m: "Ahol a hit a szex megbecsülésével társul, ott az elégedettség nő."
+      - k: "Mi a különbség az érték és a szégyen között a lecke szóhasználatában?"
+        v: ["Nincs különbség", "Az érték vallási, a szégyen világi", "Az értéket felnőttként vállalod, a szégyent gyerekként vetted magadra"]
+        helyes: 2
+        m: "Az értéket érdemes megtartani, a szégyent felülvizsgálni."
+    szakember:
+      mikor:
+        - "Szex után rendszeresen erős bűntudat vagy undor tör rád."
+        - "A várakozás után hónapokkal sem sikerül az együttlét, vagy fájdalommal jár."
+        - "A családi vagy közösségi elvárások miatt nem tudsz a saját döntéseid szerint élni."
+      kihez: "A hitedet tisztelő pszichológus vagy szexuálpszichológus, szükség esetén lelkigondozó."
+    fogalmak:
+      - ["Szexuális bűntudat", "Az az érzés, hogy a szexuális gondolat, vágy vagy cselekvés erkölcsileg helytelen, akkor is, ha senkinek nem árt."]
+      - ["Kulturális norma", "Egy közösség kimondott vagy kimondatlan szabálya arról, mi számít elfogadott viselkedésnek."]
+    kapcsolodo: [L10, L14, L31]
+    forrasok:
+      - "Jankowiak WR, Volsche SL, Garcia JR (2015). Is the romantic–sexual kiss a near human universal? American Anthropologist, 117(3), 535–539."
+      - "Leonhardt ND, Busby DM, Willoughby BJ (2020). Sex guilt or sanctification? The indirect role of religiosity on sexual satisfaction. Psychology of Religion and Spirituality, 12(2), 213–222."
+      - "Woo JST, Brotto LA, Gorzalka BB (2012). The relationship between sex guilt and sexual desire in a community sample of Chinese and Euro-Canadian women. Journal of Sex Research, 49(2–3), 290–298."
+      - "Simon W, Gagnon JH (1986). Sexual scripts: permanence and change. Archives of Sexual Behavior, 15(2), 97–120."

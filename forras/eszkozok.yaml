@@ -1,0 +1,383 @@
+# Interaktív eszközök. Minden eszközhöz tartozik egy szkript: assets/js/eszkozok/<id>.js
+# Az "adat" mező JSON-ként kerül az oldalba, a szkript abból építi fel a felületet.
+
+- id: igen-talan-nem
+  cim: "Igen / talán / nem lista"
+  rovid: "Mindketten külön kitöltitek, a felület csak azt mutatja meg, amiben egyeztek."
+  tipus: paros
+  ido: "20 perc"
+  piller: kommunikacio
+  leckek: [L14, L15, L33]
+  bevezeto: |
+    Egy lista arról, mi mindent csinálhat két ember együtt. Mindegyik tételre három választ adhatsz: igen, talán, nem. A partnered ugyanezt megteszi a saját listáján.
+
+    Az összevetés csak azokat a tételeket mutatja meg, ahol mindketten igent vagy talánt mondtatok. Amire bármelyikőtök nemet mondott, az rejtve marad, így senkinek nem kell magyarázkodnia.
+  megjegyzes: "A kód a teljes listádat tartalmazza, kódolt formában. A felület csak az egyezéseket jeleníti meg, de a kód technikailag visszafejthető, ezért csak annak küldd el, akiben megbízol."
+  adat:
+    kategoriak:
+      - cim: "Gyengédség és ráhangolódás"
+        tetelek:
+          - [a1, "Hosszú csókolózás"]
+          - [a2, "Közös zuhany vagy fürdő"]
+          - [a3, "Teljes testes masszázs olajjal"]
+          - [a4, "Lassú vetkőztetés"]
+          - [a5, "Összebújás ruha nélkül, szex nélkül"]
+          - [a6, "Szemkontaktus tartása együttlét közben"]
+          - [a7, "Erotikus üzenetek napközben"]
+          - [a8, "Előre megbeszélt este, amely szexszel végződik"]
+      - cim: "Kéz és száj"
+        tetelek:
+          - [b1, "Kézzel kielégíteni a másikat"]
+          - [b2, "Hogy a másik kézzel kielégítsen"]
+          - [b3, "Orális szexet adni"]
+          - [b4, "Orális szexet kapni"]
+          - [b5, "Egyszerre adni és kapni orális szexet"]
+          - [b6, "Egymás előtt önkielégítést végezni"]
+          - [b7, "Nézni, ahogy a másik kielégíti magát"]
+          - [b8, "A mellek és a mellbimbók hosszas ingerlése"]
+      - cim: "Behatolás és ritmus"
+        tetelek:
+          - [c1, "Lassú, hosszú együttlét"]
+          - [c2, "Gyors, rövid együttlét"]
+          - [c3, "Együttlét, amelyben az orgazmus nem cél"]
+          - [c4, "Új pozíció kipróbálása"]
+          - [c5, "Reggeli szex"]
+          - [c6, "Szex a hálószobán kívül, otthon"]
+          - [c7, "Szex tükör előtt"]
+          - [c8, "Felkapcsolt lámpánál"]
+      - cim: "Szavak és képzelet"
+        tetelek:
+          - [d1, "Beszélni szex közben arról, mi esik jól"]
+          - [d2, "Nyers, sikamlós szavak szex közben"]
+          - [d3, "Elmesélni egymásnak egy fantáziát"]
+          - [d4, "Szerepjáték"]
+          - [d5, "Erotikus történet felolvasása vagy meghallgatása"]
+          - [d6, "Pornó nézése együtt"]
+          - [d7, "Fotó vagy videó készítése magunkról, csak magunknak"]
+          - [d8, "Fehérnemű vagy más öltözék viselése a másik kedvéért"]
+      - cim: "Eszközök és érzetek"
+        tetelek:
+          - [e1, "Vibrátor használata együttlét közben"]
+          - [e2, "Síkosító rendszeres használata"]
+          - [e3, "Péniszgyűrű"]
+          - [e4, "Új eszköz közös kiválasztása"]
+          - [e5, "Szemkötő"]
+          - [e6, "Jégkocka, toll vagy más érzetjáték"]
+      - cim: "Irányítás és átadás"
+        tetelek:
+          - [f1, "Én irányítok, a másik követ"]
+          - [f2, "A másik irányít, én követek"]
+          - [f3, "Megkötözni a másikat (sál, tépőzáras bilincs)"]
+          - [f4, "Megkötözve lenni"]
+          - [f5, "Fenékre paskolni"]
+          - [f6, "Hogy a fenekemre paskoljanak"]
+          - [f7, "Hajhúzás, erősebb fogás"]
+          - [f8, "Az orgazmus szándékos késleltetése"]
+          - [f9, "Dicsérő, becéző szavak szex közben"]
+      - cim: "Anális"
+        tetelek:
+          - [g1, "Külső érintés a végbélnyílásnál (adni)"]
+          - [g2, "Külső érintés a végbélnyílásnál (kapni)"]
+          - [g3, "Ujj használata (adni)"]
+          - [g4, "Ujj használata (kapni)"]
+          - [g5, "Anális eszköz"]
+          - [g6, "Anális szex"]
+          - [g7, "Prosztataingerlés"]
+      - cim: "Helyzetek és kaland"
+        tetelek:
+          - [h1, "Hétvége szállodában kettesben"]
+          - [h2, "Szex a szabadban, ahol biztosan senki nem lát"]
+          - [h3, "Diszkrét évődés társaságban"]
+          - [h4, "Hosszabb szünet, hogy nőjön a várakozás"]
+          - [h5, "Egy teljes este, amikor csak az egyikünk kap"]
+          - [h6, "Közös masszázs- vagy tantratanfolyam"]
+          - [h7, "Beszélgetni arról, milyen lenne egy harmadik ember (csak beszélgetés)"]
+          - [h8, "Erotikus társasjáték vagy kártya"]
+
+- id: vagyterkep
+  cim: "Vágytérkép"
+  rovid: "Tíz tengelyen megmutatja, mi van most jelen a szexuális életedben, és miből szeretnél többet."
+  tipus: paros
+  ido: "10 perc"
+  piller: vagy
+  leckek: [L07, L16, L18, L48]
+  bevezeto: |
+    Minden tengelynél két értéket adsz meg: mennyire van jelen most, és mennyire szeretnéd. A térkép a kettő közötti különbséget mutatja meg, vagyis azt, hol érdemes változtatni.
+
+    Egyedül is kitöltheted. Ha a partnered is elkészíti a sajátját, a kódjával egymásra vetíthetitek, mit szeretnétek.
+  megjegyzes: "A térkép gondolkodási segédlet, nem teszt. Nincs jó vagy rossz alakzat."
+  adat:
+    tengelyek:
+      - [gyengedseg, "Gyengédség", "Lassú érintés, simogatás, összebújás"]
+      - [szenvedely, "Szenvedély", "Intenzitás, lendület, erő"]
+      - [jatek, "Játékosság", "Nevetés, évődés, könnyedség"]
+      - [ujdonsag, "Újdonság", "Új helyzet, új hely, új ötlet"]
+      - [lassusag, "Lassúság", "Ráérés, hosszú felépítés"]
+      - [szavak, "Szavak", "Beszéd közben, kérés, dicséret"]
+      - [iranyitas, "Irányítás", "Amikor te vezetsz"]
+      - [atadas, "Átadás", "Amikor téged vezetnek"]
+      - [kozelseg, "Közelség", "Szemkontaktus, meghittség, érzelmi jelenlét"]
+      - [spontan, "Spontaneitás", "Tervezetlen, hirtelen jött alkalmak"]
+    otletek:
+      gyengedseg: ["L25", "Az érintésről és a masszázsról szóló lecke ad kiindulópontot."]
+      szenvedely: ["L08", "Nézd meg, mi fékezi most az intenzitást."]
+      jatek: ["L18", "A közös újdonság és a könnyedség együtt jár."]
+      ujdonsag: ["L18", "Havonta egy új dolog elég a változáshoz."]
+      lassusag: ["L11", "Az érzéki fókusz gyakorlat éppen a lassúságot tanítja."]
+      szavak: ["L17", "A visszajelzésről szóló lecke kész mondatokat ad."]
+      iranyitas: ["L14", "Kérd ki magadnak egy estére a vezetést."]
+      atadas: ["L15", "Az átadáshoz biztonság kell, a határok megbeszélése adja meg."]
+      kozelseg: ["L17", "Az együttlét utáni percek sokat adnak a közelséghez."]
+      spontan: ["L07", "A spontán vágy feltételei megteremthetők."]
+
+- id: kartyak
+  cim: "Beszélgetésindító kártyák"
+  rovid: "Hatvan kérdés három szinten, a könnyűtől a merészig. Húztok egyet, és mindketten válaszoltok."
+  tipus: paros
+  ido: "15 perc"
+  piller: kommunikacio
+  leckek: [L14, L18, L47, L48]
+  bevezeto: |
+    Válasszátok ki, milyen szintű kérdéseket szeretnétek, és húzzatok. Egy kérdésre mindketten válaszoljatok. Ha valamelyikőtök passzolni szeretne, húzzatok másikat, magyarázat nélkül.
+
+    Akkor működik a legjobban, ha nincs közben telefon, és a válaszokat nem minősítitek.
+  adat:
+    szintek:
+      - [1, "Könnyű", "Emlékek, apró örömök, bemelegítés"]
+      - [2, "Mélyebb", "Igények, bizonytalanságok, ami nehezebben jön szóba"]
+      - [3, "Merész", "Fantáziák, kérések, kipróbálnivalók"]
+    kerdesek:
+      - [1, "Mi volt az a pillanat, amikor először megkívántál?"]
+      - [1, "Melyik közös emlékünkre gondolsz vissza a legszívesebben?"]
+      - [1, "Milyen napszakban van a leginkább kedved hozzám bújni?"]
+      - [1, "Mitől érzed magad vonzónak?"]
+      - [1, "Melyik ruhámban tetszem neked a legjobban?"]
+      - [1, "Milyen érintés nyugtat meg a leggyorsabban?"]
+      - [1, "Mi az, amit a hétköznapokban teszek, és vonzónak találod?"]
+      - [1, "Milyen zene illik szerinted egy lassú estéhez?"]
+      - [1, "Hol csókolóztunk életünk legjobbját?"]
+      - [1, "Hogyan szoktad jelezni, hogy kedved van hozzám?"]
+      - [1, "Mit szeretsz a legjobban abban, ahogy megérintelek?"]
+      - [1, "Milyen lenne neked a tökéletes lusta vasárnap délelőtt kettesben?"]
+      - [1, "Melyik illatomat szereted?"]
+      - [1, "Mi az, amitől biztosan elmegy a kedved, és jó, ha tudok róla?"]
+      - [1, "Mikor nevettünk utoljára nagyot az ágyban?"]
+      - [1, "Mit jelent neked az, hogy valaki figyelmes szerető?"]
+      - [1, "Melyik testrészedet szereted, ha dicsérem?"]
+      - [1, "Milyen apróság hiányzik a hétköznapi érintéseinkből?"]
+      - [1, "Mit csinálnál velem szívesen egy szabad délutánon?"]
+      - [1, "Melyik mondatot hallanád tőlem szívesen gyakrabban?"]
+      - [2, "Mit tanultál otthon a szexről, és mit gondolsz erről ma?"]
+      - [2, "Mikor érzed magad a legnagyobb biztonságban velem?"]
+      - [2, "Mi az, amit nehéz kérned tőlem?"]
+      - [2, "Mikor érezted utoljára, hogy igazán kívánlak, és miből vetted észre?"]
+      - [2, "Mit fogadsz el a legnehezebben a testedben, és hogyan segíthetek?"]
+      - [2, "Milyen neked, amikor visszautasítalak? Hogyan mondjam, hogy könnyebb legyen?"]
+      - [2, "Mi kell ahhoz, hogy egy fárasztó nap után is legyen kedved?"]
+      - [2, "Volt olyan együttlétünk, amelyről utólag szerettél volna beszélni, de nem tetted?"]
+      - [2, "Mit jelent neked a szex: közelséget, játékot, feszültségoldást, valami mást?"]
+      - [2, "Miben változott a vágyad, mióta együtt vagyunk?"]
+      - [2, "Mi az, amit régen szerettél, és ma már kevésbé?"]
+      - [2, "Mikor érzed úgy, hogy teljesítened kell az ágyban?"]
+      - [2, "Mi segít visszatalálni egymáshoz egy vita után?"]
+      - [2, "Mit szeretnél, hogy jobban értsek a testedről?"]
+      - [2, "Van olyan érintés, amelyet csak eltűrsz? Melyik az?"]
+      - [2, "Mit csináltunk a kapcsolatunk elején, ami hiányzik?"]
+      - [2, "Miből érzed, hogy figyelek rád szex közben?"]
+      - [2, "Milyen gyakoriság lenne neked ideális, és mi minden fér bele abba, amit szexnek hívsz?"]
+      - [2, "Miben vagyunk szerinted jók együtt?"]
+      - [2, "Mit szeretnél, hogy öt év múlva is megmaradjon a szexuális életünkből?"]
+      - [3, "Melyik fantáziádat mesélnéd el nekem ma este?"]
+      - [3, "Mit próbálnál ki, ha biztosan tudnád, hogy nem ítéllek meg érte?"]
+      - [3, "Milyen szerepben látnál szívesen egy estére?"]
+      - [3, "Hol szeretnél velem lenni, ahol még nem voltunk?"]
+      - [3, "Mit mondjak neked szex közben, amitől biztosan beindulsz?"]
+      - [3, "Szeretnéd, ha egyszer teljesen én irányítanék? Mit tegyek?"]
+      - [3, "Szeretnéd, ha egyszer teljesen te irányítanál? Mit kérnél?"]
+      - [3, "Melyik együttlétünket ismételnéd meg pontosan ugyanúgy?"]
+      - [3, "Mi az a lassú dolog, amit szeretnél, hogy sokkal tovább csináljak?"]
+      - [3, "Milyen eszközre vagy kíváncsi?"]
+      - [3, "Mit néznél vagy olvasnál velem együtt, ami izgat?"]
+      - [3, "Mi a legmerészebb dolog, amit valaha tettél, és megismételnéd velem?"]
+      - [3, "Melyik testrészemmel foglalkoznál többet, ha rajtad múlna?"]
+      - [3, "Hogyan szeretnéd, hogy felébresszelek egy szabad reggelen?"]
+      - [3, "Mi az, amit eddig csak félig mertél kérni?"]
+      - [3, "Mit szeretnél, hogy viseljek, vagy mit ne viseljek?"]
+      - [3, "Milyen szabályt találnál ki egy estére, amelyet mindkettőnknek be kell tartania?"]
+      - [3, "Melyik „talán” válaszodból lehetne „igen”, és mi kellene hozzá?"]
+      - [3, "Mit tennél velem, ha egy teljes óránk lenne, és nem siethetnél?"]
+      - [3, "Mi az, amiről azt hiszed, hogy nem szeretném, pedig lehet, hogy igen?"]
+
+- id: erzeki-fokusz
+  cim: "Érzéki fókusz"
+  rovid: "A szexuálterápia klasszikus érintési gyakorlatsora öt lépcsőben, időzítővel."
+  tipus: paros
+  ido: "30 perc alkalmanként"
+  piller: vagy
+  leckek: [L11, L25, L16, L38, L41]
+  bevezeto: |
+    Az érzéki fókusz lépcsőzetes érintési gyakorlat. A lényege, hogy megszünteti azt a helyzetet, amelyben teljesíteni kell: nincs cél, nincs elvárt reakció, csak az érzetek megfigyelése.
+
+    Minden lépcsőt addig ismételjetek, amíg szorongás nélkül megy, legalább két alkalommal. Ha egy lépcső nehéz, lépjetek vissza az előzőre. Ez a gyakorlat része, nem kudarc.
+  megjegyzes: "A gyakorlatsor Masters és Johnson módszerén alapul (Weiner és Avery-Clark, 2017). Tartós szexuális nehézségnél szexuálterapeuta vezetésével a leghatásosabb."
+  adat:
+    perc: 15
+    lepcsok:
+      - cim: "1. Érintés a nemi szervek nélkül"
+        szabaly: "Nincs behatolás, nincs orgazmus. A nemi szervek és a mellek kimaradnak."
+        leiras: "Felváltva érintitek egymást, 15–15 percig. Aki érint, a saját tenyere érzeteire figyel: hőmérséklet, felület, nyomás. Nem a másik izgalmát próbálja kiváltani. Akit érintenek, csak akkor szól, ha valami kellemetlen."
+      - cim: "2. Érintés a mellekkel és a nemi szervekkel"
+        szabaly: "Nincs behatolás, nincs orgazmus. A nemi szervek ugyanolyan testrészek, mint a többi."
+        leiras: "Az érintés áthalad a melleken és a nemi szerveken, de nem időzik ott tovább, mint máshol. Akit érintenek, a kezét a másik kezére téve jelezheti, hol és hogyan esik jól."
+      - cim: "3. Kölcsönös érintés"
+        szabaly: "Nincs behatolás. Az orgazmus nem cél."
+        leiras: "Egyszerre érintitek egymást. A figyelmed ingázik a saját bőröd érzetei és a másik bőrének tapintása között. Ha értékelni kezded magad, térj vissza egy konkrét érzethez."
+      - cim: "4. Behatolás mozgás nélkül"
+        szabaly: "Behatolás van, mozgás nincs. Az orgazmus nem cél."
+        leiras: "A befogadó fél felül helyezkedik el, és ő irányít. A behatolás után maradjatok mozdulatlanul, és figyeljétek az érzeteket. Ha a merevedés lankad, vagy feszültség jelenik meg, térjetek vissza az érintéshez."
+      - cim: "5. Behatolás lassú mozgással"
+        szabaly: "Lassú mozgás. Az orgazmus megtörténhet, de nem feladat."
+        leiras: "Lassú, kis mozdulatokkal kezdjetek, továbbra is az érzetekre figyelve. Bármikor megállhattok vagy visszaléphettek egy korábbi lépcsőre."
+
+- id: gaz-fek
+  cim: "Gáz–fék önfelmérő"
+  rovid: "Huszonnégy állítás arról, mi indít be és mi állít le. A végén a legerősebb fékjeidet is megmutatja."
+  tipus: egyeni
+  ido: "8 perc"
+  piller: vagy
+  leckek: [L08, L07]
+  bevezeto: |
+    A kettős kontroll modell szerint a szexuális választ két rendszer egyensúlya adja: az egyik izgalomba hoz, a másik leállít. Mindkettő érzékenysége emberenként eltér.
+
+    Jelöld meg, mennyire jellemző rád az egyes állítás. Az eredmény megmutatja, melyik rendszered az érzékenyebb, és melyik fékekkel érdemes kezdened valamit.
+  megjegyzes: "Saját kérdéssor a kettős kontroll modell alapján (Bancroft és mtsai, 2009). Nem hitelesített pszichológiai teszt, a pontszám gondolkodási segédlet."
+  adat:
+    skala: ["Nem jellemző", "Kicsit", "Eléggé", "Nagyon"]
+    gaz:
+      - "Egy vonzó ember látványa könnyen beindítja a fantáziámat."
+      - "Egy érintés vagy egy illat gyorsan izgalomba hoz."
+      - "Ha valaki kimutatja, hogy kíván, attól nekem is megjön a kedvem."
+      - "Egy erotikus jelenet filmben vagy könyvben hamar hat rám."
+      - "Hétköznapi, unalmas helyzetben is eszembe jut a szex."
+      - "Új helyzet, új hely vagy új ötlet felpezsdít."
+      - "Ha a partnerem izgatott, az engem is magával ragad."
+      - "Napközben gyakran vannak szexuális gondolataim."
+      - "Kevés előzmény is elég ahhoz, hogy kedvem legyen."
+      - "A testem érzetei (zuhany, mozgás, masszázs) könnyen izgalomba hoznak."
+      - "Egy jó beszélgetés vagy közös nevetés után megkívánom a másikat."
+      - "Ha csókolózni kezdünk, a testem gyorsan reagál."
+    fek:
+      - "Ha feszült vagy fáradt vagyok, a szex eszembe sem jut."
+      - "Egy zaj vagy egy zavaró gondolat könnyen kizökkent együttlét közben."
+      - "Ha attól tartok, hogy nem megy majd jól, a testem leáll."
+      - "Csak akkor tudok ellazulni, ha biztosan nem zavarhat meg senki."
+      - "Ha elégedetlen vagyok a testemmel, nehezen engedem el magam."
+      - "Egy rendezetlen vita után napokig nincs kedvem."
+      - "A terhességtől vagy a fertőzéstől való félelem visszatart."
+      - "Ha úgy érzem, elvárják tőlem, elmegy a kedvem."
+      - "Új partnerrel sokáig tart, mire annyira megbízom benne, hogy élvezzem."
+      - "Közben gyakran kívülről figyelem magam: hogy nézek ki, jól csinálom-e."
+      - "Ha a körülmények nem megfelelők (rendetlenség, hideg, erős fény), nehezen hangolódom rá."
+      - "Ha valami korábban fájt vagy rosszul sült el, tartok az ismétlődéstől."
+
+- id: medencefenek
+  cim: "Medencefenék-edző"
+  rovid: "Vezetett feszítés és lazítás időzítővel, hathetes követéssel."
+  tipus: egyeni
+  ido: "4 perc, naponta kétszer"
+  piller: test
+  leckek: [L02, L21, L22, L38]
+  bevezeto: |
+    A medencefenék izmai tartják a kismedence szerveit, és részt vesznek a merevedésben, a magömlésben és az orgazmusban. Edzésük egy vizsgálatban a merevedési zavarral élő férfiak 40%-ánál hat hónap alatt helyreállította a normális működést.
+
+    Az izmot úgy találod meg, hogy megfeszíted, mintha a vizeletsugarat állítanád meg. A has, a far és a comb maradjon laza, és közben lélegezz. A teljes ellazítás ugyanolyan fontos, mint a feszítés.
+  megjegyzes: "Ha a medencefenéked eleve feszes (fájdalom ülve, behatoláskor vagy magömléskor), a feszítő gyakorlat ronthat rajta. Ilyenkor medencefenék-gyógytornászhoz érdemes fordulni."
+  adat:
+    szintek:
+      - ["1–2. hét", 5, 5, 10, 10]
+      - ["3–4. hét", 8, 8, 10, 10]
+      - ["5–6. hét", 10, 10, 10, 10]
+
+- id: naplo
+  cim: "Vágy- és közérzetnapló"
+  rovid: "Napi egy perc: vágy, alvás, stressz, mozgás. Néhány hét után látszik, mi mozog együtt."
+  tipus: egyeni
+  ido: "1 perc naponta"
+  piller: test
+  leckek: [L05, L06, L21, L40]
+  bevezeto: |
+    A vágy sok mindentől függ, és a minták többnyire csak akkor látszanak, ha leírod őket. Jegyezd fel naponta egyszer, este, hogyan alakult a napod.
+
+    Tíz bejegyzés után a napló megmutatja, hogyan alakul a vágyad a jobban és a rosszabbul aludt napokon, illetve mozgással és anélkül.
+  megjegyzes: "A napló együttjárásokat mutat, okokat nem bizonyít. Ha van ciklusod, a megjegyzésbe írd be a ciklusnapot."
+  adat: {}
+
+- id: szuresi-kalkulator
+  cim: "Szűrési kalkulátor"
+  rovid: "Megadod, mikor történt a kockázatos helyzet, és megmutatja, melyik teszt mikortól megbízható."
+  tipus: egyeni
+  ido: "1 perc"
+  piller: egeszseg
+  leckek: [L19, L20, L37]
+  bevezeto: |
+    A nemi úton terjedő fertőzések tesztjei csak bizonyos idő után adnak megbízható eredményt. A túl korán végzett negatív teszt hamis biztonságot ad.
+
+    Add meg, mikor történt a védekezés nélküli vagy kockázatos együttlét. A kalkulátor a sürgős határidőket is mutatja.
+  megjegyzes: "Tájékoztató számítás az amerikai járványügyi központ (CDC) és a Sexual Health London adatai alapján. A szűrőhely eltérő tesztet és időpontot is javasolhat, tünet esetén pedig ne várj az ablakperiódus végéig."
+  adat:
+    surgos:
+      - ["HIV megelőző kezelés (PEP)", 72, "Infektológiai ügyelet vagy sürgősségi osztály. Minél előbb, annál hatásosabb."]
+      - ["Sürgősségi tabletta, levonorgesztrel", 72, "Vényköteles. Nőgyógyász, háziorvos, ügyelet vagy online orvosi szolgáltató írhatja fel."]
+      - ["Sürgősségi tabletta, uliprisztál", 120, "Vényköteles. Hosszabb ideig hatásos, mint a levonorgesztrel."]
+      - ["Réz spirál felhelyezése", 120, "A leghatékonyabb sürgősségi módszer. Nőgyógyász helyezi fel."]
+    tesztek:
+      - ["Klamídia és gonorrhoea", 14, 14, "Vizelet vagy kenet. Orális vagy anális együttlét után kérj torok- és végbélmintát is."]
+      - ["HIV, laborvizsgálat vénás vérből", 18, 45, "Kombinált antigén–antitest teszt."]
+      - ["HIV, ujjbegyes gyorsteszt", 18, 90, "A negatív eredmény 90 nap után végleges."]
+      - ["Szifilisz", 30, 90, "Vérvizsgálat. Egy hónap után a legtöbb fertőzést kimutatja, három hónap után szinte mindet."]
+
+- id: fogamzasgatlas
+  cim: "Fogamzásgátlás-összehasonlító"
+  rovid: "Tizenöt módszer egymás mellett: hibaarány, hatásidő, és hogy véd-e fertőzés ellen."
+  tipus: egyeni
+  ido: "3 perc"
+  piller: egeszseg
+  leckek: [L20, L19, L38]
+  bevezeto: |
+    A hibaarány azt mutatja, száz nőből hányan esnek teherbe egy év alatt, tipikus használat mellett. Ebben a kimaradt tabletta és a későn felhúzott óvszer is benne van.
+
+    A szűrőkkel leszűkítheted a listát. A módszer kiválasztásához nőgyógyász, vazektómiához urológus ad tanácsot.
+  megjegyzes: "Források: CDC, Contraception and birth control methods; Guttmacher Institute (2020); Contraceptive Technology, 22. kiadás (2023)."
+  adat:
+    modszerek:
+      - {nev: "Implantátum", hiba: 0.1, kiir: "0,1%", hormon: true, tartos: true, ferfi: false, vedelem: false, tartam: "3 év", megj: "A felkar bőre alá ültetett pálcika. Orvos helyezi be és távolítja el."}
+      - {nev: "Vazektómia", hiba: 0.15, kiir: "0,15%", hormon: false, tartos: true, ferfi: true, vedelem: false, tartam: "végleges", megj: "Az ondóvezeték elzárása helyi érzéstelenítésben. Három hónap múlva ondóvizsgálat igazolja."}
+      - {nev: "Hormonális spirál", hiba: 0.4, kiir: "0,1–0,4%", hormon: true, tartos: true, ferfi: false, vedelem: false, tartam: "3–8 év", megj: "Nőgyógyász helyezi fel. A vérzés gyakran csökken vagy megszűnik."}
+      - {nev: "Női sterilizáció", hiba: 0.5, kiir: "0,5%", hormon: false, tartos: true, ferfi: false, vedelem: false, tartam: "végleges", megj: "Műtéti beavatkozás."}
+      - {nev: "Réz spirál", hiba: 0.8, kiir: "0,8%", hormon: false, tartos: true, ferfi: false, vedelem: false, tartam: "akár 10 év", megj: "Hormonmentes. Sürgősségi fogamzásgátlásra is alkalmas. A vérzés erősödhet."}
+      - {nev: "Injekció", hiba: 4, kiir: "4%", hormon: true, tartos: false, ferfi: false, vedelem: false, tartam: "3 hónap", megj: "Negyedévente kell beadatni."}
+      - {nev: "Tabletta", hiba: 7, kiir: "7%", hormon: true, tartos: false, ferfi: false, vedelem: false, tartam: "naponta", megj: "Vényköteles. A kombinált tabletta 35 év felett, dohányzás mellett növeli a trombózis kockázatát."}
+      - {nev: "Tapasz", hiba: 7, kiir: "7%", hormon: true, tartos: false, ferfi: false, vedelem: false, tartam: "hetente", megj: "Vényköteles."}
+      - {nev: "Hüvelygyűrű", hiba: 7, kiir: "7%", hormon: true, tartos: false, ferfi: false, vedelem: false, tartam: "havonta", megj: "Vényköteles."}
+      - {nev: "Férfi óvszer", hiba: 13, kiir: "13%", hormon: false, tartos: false, ferfi: true, vedelem: true, tartam: "alkalmanként", megj: "Tökéletes használat mellett 2%. A fertőzések ellen is véd."}
+      - {nev: "Pesszárium", hiba: 17, kiir: "17%", hormon: false, tartos: false, ferfi: false, vedelem: false, tartam: "alkalmanként", megj: "Spermaölő géllel együtt használandó, orvosi illesztést igényel."}
+      - {nev: "Megszakítás", hiba: 20, kiir: "kb. 20%", hormon: false, tartos: false, ferfi: true, vedelem: false, tartam: "alkalmanként", megj: "Az előváladékban is lehet spermium, és az időzítés könnyen csúszik."}
+      - {nev: "Női óvszer", hiba: 21, kiir: "21%", hormon: false, tartos: false, ferfi: false, vedelem: true, tartam: "alkalmanként", megj: "A hüvelybe helyezett tasak. A fertőzések kockázatát is csökkenti."}
+      - {nev: "Termékenységtudatos módszerek", hiba: 23, kiir: "2–23%", hormon: false, tartos: false, ferfi: false, vedelem: false, tartam: "naponta", megj: "Hőmérés, nyák megfigyelése, naptár. A hibaarány a módszertől és a pontosságtól függ."}
+      - {nev: "Védekezés nélkül", hiba: 85, kiir: "85%", hormon: false, tartos: false, ferfi: false, vedelem: false, tartam: "", megj: "Összehasonlításul."}
+
+- id: vizit
+  cim: "Vizitfelkészítő"
+  rovid: "Néhány kérdés alapján rendezett összefoglalót készít, amelyet az orvoshoz vihetsz."
+  tipus: egyeni
+  ido: "5 perc"
+  piller: egeszseg
+  leckek: [L24, L21, L23, L35, L40]
+  bevezeto: |
+    Az orvosi vizit rövid, és zavarban könnyű kifelejteni a fontos részleteket. Töltsd ki előre, amit tudsz, és vidd magaddal az összefoglalót kinyomtatva vagy a telefonodon.
+
+    Az orvosod hetente több hasonló panasszal találkozik. Minél pontosabb vagy, annál gyorsabban tud segíteni.
+  adat:
+    tunetek: ["Fájdalom", "Merevedési nehézség", "Túl gyors magömlés", "Késő vagy elmaradó orgazmus", "Csökkent vágy", "Szárazság", "Vérzés", "Szokatlan váladék", "Viszketés vagy égő érzés", "Csomó, seb vagy bőrelváltozás"]
+    helyzetek: ["Minden helyzetben", "Csak partnerrel", "Csak egyedül", "Változó"]
+    kezdet: ["Hirtelen", "Fokozatosan", "Nem tudom"]

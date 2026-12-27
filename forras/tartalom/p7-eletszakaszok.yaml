@@ -1,0 +1,544 @@
+piller:
+  id: eletszakaszok
+  cim: "Életszakaszok"
+  leiras: "Új partner, várandósság és a szülés utáni hónapok, kisgyerekes évek, változókor, szex hatvan felett, újrakezdés szakítás vagy gyász után."
+  felulvizsgalva: "2026-12-25"
+
+leckek:
+  - id: L37
+    slug: uj-partner
+    cim: "Új partner: az első alkalmak"
+    osszefoglalo: "Új partnerrel az első együttlétek ritkán a legjobbak, mert még nem ismeritek egymás testét. Három rövid beszélgetés a védekezésről, a szűrésről és arról, mit szerettek, sokat javít rajtuk."
+    kulcspontok:
+      - "Egy amerikai egyetemi felmérésben a nők 11%-a élt át orgazmust az első alkalmi együttléten, tartós kapcsolatban 67%-uk."
+      - "Az óvszer elhagyása előtt mindketten menjetek szűrésre, az utolsó másik partner után három hónappal."
+      - "Három dolgot érdemes előre megbeszélni: védekezés, szűrés, határok."
+      - "A kezdeti heves vágy idővel csillapodik. Ez a kapcsolat természetes menete."
+    szakaszok:
+      - cim: "Miért döcögős az eleje"
+        szoveg: |
+          Egy új partner testét még nem ismered, ő sem a tiédet. Nem tudjátok, hol, milyen nyomással és milyen tempóban jó a másiknak, és az izgalom mellett ott a feszültség is: megfelelek-e, tetszem-e.
+
+          Egy amerikai egyetemisták körében végzett nagy felmérés ezt számokkal is megmutatta. Az első alkalmi együttléten a nők 11%-a élt át orgazmust. Ha ugyanazzal a partnerrel másodszor vagy harmadszor voltak együtt, 16%-uk, rendszeres alkalmi partnerrel a harmaduk, tartós kapcsolatban 67%-uk. A kutatók szerint a különbséget az ismétlődő gyakorlat és az egymásra fordított figyelem magyarázza, valamint az, hogy kapcsolatban gyakoribbak azok a formák, amelyek a nőknek örömöt adnak.
+
+          A feszültség a testen is meglátszik. Az idegesség gyengítheti a merevedést és a nedvesedést, ami az első alkalmakon gyakori, és semmit nem mond a vonzalomról.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A nők 11%-a élt át orgazmust az első alkalmi együttléten, 16%-a a második-harmadik alkalmon ugyanazzal a partnerrel, 67%-a tartós kapcsolatban (Armstrong és mtsai, 2012)."
+      - cim: "A három beszélgetés"
+        szoveg: |
+          Mindhárom rövid, és könnyebb még ruhában, nyugodt helyzetben túlesni rajtuk.
+
+          Az első a védekezés. Új partnerrel az óvszer az alap, mert a fertőzések nagy része tünetmentes. Ha a terhesség is szóba jöhet, beszéljétek meg, ki mivel védekezik.
+
+          A második a szűrés. Mondd el, mikor voltál utoljára, és mire szűrtek, aztán kérdezd meg őt. A klamídia és a gonorrhoea nagyjából két hét után mutatható ki, a HIV laboratóriumi tesztje legkésőbb 45 nap, a szifilisz legkésőbb három hónap után megbízható. Az utolsó másik partner után három hónappal végzett szűrés ezért ad teljes képet.
+
+          A harmadik a határok és a kedvencek. Elég két-három mondat arról, mit szeretsz, mit nem, és mi az, amit most még nem. Ezzel a másiknak is engedélyt adsz, hogy elmondja a sajátját.
+        kiemeles:
+          tipus: tipp
+          szoveg: "Egy mondat, amely megnyitja a témát: „Tavasszal voltam szűrésen, minden negatív lett. Te mikor voltál utoljára?”"
+      - cim: "A lángolástól a megszokásig"
+        szoveg: |
+          A kapcsolat első hónapjaiban a vágy magától is erős: sokat gondolsz a másikra, és a szex szinte bármikor jólesik. Ez az állapot idővel csillapodik. Egy áttekintő tanulmány szerint a megszállott, szorongással teli elem múlik el, az intenzív vonzalom és a szexuális érdeklődés viszont egyes pároknál évtizedekig megmarad.
+
+          Az elején kialakított szokások sokáig veletek maradnak. Ha már most beszéltek arról, mi jó, és visszajelzést adtok egymásnak, később is könnyebb lesz.
+
+          Ha hosszú házasság vagy szünet után kezdesz újra, számíts rá, hogy a tested és a szokások is változtak. Haladj lassan, használj síkosítót, és mondd ki, hogy régen voltál bárkivel. A másik többnyire megkönnyebbül, mert ő is izgul.
+    tevhitek:
+      - tevhit: "Ha az első alkalom nem jó, nem illünk össze."
+        teny: "Az első együttlétek minősége keveset mond a folytatásról. A felmérésekben az orgazmus esélye az ismétlődő alkalmakkal többszörösére nőtt."
+      - tevhit: "Aki szűrést kér, az nem bízik a másikban."
+        teny: "A legtöbb nemi úton terjedő fertőzés tünetmentes, a hordozó maga sem tud róla. A szűrés mindkettőtöket véd, és a kérése gondosságot jelez."
+    gyik:
+      - k: "Mikor hagyhatjuk el az óvszert?"
+        v: "Ha mindketten szűrésen voltatok az utolsó másik partner után három hónappal, megállapodtatok a kizárólagosságban, és a fogamzásgátlás más módon megoldott."
+      - k: "Tartós fertőzésem van, például herpesz. Mikor mondjam el?"
+        v: "Még az első szexuális érintkezés előtt, nyugodt helyzetben, tényszerűen: mi ez, hogyan kezeled, és mit jelent a másiknak. A legtöbb ember jól fogadja, ha időben és nyugodtan hallja."
+      - k: "Hosszú kihagyás után félek az első alkalomtól. Mit tegyek?"
+        v: "Mondd el a partnerednek, és kérj lassú tempót. A behatolás az első alkalmakon nem kötelező. Segít a síkosító, és az is, ha előtte egyedül újra megismerkedsz a saját testeddel."
+    gyakorlat:
+      cim: "A három beszélgetés előkészítése"
+      tipus: egyeni
+      perc: 10
+      lepesek:
+        - "Írd le, mikor voltál utoljára szűrésen, és mire. Ha három hónapnál régebben, és azóta volt új partnered, foglalj időpontot."
+        - "Fogalmazd meg egy mondatban, hogyan szeretnél védekezni."
+        - "Írj fel három dolgot, amit szeretsz, és egyet, amit nem."
+        - "Mondd ki hangosan mind a három mondatot. Élesben könnyebb lesz, ha egyszer már kimondtad."
+    kviz:
+      - k: "A felmérésben a nők mekkora része élt át orgazmust az első alkalmi együttléten?"
+        v: ["Kb. 67%", "Kb. 40%", "Kb. 11%"]
+        helyes: 2
+        m: "Tartós kapcsolatban 67%. A különbséget a gyakorlat és a figyelem magyarázza."
+      - k: "Mikor hagyható el az óvszer új partnerrel?"
+        v: ["Ha mindketten szűrésen voltatok az ablakperiódus után, és kizárólagosságban állapodtatok meg", "Ha egyikőtöknek sincs tünete", "A harmadik együttlét után"]
+        helyes: 0
+        m: "A fertőzések nagy része tünetmentes, ezért a tünetek hiánya nem bizonyíték."
+      - k: "Mi történik jellemzően a kezdeti heves vággyal?"
+        v: ["Végleg megszűnik", "Csillapodik, a vonzalom viszont megmaradhat", "Az évekkel egyre erősebb lesz"]
+        helyes: 1
+        m: "A megszállott elem múlik el, a vonzalom és az érdeklődés megmaradhat."
+    szakember:
+      mikor:
+        - "Védekezés nélküli együttlét után fertőzés vagy terhesség miatt aggódsz."
+        - "Az új kapcsolatban visszatérően fájdalom, merevedési gond vagy erős szorongás jelentkezik."
+        - "A partnered nyomást gyakorol rád az óvszer elhagyására vagy bármire, amit nem szeretnél."
+      kihez: "Szűrés: bőr- és nemibeteg-gondozó (beutaló nélkül). Sürgősségi fogamzásgátlás: orvos, vényre. Szorongásnál szexuálpszichológus."
+    fogalmak:
+      - ["Kizárólagosság", "Megállapodás arról, hogy a partnerek mással nem létesítenek szexuális kapcsolatot."]
+      - ["Új kapcsolat lendülete", "A kapcsolat első hónapjainak felfokozott állapota, amelyben a vágy magától is erős."]
+    kapcsolodo: [L11, L13, L19, L20]
+    forrasok:
+      - "Armstrong EA, England P, Fogarty ACK (2012). Accounting for women's orgasm and sexual enjoyment in college hookups and relationships. American Sociological Review, 77(3), 435–462."
+      - "Acevedo BP, Aron A (2009). Does a long-term relationship kill romantic love? Review of General Psychology, 13(1), 59–65."
+      - "Centers for Disease Control and Prevention. HIV Testing. | https://www.cdc.gov/hivpartners/php/hiv-testing/"
+
+  - id: L38
+    slug: varandossag-es-szules-utan
+    cim: "Várandósság és a szülés utáni hónapok"
+    osszefoglalo: "Szövődménymentes várandósság alatt a szex biztonságos. Szülés után a test és a vágy lassan tér vissza, és a legtöbb pár később kezdi újra, mint gondolná."
+    kulcspontok:
+      - "Szövődménymentes várandósságban a szex nem árt a magzatnak."
+      - "Vérzés, elöl fekvő méhlepény, elfolyt magzatvíz vagy fenyegető koraszülés esetén az orvos tiltja."
+      - "Az első gyereküket szülő nők 41%-a kezdte újra a hüvelyi szexet hat héten belül, 78%-a tizenkét héten belül."
+      - "Fogamzásgátlásra a szülés utáni 21. naptól szükség van."
+    szakaszok:
+      - cim: "Szex a várandósság alatt"
+        szoveg: |
+          A magzatot a magzatvíz, a méh izomfala és a zárt méhszáj védi. Egy orvosi áttekintés szerint szövődménymentes várandósságban a szex biztonságos. Az orgazmus utáni méhösszehúzódások ártalmatlanok, és maguktól elmúlnak.
+
+          A vágy a három harmadban másként alakul. Az elsőben a hányinger és a fáradtság sokaknál elveszi a kedvet. A másodikban a medence fokozott vérellátása miatt a vágy és az érzékenység nőhet. A harmadikban a has mérete szab határt: az oldalfekvés, a hátulról és a felül elhelyezkedő helyzet a legkényelmesebb. A várandósság második felében a hosszabb hanyatt fekvés szédülést okozhat, mert a méh nyomja a nagy vénát.
+
+          Az orvos akkor tiltja a szexet, ha vérzés jelentkezik, a méhlepény elöl fekszik, a magzatvíz elfolyt, vagy koraszülés fenyeget. Ilyenkor kérdezz rá pontosan, mi tilos: a behatolás, az orgazmus, vagy mindkettő.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "A hüvelybe levegőt fújni várandósság alatt tilos. Ritkán, de életveszélyes légembóliát okozhat."
+      - cim: "A szülés utáni hónapok"
+        szoveg: |
+          A hathetes vizsgálat a gyógyulást ellenőrzi, és nem jelent kötelező időpontot. Egy 1507 ausztrál, első gyerekét szülő nőt követő vizsgálatban hat héten belül 41% kezdte újra a hüvelyi szexet, nyolc héten belül 65%, tizenkét héten belül 78%, fél éven belül 94%. Másféle szexuális együttlétre hat héten belül 53%-uknál került sor. Az első gyereküket szülők közül mindössze minden tizedik szül hüvelyi úton sérülés nélkül, ezért a várakozás a többségnél természetes.
+
+          A fájdalom gyakori. Ugyanebben a vizsgálatban a nők 85,7%-a érzett fájdalmat az első szülés utáni hüvelyi együttlétnél, három hónappal a szülés után 44,7%-uk, egy évvel később 28,1%-uk.
+
+          A szoptatás alacsonyan tartja az ösztrogénszintet, ettől a hüvely száraz és érzékeny. Ez a szoptatás végével rendeződik, addig a síkosító segít. A vágyat a kialvatlanság, a megváltozott test és az is csökkenti, hogy a babával töltött nap után sok anya nem kíván több érintést.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "1507 első gyerekét szülő nő közül 41% kezdte újra a hüvelyi szexet hat héten belül, 65% nyolc, 78% tizenkét héten belül, 94% fél éven belül (McDonald és Brown, 2013)."
+      - cim: "Hogyan kezdjétek újra"
+        szoveg: |
+          Kezdjétek érintéssel, behatolás nélkül. Az első hüvelyi együttlétekhez használjatok sok síkosítót, és válasszatok olyan helyzetet, amelyben az anya szabályozza a mélységet és a tempót. Ha fáj, álljatok meg. A fájdalom tűrése megtanítja a testet a védekezésre, és legközelebb még nehezebb lesz.
+
+          A fogamzásgátlásról időben döntsetek, mert a peteérés az első menstruáció előtt visszatérhet. A szakmai ajánlás szerint a szülés utáni 21. naptól kell védekezni. A kizárólagos szoptatás az első hat hónapban véd, ha a menstruáció még nem jött meg, és a baba éjjel-nappal csak szopik. Ha bármelyik feltétel hiányzik, más módszer kell.
+
+          A másik szülő vágya is megváltozhat: a szülés élménye, a féltés és a fáradtság nála is dolgozik. Beszéljetek róla hónapokban gondolkodva. Ha három hónap után is fáj a behatolás, medencefenék-gyógytornász és nőgyógyász tud segíteni.
+    tevhitek:
+      - tevhit: "A szex árthat a babának a hasban."
+        teny: "A magzatot a magzatvíz, a méh fala és a zárt méhszáj védi. Szövődménymentes várandósságban a szex biztonságos."
+      - tevhit: "Hat héttel a szülés után minden visszaáll."
+        teny: "A hathetes vizsgálat a sebgyógyulást nézi. A nők többsége az első együttlétnél fájdalmat érez, és egy év múlva is több mint minden negyedik."
+    gyik:
+      - k: "Megindíthatja a szex a szülést?"
+        v: "Szövődménymentes várandósságban az orvosi áttekintések szerint a szex nem jár a koraszülés nagyobb kockázatával. Ha nálad fennáll a koraszülés veszélye, az orvosod külön szól."
+      - k: "Szoptatás alatt teherbe eshetek?"
+        v: "Igen. A szoptatás csak akkor véd, ha kizárólagos, a baba hat hónaposnál fiatalabb, és a menstruációd még nem tért vissza. Minden más esetben kell fogamzásgátlás."
+      - k: "A párom a szülés óta nem kíván. Mit tegyek?"
+        v: "Ez a hormonok, a kialvatlanság és a fájdalomtól való félelem miatt gyakori, és többnyire hónapok alatt változik. Ne sürgesd. Vedd át az éjszakai keléseket és a házimunka egy részét, adj szexuális cél nélküli érintést, és kérdezd meg, neki mi segítene."
+    gyakorlat:
+      cim: "Visszatérési terv"
+      tipus: paros
+      perc: 15
+      lepesek:
+        - "Mindketten mondjátok el, mitől tartotok az újrakezdéssel kapcsolatban."
+        - "Állapodjatok meg egy szóban vagy jelben, amely azonnali megállást jelent."
+        - "Az első két-három alkalomra tervezzetek behatolás nélküli együttlétet."
+        - "Készítsetek elő síkosítót, és döntsetek a fogamzásgátlásról."
+    kviz:
+      - k: "Mikor tiltja az orvos a szexet várandósság alatt?"
+        v: ["Minden várandósság utolsó három hónapjában", "Vérzés, elöl fekvő méhlepény, elfolyt magzatvíz vagy fenyegető koraszülés esetén", "Ha a kismama hányingerrel küzd"]
+        helyes: 1
+        m: "Szövődménymentes várandósságban a szex végig biztonságos."
+      - k: "Az első gyereküket szülő nők mekkora része kezdte újra a hüvelyi szexet hat héten belül?"
+        v: ["Kb. 94%", "Kb. 78%", "Kb. 41%"]
+        helyes: 2
+        m: "Tizenkét héten belül 78%, fél éven belül 94%."
+      - k: "Mikortól kell fogamzásgátlás szülés után?"
+        v: ["A 21. naptól", "Az első menstruációtól", "A szoptatás befejezésétől"]
+        helyes: 0
+        m: "A peteérés az első menstruáció előtt visszatérhet."
+    szakember:
+      mikor:
+        - "Vérzés, erős fájdalom vagy magzatvíz-szivárgás várandósság alatt: azonnal orvos."
+        - "Három hónappal a szülés után is fáj a behatolás."
+        - "A szülés után két hétnél tovább tartó lehangoltság, szorongás vagy érdektelenség."
+      kihez: "Nőgyógyász, védőnő, medencefenék-gyógytornász. Lelki panasznál pszichológus vagy háziorvos."
+    fogalmak:
+      - ["Gyermekágy", "A szülést követő nagyjából hat hét, amíg a szervezet visszaalakul."]
+      - ["Szoptatásos fogamzásgátlás", "Védekezés kizárólagos szoptatással. Csak az első hat hónapban hat, és csak addig, amíg a menstruáció nem tért vissza."]
+      - ["Gátseb", "A gát szülés közbeni repedése vagy vágása utáni seb."]
+    kapcsolodo: [L16, L20, L23, L39]
+    forrasok:
+      - "Jones C, Chan C, Farine D (2011). Sex in pregnancy. Canadian Medical Association Journal, 183(7), 815–818."
+      - "McDonald EA, Brown SJ (2013). Does method of birth make a difference to when women resume sex after childbirth? BJOG, 120(7), 823–830. | https://pubmed.ncbi.nlm.nih.gov/23442053/"
+      - "McDonald EA, Gartland D, Small R, Brown SJ (2015). Dyspareunia and childbirth: a prospective cohort study. BJOG, 122(5), 672–679."
+      - "Faculty of Sexual and Reproductive Healthcare (2017). Contraception After Pregnancy. London: FSRH."
+      - "Labbok MH, Hight-Laukaran V, Peterson AE, Fletcher V, von Hertzen H, Van Look PFA (1997). Multicenter study of the Lactational Amenorrhea Method (LAM): I. Efficacy, duration, and implications for clinical application. Contraception, 55(6), 327–336."
+
+  - id: L39
+    slug: kisgyerek-mellett
+    cim: "Szex kisgyerek mellett"
+    osszefoglalo: "A kisgyerekes években a szex a legtöbb párnál ritkul. A kimerültség és az egyenlőtlen teher többet árt a vágynak, mint maga a gyerek."
+    kulcspontok:
+      - "Egy követéses vizsgálatban az első gyerek születése után az anyák 67%-ának csökkent a házassággal való elégedettsége."
+      - "Ahol a házimunka egyenlőtlenül oszlik meg, ott a nők vágya alacsonyabb."
+      - "Az alváshiány csökkenti a vágyat, ezért a pihenés a szexuális élet feltétele."
+      - "Ebben az életszakaszban a naptárba írt együttlét többet ér, mint a spontaneitásra várás."
+    szakaszok:
+      - cim: "Mi változik"
+        szoveg: |
+          Egy amerikai kutatócsoport 82 friss házaspárt követett négy-hat éven át. Közülük 43-nak született gyereke. Az anyák 67%-ának csökkent a házassággal való elégedettsége, 33%-uké stabil maradt vagy nőtt. A védő tényező a házastársak közötti barátság volt: a kimutatott megbecsülés, és az, hogy a férj figyelt a feleségére és a kapcsolatra. Egy másik, nyolcéves vizsgálat 218 párnál azt találta, hogy a romlás a születés után hirtelen következik be, és évekig megmarad.
+
+          A háttérben hétköznapi okok állnak. Kevés az alvás, kevés a kettesben töltött idő, és a szerepek is átrendeződnek: anya és apa lesztek, és ebből nehéz esténként szeretővé visszaváltani. Sok szülő arról számol be, hogy mire a gyerek elalszik, már csak csendre vágyik, érintésre nem.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Az első gyerek születése után az anyák 67%-ának csökkent a házassággal való elégedettsége. A védő tényező a házastársak közötti barátság és figyelem volt (Shapiro, Gottman és Carrère, 2000)."
+      - cim: "A láthatatlan munka és a vágy"
+        szoveg: |
+          Egy 2022-es vizsgálat férfi partnerrel élő nőknél azt találta, hogy minél nagyobb részt vállaltak a házimunkából, annál alacsonyabb volt a partnerük iránti vágyuk. Két dolog közvetítette az összefüggést: igazságtalannak érezték a helyzetet, és a partnerüket gondozásra szoruló félnek kezdték látni. Akiről gondoskodni kell, azt nehéz kívánni.
+
+          Egy amerikai elemzésben a házimunkát megosztó párok szexuális élete legalább olyan gyakori és kielégítő volt, mint azoké, ahol a nagyobb részt a nő végezte.
+
+          A teherbe a fejben végzett munka is beletartozik: ki tartja számon az oltást, a tornazsákot, a bevásárlólistát. Aki este tízkor még ezeket rendezi, annak a teste nem tud átváltani. A feladatok átvétele ezért a szexuális életetekre is hat, feltéve hogy a felelősséget is átveszed, és nem kell rá megkérni.
+      - cim: "Mi működik"
+        szoveg: |
+          Tervezzetek. Jelöljetek ki heti egy-két sávot, amikor a gyerek alszik vagy más vigyáz rá, és védjétek meg úgy, mint egy orvosi időpontot. A kisgyerekes években a vágy többnyire az érintés közben érkezik meg, ezért annyit kell megígérni, hogy elkezditek, és bármelyikőtök megállhat.
+
+          Engedjetek a mércéből. Egy negyedórás együttlét is számít, és a behatolás nem kötelező.
+
+          Ha mindketten kimerültek vagytok, az alvás az első. Egy kipihent hétvégi délelőtt többet ad, mint egy fáradt éjszaka.
+
+          Tartsátok életben az érintést a hétköznapokban is: egy hosszabb ölelés érkezéskor, egy csók, amely nem vezet sehová.
+
+          A hálószobaajtóra tegyetek zárat, és tanítsátok meg a gyereket kopogni. Ha mégis benyit, takarózzatok be, és mondjátok el nyugodtan, hogy a felnőttek így szeretik egymást. Egy tizennyolc éven át tartó követéses vizsgálat nem talált káros hatást azoknál, akik gyerekként ilyet láttak.
+    tevhitek:
+      - tevhit: "Ha szeretnénk egymást, gyerek mellett is magától menne."
+        teny: "A vágyhoz idő, pihenés és nyugalom kell, és kisgyerek mellett mindháromból kevés jut. A ritkulás ebben az időszakban a legtöbb párnál bekövetkezik."
+      - tevhit: "A tervezett szex nem igazi."
+        teny: "A kapcsolat elején is terveztetek: megbeszéltétek a randit, és készültetek rá. A naptárba írt alkalom időt és figyelmet ad, a vágy pedig közben megérkezhet."
+    gyik:
+      - k: "A gyerek velünk alszik. Hogyan legyen így szexuális életünk?"
+        v: "Használjatok másik helyiséget, vagy a napközbeni alvásidőt. A közös alvásról szóló döntést időnként érdemes újra megbeszélni, mert mindkettőtök igénye számít."
+      - k: "Estére mindketten kimerülünk. Mikor legyen?"
+        v: "Amikor a legtöbb energiátok van: hétvégi alvásidőben, kora reggel, vagy amikor a nagyszülők vigyáznak a gyerekre. A rövidebb alkalom is jó."
+      - k: "Benyitott a gyerek. Okoztunk neki bajt?"
+        v: "A kutatások szerint nem. Maradjatok nyugodtak, takarózzatok be, mondjatok egy egyszerű mondatot, és kérjétek, hogy legközelebb kopogjon. A riadt, szégyenkező reakció zavarja meg jobban."
+    gyakorlat:
+      cim: "Teherlista és két sáv"
+      tipus: paros
+      perc: 20
+      lepesek:
+        - "Írjátok össze külön-külön, ki mit csinál a héten a háztartásban és a gyerek körül, a fejben tartott feladatokkal együtt."
+        - "Vessétek össze a két listát, és adjatok át egy teljes feladatot annak, akinél kevesebb van."
+        - "Jelöljetek ki a hétre két félórás sávot kettesben, az egyiket érintésre."
+        - "Egy hét múlva nézzétek meg, mi valósult meg, és mi állt az útjába."
+    kviz:
+      - k: "Mi védte a párokat az elégedettség csökkenésétől az első gyerek születése után?"
+        v: ["A házastársak közötti barátság és figyelem", "Az, hogy a gyerek jól aludt", "A korábbi gyakori szex"]
+        helyes: 0
+        m: "A kimutatott megbecsülés és az egymásra figyelés bizonyult védő tényezőnek."
+      - k: "Mit találtak a kutatók a házimunka megoszlásáról és a nők vágyáról?"
+        v: ["Nincs köztük összefüggés", "Az egyenlőtlen teher alacsonyabb vággyal jár", "A több házimunka növeli a vágyat"]
+        helyes: 1
+        m: "Az igazságtalanság érzése és a gondozói szerep közvetíti a hatást."
+      - k: "Mi segíti a vágyat kisgyerek mellett?"
+        v: ["Várni, amíg magától megjön", "Elhalasztani a szexet, amíg a gyerek nagyobb lesz", "Előre kijelölt, védett idő kettesben"]
+        helyes: 2
+        m: "A vágy ilyenkor többnyire az érintés közben érkezik meg."
+    szakember:
+      mikor:
+        - "Hónapok óta nincs testi közelség, és beszélni sem tudtok róla."
+        - "Egyikőtök tartósan lehangolt, ingerlékeny vagy kimerült."
+        - "A teher megosztásáról szóló viták rendszeresen eldurvulnak."
+      kihez: "Párterapeuta. Lehangoltságnál háziorvos vagy pszichológus, kisbabás családnál a védőnő is tud továbbirányítani."
+    fogalmak:
+      - ["Láthatatlan munka", "A háztartás és a család szervezésének fejben végzett része: számon tartás, tervezés, emlékeztetés."]
+      - ["Érintéstelítettség", "Az az állapot, amikor valakit egész nap annyit érintenek, jellemzően a kisgyereke, hogy több testi közelséget már nem kíván."]
+    kapcsolodo: [L06, L07, L16, L38]
+    forrasok:
+      - "Shapiro AF, Gottman JM, Carrère S (2000). The baby and the marriage: identifying factors that buffer against decline in marital satisfaction after the first baby arrives. Journal of Family Psychology, 14(1), 59–70."
+      - "Doss BD, Rhoades GK, Stanley SM, Markman HJ (2009). The effect of the transition to parenthood on relationship quality: an 8-year prospective study. Journal of Personality and Social Psychology, 96(3), 601–619."
+      - "Harris EA, Gormezano AM, van Anders SM (2022). Gender inequities in household labor predict lower sexual desire in women partnered with men. Archives of Sexual Behavior, 51(8), 3847–3870."
+      - "Carlson DL, Miller AJ, Sassler S, Hanson S (2016). The gendered division of housework and couples' sexual relationships: a reexamination. Journal of Marriage and Family, 78(4), 975–995."
+      - "Okami P, Olmstead R, Abramson PR, Pendleton L (1998). Early childhood exposure to parental nudity and scenes of parental sexuality („primal scenes”): an 18-year longitudinal study of outcome. Archives of Sexual Behavior, 27(4), 361–384."
+      - "Kalmbach DA, Arnedt JT, Pillai V, Ciesla JA (2015). The impact of sleep on female sexual response and behavior: a pilot study. Journal of Sexual Medicine, 12(5), 1221–1232."
+
+  - id: L40
+    slug: valtozokor
+    cim: "Változókor nőknél és férfiaknál"
+    osszefoglalo: "A menopauza és a férfiak lassú hormonális változása átalakítja a test válaszait. A panaszok nagy része kezelhető, és a szexuális élet utána is lehet jó."
+    kulcspontok:
+      - "A menopauza átlagosan 51 éves kor körül következik be."
+      - "A hüvelyi és húgyúti tünetek a menopauza utáni nők több mint felét érintik, és maguktól nem múlnak el."
+      - "A szárazságot és a fájdalmat a síkosító, a hüvelyhidratáló és a helyi ösztrogén a legtöbb esetben megoldja."
+      - "A férfiak tesztoszteronszintje lassan csökken. Tüneteket okozó hiányt a 40–79 évesek 2,1%-ánál találtak."
+    szakaszok:
+      - cim: "Mi történik a menopauza körül"
+        szoveg: |
+          A menopauza az utolsó menstruáció, amely átlagosan 51 éves kor körül következik be. Az előtte lévő években a ciklus rendszertelenné válik, és megjelenhetnek a hőhullámok, az alvászavar és a hangulatingadozás.
+
+          Az ösztrogénszint csökkenésével a hüvely fala vékonyabb, szárazabb és kevésbé rugalmas lesz. Ez égő érzéssel, fájdalmas behatolással, gyakori vizelési ingerrel és visszatérő húgyúti fertőzéssel járhat. Egy összesítő elemzés szerint ez a tünetegyüttes a menopauza utáni nők 55%-át érinti. A hőhullámok évek alatt enyhülnek, ezek a tünetek viszont kezelés nélkül megmaradnak.
+
+          A vágy is változhat. Ennek egy része hormonális, nagyobb része azonban közvetett: aki rosszul alszik, és akinek a szex fáj, az kevésbé kívánja. Sok nő felszabadulásról is beszámol, mert megszűnik a teherbeeséstől való félelem.
+
+          A fogamzásgátlást ne hagyd abba túl korán: 50 év felett az utolsó menstruáció után még egy évig, 50 alatt két évig szükség van rá.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Egy összesítő elemzés szerint a hüvelyi és húgyúti tünetegyüttes a menopauza utáni nők 55%-át érinti (Frontiers in Medicine, 2022)."
+      - cim: "Mit lehet tenni"
+        szoveg: |
+          A síkosítót együttlétkor használod, a súrlódást csökkenti. A hüvelyhidratálót hetente kétszer-háromszor, együttléttől függetlenül, mert a szövet nedvességét tartja fenn.
+
+          Ha ez kevés, a helyi ösztrogén következik: krém, hüvelytabletta vagy gyűrű. Kis dózisú, helyben hat, és a véráramba alig jut. Az észak-amerikai menopauza-társaság állásfoglalása hatásosnak és a legtöbb nőnél biztonságosnak tartja. Vényköteles, a nőgyógyász írja fel. Emlőrák után a kezelőorvossal kell egyeztetni.
+
+          A hőhullámokra és az alvászavarra adott, egész szervezetre ható hormonkezelés külön döntés, amelyet a nőgyógyász az egyéni kockázatok alapján mérlegel.
+
+          Adj több időt az izgalomnak, mert a nedvesedés lassabban indul. A rendszeres szexuális aktivitás, egyedül vagy partnerrel, javítja a szövetek vérellátását.
+
+          Ha a csökkent vágy a menopauza után tartósan zavar, egyes esetekben tesztoszteronkezelés is szóba jöhet. Erről szakorvos dönt.
+      - cim: "A férfiak változása"
+        szoveg: |
+          A férfiaknál nincs hirtelen hormonális leállás. A tesztoszteronszint 40 éves kor után évente nagyjából 1–2%-kal csökken, és a legtöbb férfinál végig a normál tartományban marad.
+
+          Egy nyolc európai országban, 3369 férfi részvételével végzett vizsgálat szerint tesztoszteronhiányról akkor beszélhetünk, ha az alacsony szint három szexuális tünettel jár együtt: ritkább reggeli merevedés, csökkent vágy és merevedési zavar. Ez a 40–79 évesek 2,1%-ánál állt fenn. A fáradtság és a rosszkedv önmagában nem jelzi megbízhatóan.
+
+          A merevedés változásának hátterében jóval gyakrabban állnak az erek, a testsúly, az alvás, az alkohol és a cukorbetegség. Az életkorral a merevedéshez több közvetlen érintés kell, és két együttlét között hosszabb a szünet.
+
+          Tesztoszteronkezelést a szakmai irányelv csak igazolt hiány esetén ajánl, két reggeli vérvétel alapján.
+
+          Ha mindketten egyszerre változtok, beszéljetek róla. A lassabb tempó, a több érintés és a síkosító mindkettőtöknek jót tesz.
+    tevhitek:
+      - tevhit: "A menopauza a szexuális élet vége."
+        teny: "A vágy és az öröm képessége megmarad. A szövetek állapota változik, és az kezelhető."
+      - tevhit: "A férfiaknál is van klimax, amely mindenkit elér."
+        teny: "A férfiak hormonszintje lassan csökken, és tüneteket okozó hiány ritkán alakul ki: az európai vizsgálatban a 40–79 évesek 2,1%-ánál."
+    gyik:
+      - k: "Biztonságos a helyi ösztrogén?"
+        v: "Kis dózisú készítmény, amely helyben hat, és a véráramba alig jut. A szakmai állásfoglalás a legtöbb nőnél hosszabb távon is biztonságosnak tartja. Emlőrák után az onkológussal kell egyeztetni."
+      - k: "Mi a különbség a síkosító és a hüvelyhidratáló között?"
+        v: "A síkosító az együttlét idejére csökkenti a súrlódást. A hidratálót rendszeresen, hetente többször használod, és a szövet nedvességét tartja fenn a hétköznapokban."
+      - k: "Érdemes megméretnem a tesztoszteronszintemet?"
+        v: "Akkor, ha tartósan csökkent a vágyad, ritkultak a reggeli merevedések, és merevedési gondod is van. A vérvétel reggel, éhgyomorra történik, és az alacsony eredményt meg kell ismételni."
+    gyakorlat:
+      cim: "Tünetlista a vizithez"
+      tipus: egyeni
+      perc: 10
+      lepesek:
+        - "Jelöld meg, mit tapasztalsz: szárazság, fájdalom, hőhullám, alvászavar, csökkent vágy, gyakori vizelés; férfiként ritkább reggeli merevedés, csökkent vágy, merevedési gond."
+        - "Írd mellé, mióta tart, és mennyire zavar egy 0–10 skálán."
+        - "Írd fel a rendszeresen szedett gyógyszereidet."
+        - "Vidd magaddal az orvoshoz. Az Eszközök között a Vizitfelkészítő összefoglalót készít belőle."
+    kviz:
+      - k: "A menopauza utáni nők mekkora részét érintik a hüvelyi és húgyúti tünetek?"
+        v: ["Kb. 5%", "Kb. 20%", "Több mint a felét"]
+        helyes: 2
+        m: "Egy összesítő elemzés szerint 55%-ukat, és kezelés nélkül nem múlnak el."
+      - k: "Mi jellemző a helyi ösztrogénkezelésre?"
+        v: ["Kis dózisú, helyben hat, a véráramba alig jut", "Csak hőhullámokra való", "Vény nélkül kapható étrend-kiegészítő"]
+        helyes: 0
+        m: "A hüvelyszárazság és a fájdalom kezelésére való, vényköteles."
+      - k: "A 40–79 éves férfiak mekkora részénél találtak tüneteket okozó tesztoszteronhiányt?"
+        v: ["Kb. 30%", "Kb. 2%", "Kb. 60%"]
+        helyes: 1
+        m: "2,1%-uknál. A diagnózishoz alacsony szint és három szexuális tünet együtt kell."
+    szakember:
+      mikor:
+        - "Vérzés egy évvel az utolsó menstruáció után: mielőbb nőgyógyász."
+        - "Fájdalom, szárazság vagy visszatérő húgyúti fertőzés."
+        - "Férfiként tartósan csökkent vágy, ritkuló reggeli merevedés és merevedési gond együtt."
+      kihez: "Nőgyógyász vagy menopauza-szakrendelés. Férfiaknál háziorvos, urológus vagy andrológus."
+    fogalmak:
+      - ["Perimenopauza", "A menopauzát megelőző évek, rendszertelen ciklussal és ingadozó hormonszinttel."]
+      - ["Hüvelyhidratáló", "Rendszeresen használt készítmény, amely a hüvely szöveteinek nedvességét tartja fenn."]
+      - ["Időskori tesztoszteronhiány", "Alacsony tesztoszteronszint szexuális tünetekkel együtt, középkorú és idősebb férfiaknál."]
+    kapcsolodo: [L05, L21, L23, L41]
+    forrasok:
+      - "Prevalence of psychosomatic and genitourinary syndrome among menopausal women: a systematic review and meta-analysis (2022). Frontiers in Medicine, 9, 848202. | https://doi.org/10.3389/fmed.2022.848202"
+      - "The North American Menopause Society (2020). The 2020 genitourinary syndrome of menopause position statement. Menopause, 27(9), 976–992."
+      - "Wu FCW, Tajar A, Beynon JM és mtsai (2010). Identification of late-onset hypogonadism in middle-aged and elderly men. New England Journal of Medicine, 363(2), 123–135."
+      - "Tajar A, Huhtaniemi IT, O'Neill TW és mtsai (2012). Characteristics of androgen deficiency in late-onset hypogonadism: results from the European Male Aging Study (EMAS). Journal of Clinical Endocrinology & Metabolism, 97(5), 1508–1516. | https://pubmed.ncbi.nlm.nih.gov/22419720/"
+      - "Bhasin S, Brito JP, Cunningham GR és mtsai (2018). Testosterone therapy in men with hypogonadism: an Endocrine Society clinical practice guideline. Journal of Clinical Endocrinology & Metabolism, 103(5), 1715–1744."
+      - "Davis SR, Baber R, Panay N és mtsai (2019). Global consensus position statement on the use of testosterone therapy for women. Journal of Clinical Endocrinology & Metabolism, 104(10), 4660–4666."
+      - "Faculty of Sexual and Reproductive Healthcare (2017). Contraception for Women Aged Over 40 Years. London: FSRH."
+
+  - id: L41
+    slug: hatvan-felett
+    cim: "Szex hatvan felett"
+    osszefoglalo: "A szexuális élet az életkorral átalakul, és sokaknál nyolcvanéves kor felett is megmarad. Azt, hogy megmarad-e, inkább az egészség és a partner megléte dönti el, mint az évek száma."
+    kulcspontok:
+      - "Egy amerikai országos felmérésben az 57–64 évesek 73%-a, a 65–74 évesek 53%-a, a 75–85 évesek 26%-a élt szexuális életet."
+      - "A test lassabban és több közvetlen érintésre reagál, ezért tempót kell váltani."
+      - "A fertőzések az idősebbeket is érintik: új partnerrel óvszer kell."
+      - "A szexuális gondokról az orvosok ritkán kérdeznek, neked kell szóba hoznod."
+    szakaszok:
+      - cim: "Amit a felmérések mutatnak"
+        szoveg: |
+          Egy 3005 fős amerikai országos felmérés 57 és 85 év közötti embereket kérdezett. Az előző évben partnerrel szexuális életet élt az 57–64 évesek 73%-a, a 65–74 évesek 53%-a és a 75–85 évesek 26%-a.
+
+          A nők minden korcsoportban ritkábban számoltak be szexuális életről, főként azért, mert kevesebbüknek volt partnere. Akinek rossz volt az egészségi állapota, az ritkábban élt szexuális életet, és több gondról számolt be.
+
+          Az aktívak nagyjából fele említett legalább egy zavaró gondot. A nőknél a csökkent vágy (43%), a nedvesedés nehézsége (39%) és az orgazmus elmaradása (34%) volt a leggyakoribb, a férfiaknál a merevedési zavar (37%).
+
+          Ötvenéves kora óta a férfiak 38%-a, a nők 22%-a beszélt orvossal a szexről. A gondok nagy része tehát úgy marad kezeletlen, hogy az orvos nem is tud róla.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Az előző évben szexuális életet élt az 57–64 évesek 73%-a, a 65–74 évesek 53%-a, a 75–85 évesek 26%-a (Lindau és mtsai, 2007)."
+      - cim: "Hogyan változik a test, és mit kezdj vele"
+        szoveg: |
+          A merevedés kialakulásához több közvetlen érintés és több idő kell, a pénisz kevésbé kemény, és két együttlét között órák vagy napok telnek el. A nedvesedés lassabb és kevesebb, a hüvely fala vékonyabb. Az izgalom mindkét nemnél lassabban épül fel, az orgazmus enyhébb lehet.
+
+          Ehhez jönnek az ízületek, a fájdalom és a gyógyszerek. Sok vérnyomáscsökkentő, antidepresszáns és prosztatagyógyszer hat a szexuális működésre. Erről érdemes megkérdezni az orvost, mert gyakran van más készítmény.
+
+          Néhány változtatás sokat segít. Válasszátok a nap legjobb szakaszát. Használjatok párnákat, és olyan helyzetet, amely kíméli a fájó testrészt. A síkosító legyen mindig kéznél. Szánjatok több időt az érintésre. Ha erősebb ingerre van szükség, a vibrátor erre való.
+
+          Az együttlét behatolás nélkül is teljes lehet. Sok idősebb pár a kézre, a szájra és az érintésre épít, és elégedett vele.
+      - cim: "Új kapcsolat és intézményi élet"
+        szoveg: |
+          Özvegyen vagy válás után sokan találnak új partnert. A fertőzések elleni védekezés ilyenkor ugyanúgy kell, mint fiatalon. Egy amerikai országos felmérésben az ötven felettiek használtak a legritkábban óvszert, hiszen terhességtől már nem tartanak. A fertőzések viszont életkortól függetlenül terjednek, és a vékonyabb hüvelyfal sérülékenyebb. Új partnerrel használjatok óvszert, és menjetek szűrésre.
+
+          A felnőtt gyerekek nem mindig fogadják jól a szülő új kapcsolatát. A döntés a tiéd, és elég annyit megosztanod velük, amennyit szeretnél.
+
+          Idősotthonban élőknek is joguk van a magánélethez és a testi közelséghez: zárható ajtóhoz, kopogó személyzethez, közös szobához. Demencia esetén a beleegyezés képességét egyénileg, a hozzátartozókkal és a szakemberekkel közösen kell megítélni.
+    tevhitek:
+      - tevhit: "Az idős emberek már nem élnek szexuális életet."
+        teny: "Az amerikai felmérésben a 65–74 évesek több mint fele, a 75–85 évesek negyede élt szexuális életet az előző évben."
+      - tevhit: "Merevedés nélkül nincs szex."
+        teny: "A szex több a behatolásnál. Kézzel, szájjal, érintéssel és eszközökkel merevedés nélkül is lehet örömteli együttlét."
+    gyik:
+      - k: "Kell óvszer a mi korunkban?"
+        v: "Új vagy nem kizárólagos partnerrel igen. A fertőzések életkortól függetlenül terjednek, és sokáig tünetmentesek."
+      - k: "A gyógyszereim óta nem megy. Mit tegyek?"
+        v: "Kérdezd meg az orvosodat, hogy a szedett gyógyszerek közül melyik okozhatja, és van-e helyette más. Magadtól ne hagyd abba egyiket sem."
+      - k: "A párom már nem kívánja a szexet, én igen. Hogyan tovább?"
+        v: "Beszéljétek meg, mi maradt fontos mindkettőtöknek: érintés, közelség, közös alvás. Az önkielégítés természetes megoldás, és a kettő megfér egymás mellett."
+    gyakorlat:
+      cim: "Lassú óra"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Válasszatok olyan napszakot, amikor mindketten a legjobban vagytok."
+        - "Készítsetek elő párnákat, síkosítót, és legyen meleg a szobában."
+        - "Húsz percig csak érintsétek egymást, cél nélkül, és mondjátok ki, mi esik jól."
+        - "Utána beszéljétek meg, mi változott az évek során abban, amit szerettek."
+    kviz:
+      - k: "A 65–74 évesek mekkora része élt szexuális életet az amerikai felmérésben?"
+        v: ["Kb. 10%", "Kb. 53%", "Kb. 90%"]
+        helyes: 1
+        m: "A 75–85 évesek körében 26%."
+      - k: "Mi függött össze szorosan az idősebbek szexuális életével a felmérésben?"
+        v: ["A lakóhely", "Az iskolai végzettség", "Az egészségi állapot és a partner megléte"]
+        helyes: 2
+        m: "A rossz egészségi állapotúak ritkábban éltek szexuális életet, a nők közül pedig kevesebbnek volt partnere."
+      - k: "A férfiak mekkora része beszélt orvossal a szexről ötvenéves kora óta?"
+        v: ["38%", "75%", "95%"]
+        helyes: 0
+        m: "A nőknek 22%-a. A legtöbb gond ezért kezeletlen marad."
+    szakember:
+      mikor:
+        - "Hirtelen megszűnt a merevedés vagy a vágy."
+        - "Fájdalom, vérzés vagy égő érzés együttlét közben vagy után."
+        - "Új partner után váladékozás, seb vagy viszketés."
+      kihez: "Háziorvos, urológus, nőgyógyász, bőr- és nemibeteg-gondozó."
+    fogalmak:
+      - ["Szexuális aktivitás", "A kutatásokban többnyire azt jelenti, hogy valakinek az előző tizenkét hónapban volt partnerrel bármilyen szexuális együttléte."]
+      - ["Behatolás nélküli szex", "Együttlét kézzel, szájjal, érintéssel vagy eszközzel."]
+    kapcsolodo: [L21, L23, L35, L40]
+    forrasok:
+      - "Lindau ST, Schumm LP, Laumann EO, Levinson W, O'Muircheartaigh CA, Waite LJ (2007). A study of sexuality and health among older adults in the United States. New England Journal of Medicine, 357(8), 762–774. | https://pubmed.ncbi.nlm.nih.gov/17715410/"
+      - "Lee DM, Nazroo J, O'Connor DB, Blake M, Pendleton N (2016). Sexual health and well-being among older men and women in England: findings from the English Longitudinal Study of Ageing. Archives of Sexual Behavior, 45(1), 133–144."
+      - "Schick V, Herbenick D, Reece M és mtsai (2010). Sexual behaviors, condom use, and sexual health of Americans over 50: implications for sexual health promotion for older adults. Journal of Sexual Medicine, 7(Suppl 5), 315–329."
+
+  - id: L42
+    slug: szakitas-es-gyasz-utan
+    cim: "Szakítás, válás és gyász után"
+    osszefoglalo: "Veszteség után a vágy eltűnhet, és fel is erősödhet. Mindkettő gyakori, és egyik sem árul el semmit arról, mennyire szeretted, akit elveszítettél."
+    kulcspontok:
+      - "Szakítás után a vigaszból vagy dacból vállalt szex az első hetekben a leggyakoribb, aztán ritkul."
+      - "A partner halála a testi közelség elvesztését is jelenti. A gyásznak erről a részéről ritkán esik szó."
+      - "Az újrakezdésnek nincs helyes időpontja. A te tempód számít."
+      - "Új partnerrel a fertőzések elleni védekezést hosszú kapcsolat után is elő kell venni."
+    szakaszok:
+      - cim: "Szakítás és válás után"
+        szoveg: |
+          Egy amerikai vizsgálat 170 egyetemistát követett heti naplóval a szakításuk után. A vigaszért, a felejtésért vagy az ex ellenében vállalt szex közvetlenül a szakítás után volt a leggyakoribb, és az idő múlásával ritkult. Akit elhagytak, az nagyobb eséllyel számolt be ilyen indítékról.
+
+          Az ilyen együttlét többféle célt szolgálhat: vigaszt ad, helyreállítja az önbecsülést, bizonyítja, hogy még kívánatos vagy. Hogy jót tesz-e, az attól függ, mit keresel benne, és milyen körülmények között történik. Érdemes utána megfigyelned magad. Ha könnyebbnek érzed magad, rendben van. Ha üresebbnek, várj még.
+
+          A kockázatok ismerősek: több alkohol, kevesebb óvszer, összehasonlítás az exszel. Hosszú kapcsolat után sokan a randizás szabályait sem ismerik már, és a testükkel kapcsolatban is bizonytalanok. Ez gyorsan változik, ha lassan haladsz.
+      - cim: "Gyász"
+        szoveg: |
+          A partner halálával a mindennapi érintés, a közös ágy és a szexuális kapcsolat is megszűnik. Két amerikai kutató ezt szexuális gyásznak nevezte el. Felmérésükben 104, legalább 55 éves, párkapcsolatban élő nő 72%-a mondta, hogy hiányozna neki a szex, ha a párja meghalna, és 67%-uk szeretne erről beszélni valakivel. Ugyanakkor több mint a felük magától nem hozná szóba egy megözvegyült barátnőjénél. Így a gyásznak ez a része rejtve marad.
+
+          A gyászoló vágya sokféle lehet. Van, akinél hosszú időre eltűnik. Másnál hamar visszatér, olykor váratlan erővel, és bűntudatot kelt. A vágy az élő test jelzése, és megfér a hiány mellett.
+
+          Az érintés hiánya önmagában is megterhelő. Segíthet a barátok ölelése, a masszázs, egy háziállat közelsége, és az önkielégítés is, amely megnyugtat, és összeköt a saját testeddel.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "104, legalább 55 éves nő közül 72% mondta, hogy hiányozna neki a szex, ha a párja meghalna, és 67% szeretne erről beszélni (Radosh és Simkin, 2016)."
+      - cim: "Az újrakezdés lépései"
+        szoveg: |
+          Először tisztázd magadban, mit keresel most: testi közelséget, megerősítést vagy új kapcsolatot. Mindegyik rendben van, de a másiknak érdemes megmondanod, melyikről van szó.
+
+          Mondd el előre, hol tartasz. Elég ennyi: „Régen voltam bárkivel, lehet, hogy lassítanunk kell.” Az első alkalmakon előfordulhat sírás vagy hirtelen szomorúság. Ez a gyászhoz tartozik, és nem jelenti azt, hogy hibát követtél el.
+
+          Vedd elő a védekezést. Húsz év házasság után az óvszer és a szűrés idegennek tűnhet, pedig új partnerrel alap.
+
+          Számíts hullámokra. Évfordulók, ismerős helyek és illatok visszahozhatják a fájdalmat egy jó időszak közepén is.
+
+          A környezet véleménye gyakran megoszlik: van, aki szerint túl korán kezded, és van, aki szerint ideje volna már. Egyikük sem a te életedet éli.
+    tevhitek:
+      - tevhit: "Aki hamar új partnert talál, az nem szerette igazán az előzőt."
+        teny: "A gyász és az új kötődés megfér egymás mellett. A közelség iránti igény az élő ember igénye, és semmit nem mond a korábbi szeretetről."
+      - tevhit: "Szakítás után az alkalmi szex mindig árt."
+        teny: "A hatása attól függ, mit keresel benne. Van, akit visszavezet a testéhez, és van, akit kiüresít. Ezt utólag a saját érzéseidből tudod meg."
+    gyik:
+      - k: "Özvegyként bűntudatom van, mert vágyat érzek. Rendben van ez?"
+        v: "Igen. A vágy a tested életjele, és nem veszi el a helyet a gyásztól. Sokan élik át, kevesen beszélnek róla. Ha a bűntudat nem enyhül, gyászcsoport vagy pszichológus segíthet."
+      - k: "Mennyit várjak szakítás után?"
+        v: "Erre nincs szabály. Figyeld, mit érzel egy-egy együttlét után. Ha megkönnyebbülést, jó úton jársz. Ha ürességet vagy megbánást, adj még időt magadnak."
+      - k: "Húsz év házasság után félek az első alkalomtól valaki mással. Mit tegyek?"
+        v: "Ez természetes. Mondd el a másiknak, haladjatok lassan, és ne várd, hogy elsőre minden működjön. Az „Új partner: az első alkalmak” lecke részletesen végigveszi."
+    gyakorlat:
+      cim: "Mit keresek most"
+      tipus: reflexio
+      perc: 15
+      lepesek:
+        - "Írd le, mi hiányzik a legjobban: érintés, szex, beszélgetés, az, hogy valaki kívánjon, biztonság."
+        - "Mindegyik mellé írd oda, honnan kaphatnád meg most: baráttól, masszázstól, magadtól, új ismerőstől."
+        - "Írd le, mitől tartasz egy új együttléttel kapcsolatban."
+        - "Fogalmazz meg egy mondatot, amelyet egy új partnernek mondanál a helyzetedről."
+    kviz:
+      - k: "Mit jelent a szexuális gyász?"
+        v: ["A partner halálával elveszített testi közelség és szexuális kapcsolat gyászát", "A vágy végleges megszűnését", "A válás utáni megbánást"]
+        helyes: 0
+        m: "A gyásznak erről a részéről a környezet ritkán kérdez."
+      - k: "Hogyan változott a vigaszból vállalt szex gyakorisága a szakítás utáni hónapokban?"
+        v: ["Folyamatosan nőtt", "Nem változott", "Közvetlenül a szakítás után volt a leggyakoribb, aztán ritkult"]
+        helyes: 2
+        m: "A 170 egyetemistát követő naplós vizsgálat szerint."
+      - k: "Mikor jön el az újrakezdés ideje veszteség után?"
+        v: ["Egy év gyász után", "Nincs általános szabály, a saját tempód számít", "Amikor a család jóváhagyja"]
+        helyes: 1
+        m: "Azt figyeld, mit érzel utána."
+    szakember:
+      mikor:
+        - "A gyász vagy a szakítás után hónapokkal sem tudsz aludni, enni, dolgozni."
+        - "A veszteség óta olyan helyzetekbe sodródsz, amelyeket utólag megbánsz."
+        - "Úgy érzed, nincs értelme folytatni, vagy önsértő gondolataid vannak: hívd a 116 123-at."
+      kihez: "Gyászcsoport, pszichológus. Lelki elsősegély telefonszolgálat: 116 123."
+    fogalmak:
+      - ["Szexuális gyász", "A partner elvesztésével megszűnő testi közelség és szexuális kapcsolat gyásza."]
+      - ["El nem ismert gyász", "Olyan veszteség, amelyet a környezet nem vesz észre, vagy nem tart gyászra méltónak."]
+      - ["Vigaszszex", "Szakítás utáni együttlét, amelynek célja a fájdalom enyhítése vagy az önbecsülés helyreállítása."]
+    kapcsolodo: [L19, L37, L41, L47]
+    forrasok:
+      - "Barber LL, Cooper ML (2014). Rebound sex: sexual motives and behaviors following a relationship breakup. Archives of Sexual Behavior, 43(2), 251–265."
+      - "Radosh A, Simkin L (2016). Acknowledging sexual bereavement: a path out of disenfranchised grief. Reproductive Health Matters, 24(48), 25–33. | https://pubmed.ncbi.nlm.nih.gov/28024674/"
+      - "Doka KJ (szerk.) (2002). Disenfranchised Grief: New Directions, Challenges, and Strategies for Practice. Champaign: Research Press."

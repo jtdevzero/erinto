@@ -1,0 +1,225 @@
+# Ajánló: könyvek, videók, podcastok, weboldalak, alkalmazások, magyar segítő helyek.
+# url: csak olyan cím, amelyet az ellenőrzés napján láttunk. Ha nincs, a "kereses" mezőből keresőlink készül.
+# tema: a pillérek azonosítói. nyelv: hu | en. jelzok: rövid címkék.
+
+ellenorizve: "2026-12-26"
+
+tetelek:
+  # ---------------------------------------------------------------- könyvek
+  - {tipus: konyv, nyelv: en, tema: [vagy, test], cim: "Come as You Are", szerzo: "Emily Nagoski", ev: "2015, átdolgozva 2021",
+     url: "https://emilynagoski.com/books",
+     leiras: "A vágy és az izgalom tudománya közérthetően: gáz és fék, válaszvágy, a testi válasz és az élmény eltérése. A kurzus vágyról szóló leckéinek egyik fő forrása."}
+  - {tipus: konyv, nyelv: en, tema: [vagy, kommunikacio], cim: "Come Together", szerzo: "Emily Nagoski", ev: "2024",
+     url: "https://emilynagoski.com/books",
+     leiras: "Szex hosszú kapcsolatban: miért apad el, és mi tartja életben. A gyakoriság helyett azt kérdezi, szeretitek-e azt a szexet, amelyben részetek van."}
+  - {tipus: konyv, nyelv: en, tema: [vagy, melyebb], cim: "Mating in Captivity", szerzo: "Esther Perel", ev: "2006",
+     url: "https://www.estherperel.com/books",
+     leiras: "Miért nehéz ugyanazt az embert szeretni és kívánni. A biztonság és az újdonság feszültségéről szól, sok esettel."}
+  - {tipus: konyv, nyelv: hu, tema: [melyebb], cim: "The State of Affairs", szerzo: "Esther Perel", ev: "2017", jelzok: ["magyarul is megjelent"],
+     url: "https://www.estherperel.com/books",
+     leiras: "A hűtlenségről ítélkezés nélkül: miért történik, mit jelent, és hogyan lehet utána folytatni. Magyar címe: Affér – avagy gondoljuk újra a hűtlenséget."}
+  - {tipus: konyv, nyelv: en, tema: [test, technika], cim: "Becoming Cliterate", szerzo: "Laurie Mintz", ev: "2017",
+     url: "https://www.drlauriemintz.com",
+     leiras: "Az orgazmusrésről és arról, mit lehet tenni ellene. Anatómia, technika és kommunikáció, gyakorlatokkal, egy külön fejezettel férfiaknak."}
+  - {tipus: konyv, nyelv: en, tema: [vagy], cim: "Better Sex Through Mindfulness", szerzo: "Lori Brotto", ev: "2018",
+     kereses: "Lori Brotto Better Sex Through Mindfulness",
+     leiras: "Tudatos jelenlét a szexben, kutatásokkal alátámasztva. Annak való, akinek együttlét közben elkalandozik a figyelme, vagy alacsony a vágya."}
+  - {tipus: konyv, nyelv: en, tema: [test], cim: "The Science of Sex", szerzo: "Kate Moyle", ev: "2023",
+     url: "https://penguinrandomhouse.com/books/729773/the-science-of-sex-by-kate-moyle",
+     leiras: "Kérdés–válasz formában megy végig a leggyakoribb kérdéseken, egy szexuálterapeuta tollából. Jó kezdőkönyv, lapozgatni is lehet."}
+  - {tipus: konyv, nyelv: en, tema: [technika], cim: "She Comes First", szerzo: "Ian Kerner", ev: "2004",
+     kereses: "Ian Kerner She Comes First",
+     leiras: "Részletes gyakorlati útmutató az orális szexhez egy szexuálterapeutától. Az orális szexről szóló lecke kiegészítése."}
+  - {tipus: konyv, nyelv: en, tema: [vagy, kommunikacio], cim: "Magnificent Sex", szerzo: "Peggy Kleinplatz, A. Dana Ménard", ev: "2020",
+     kereses: "Kleinplatz Ménard Magnificent Sex",
+     leiras: "Interjúk olyan emberekkel, akik kiemelkedően jónak tartják a szexuális életüket. A közös pont a jelenlét, a bizalom és a kommunikáció, a technika alig számít."}
+  - {tipus: konyv, nyelv: en, tema: [vagy], cim: "Tell Me What You Want", szerzo: "Justin Lehmiller", ev: "2018",
+     url: "https://www.sexandpsychology.com",
+     leiras: "Több ezer amerikai fantáziáinak felmérése: mi a gyakori, mit jelent, és hogyan lehet megosztani. A link a szerző oldalára visz."}
+  - {tipus: konyv, nyelv: en, tema: [kommunikacio], cim: "The Art of Receiving and Giving: The Wheel of Consent", szerzo: "Betty Martin", ev: "2021",
+     url: "https://bettymartin.org/",
+     leiras: "Ki csinálja, és kinek a kedvéért: az érintés négy szerepe. Megtanít kérni, adni, kapni és nemet mondani."}
+  - {tipus: konyv, nyelv: en, tema: [melyebb], cim: "Hold Me Tight", szerzo: "Sue Johnson", ev: "2008",
+     url: "https://www.hachettebookgroup.com/titles/dr-sue-johnson-edd/hold-me-tight/9780316113007/",
+     leiras: "Az érzelmekre fókuszáló párterápia hét beszélgetése otthoni használatra. A közeledő–távolodó körből vezet ki."}
+  - {tipus: konyv, nyelv: en, tema: [kommunikacio], cim: "The Seven Principles for Making Marriage Work", szerzo: "John Gottman, Nan Silver", ev: "1999",
+     url: "https://www.gottman.com/product/the-seven-principles-for-making-marriage-work/",
+     leiras: "Évtizedes párkutatás gyakorlati összefoglalója: barátság, megbecsülés, a viták kezelése. Sok kitölthető gyakorlattal."}
+  - {tipus: konyv, nyelv: en, tema: [melyebb], cim: "Attached", szerzo: "Amir Levine, Rachel Heller", ev: "2010",
+     url: "https://www.penguinrandomhouse.com/books/303069/attached-by-amir-levine-md-and-rachel-sf-heller-ma/",
+     leiras: "A felnőtt kötődési stílusok közérthetően, önfelmérő kérdésekkel. Jó első olvasmány a kötődésről szóló leckéhez."}
+  - {tipus: konyv, nyelv: hu, tema: [melyebb], cim: "The Body Keeps the Score", szerzo: "Bessel van der Kolk", ev: "2014", jelzok: ["magyarul is megjelent"],
+     url: "https://www.besselvanderkolk.com/resources/the-body-keeps-the-score",
+     leiras: "Hogyan őrzi a test a traumát, és milyen kezelések segítenek. Magyarul az Ursus Libris adta ki A test mindent számontart címmel."}
+  - {tipus: konyv, nyelv: en, tema: [melyebb], cim: "Healing Sex", szerzo: "Staci Haines", ev: "2007",
+     kereses: "Staci Haines Healing Sex",
+     leiras: "Testközpontú útmutató azoknak, akik szexuális trauma után szeretnék visszaépíteni a szexuális életüket. Lassan, a saját tempóban olvasható."}
+  - {tipus: konyv, nyelv: en, tema: [melyebb], cim: "Passionate Marriage", szerzo: "David Schnarch", ev: "1997",
+     kereses: "David Schnarch Passionate Marriage",
+     leiras: "A differenciáltság és a vágy kapcsolata hosszú házasságban. Sűrű szöveg, annak való, aki az önállóságról szóló lecke után mélyebbre menne."}
+  - {tipus: konyv, nyelv: en, tema: [vagy, kommunikacio], cim: "Rekindling Desire", szerzo: "Barry McCarthy, Emily McCarthy",
+     kereses: "Barry McCarthy Rekindling Desire",
+     leiras: "Lépésenkénti program olyan pároknak, akiknél a szex megritkult vagy megszűnt. A hangsúly a nyomás levételén és az érintés visszaépítésén van."}
+  - {tipus: konyv, nyelv: en, tema: [test, egeszseg], cim: "The New Male Sexuality", szerzo: "Bernie Zilbergeld", ev: "1999",
+     kereses: "Bernie Zilbergeld The New Male Sexuality",
+     leiras: "Klasszikus a férfi szexualitás tévhiteiről, a merevedésről, a magömlésről és a teljesítménykényszerről, gyakorlatokkal."}
+  - {tipus: konyv, nyelv: en, tema: [eletszakaszok], cim: "Naked at Our Age", szerzo: "Joan Price", ev: "2011",
+     kereses: "Joan Price Naked at Our Age",
+     leiras: "Szex ötven és hatvan felett: olvasói kérdések és szakértői válaszok testről, partnerkeresésről, betegségről."}
+  - {tipus: konyv, nyelv: en, tema: [sokfeleseg], cim: "The Ultimate Guide to Sex and Disability", szerzo: "Miriam Kaufman, Cory Silverberg, Fran Odette", ev: "2007",
+     kereses: "Ultimate Guide to Sex and Disability Kaufman Silverberg Odette",
+     leiras: "Gyakorlati tanácsok krónikus betegséggel, fájdalommal és fogyatékossággal élőknek: helyzetek, segédeszközök, kommunikáció."}
+  - {tipus: konyv, nyelv: en, tema: [sokfeleseg], cim: "Ace", szerzo: "Angela Chen", ev: "2020",
+     kereses: "Angela Chen Ace book asexuality",
+     leiras: "Az aszexualitásról személyes történeteken át. Arról is szól, mit tanulhat belőle az, aki nem aszexuális."}
+  - {tipus: konyv, nyelv: en, tema: [sokfeleseg, melyebb], cim: "Polysecure", szerzo: "Jessica Fern", ev: "2020",
+     kereses: "Jessica Fern Polysecure",
+     leiras: "Kötődés és biztonság nem-monogám kapcsolatokban. A kötődéselméletről szóló része monogám pároknak is hasznos."}
+  - {tipus: konyv, nyelv: en, tema: [sokfeleseg], cim: "The Ethical Slut", szerzo: "Dossie Easton, Janet Hardy", ev: "3. kiadás, 2017",
+     kereses: "Easton Hardy The Ethical Slut",
+     leiras: "A beleegyezésen alapuló nem-monogámia alapkönyve: megállapodások, féltékenység, kommunikáció."}
+  - {tipus: konyv, nyelv: en, tema: [technika], cim: "The Ultimate Guide to Anal Sex for Women", szerzo: "Tristan Taormino", ev: "2. kiadás, 2006",
+     kereses: "Tristan Taormino Ultimate Guide to Anal Sex for Women",
+     leiras: "Részletes, biztonságközpontú útmutató az anális játékhoz. Az anatómiáról és az előkészületről szóló része mindenkinek szól."}
+  - {tipus: konyv, nyelv: en, tema: [sokfeleseg], cim: "SM 101", szerzo: "Jay Wiseman", ev: "1996",
+     kereses: "Jay Wiseman SM 101",
+     leiras: "A BDSM biztonsági alapjai részletesen: egyeztetés, kötözés, kockázatok. A kinkről szóló lecke folytatása."}
+  - {tipus: konyv, nyelv: en, tema: [test], cim: "Bonk", szerzo: "Mary Roach", ev: "2008",
+     kereses: "Mary Roach Bonk",
+     leiras: "Szórakoztató riportkönyv a szexkutatás történetéről és furcsaságairól. Tudományt tanít, tanácsot nem ad."}
+  - {tipus: konyv, nyelv: hu, tema: [vagy], cim: "Szex – A psziché labirintusában", szerzo: "Hevesi Krisztina",
+     kereses: "Hevesi Krisztina Szex A psziché labirintusában",
+     leiras: "Magyar szexuálpszichológus könyve a szexualitás lélektanáról, hazai példákkal."}
+  - {tipus: konyv, nyelv: hu, tema: [test], cim: "Losing It", szerzo: "Sophia Smith-Galer", ev: "2022", jelzok: ["magyarul is megjelent"],
+     kereses: "Sophia Smith-Galer Losing It magyarul Open Kiadó",
+     leiras: "A szexről szóló tévhitekről és a hiányos felvilágosítás következményeiről. Magyar fordítása az Open Kiadónál jelent meg."}
+
+  # ---------------------------------------------------------------- videók
+  - {tipus: video, nyelv: en, tema: [test, melyebb], cim: "The truth about unwanted arousal", szerzo: "Emily Nagoski, TED",
+     url: "https://www.ted.com/talks/emily_nagoski_the_truth_about_unwanted_arousal",
+     leiras: "A testi válasz és az élmény két külön dolog: a nemi szervek reakciója nem jelent sem vágyat, sem beleegyezést."}
+  - {tipus: video, nyelv: en, tema: [vagy], cim: "How couples can sustain a strong sexual connection for a lifetime", szerzo: "Emily Nagoski, TED",
+     url: "https://www.ted.com/talks/emily_nagoski_how_couples_can_sustain_a_strong_sexual_connection_for_a_lifetime",
+     leiras: "Arról szól, mi különbözteti meg azokat a párokat, akiknél a szex évtizedek múlva is megvan."}
+  - {tipus: video, nyelv: en, tema: [vagy, test], cim: "The keys to a happier, healthier sex life", szerzo: "Emily Nagoski, TEDx",
+     url: "https://www.ted.com/talks/emily_nagoski_the_keys_to_a_happier_healthier_sex_life",
+     leiras: "Arról szól, hogy a vágyaid rendben vannak, és a szexkutatás segít letenni a bizonytalanságot. TEDx-előadás 2016-ból."}
+  - {tipus: video, nyelv: en, tema: [vagy, melyebb], cim: "The secret to desire in a long-term relationship", szerzo: "Esther Perel, TED",
+     url: "https://www.ted.com/talks/esther_perel_the_secret_to_desire_in_a_long_term_relationship",
+     leiras: "A biztonság és a meglepetés két ellentétes igény. Arról szól, hogyan fér meg a kettő egy kapcsolatban."}
+  - {tipus: video, nyelv: en, tema: [melyebb], cim: "Rethinking infidelity", szerzo: "Esther Perel, TED",
+     url: "https://www.ted.com/talks/esther_perel_rethinking_infidelity_a_talk_for_anyone_who_has_ever_loved",
+     leiras: "Miért fáj ennyire a megcsalás, és mit keres benne az, aki megcsal. A hűtlenségről szóló lecke mellé."}
+  - {tipus: video, nyelv: en, tema: [test, kommunikacio], cim: "What young women believe about their own sexual pleasure", szerzo: "Peggy Orenstein, TED",
+     url: "https://www.ted.com/talks/peggy_orenstein_what_young_women_believe_about_their_own_sexual_pleasure",
+     leiras: "Sok fiatal nő szabadon él szexuális életet, örömet mégis ritkán talál benne. Az előadás arról is szól, hogyan beszéljenek erről a szülők a lányaikkal."}
+  - {tipus: video, nyelv: en, tema: [test], cim: "TEDx-előadás az orgazmusrésről", szerzo: "Laurie Mintz",
+     url: "https://www.youtube.com/watch?v=TmOhyxzZ1gc",
+     leiras: "A Becoming Cliterate szerzője röviden összefoglalja, miért jutnak a nők ritkábban orgazmushoz, és mi segít."}
+  - {tipus: video, nyelv: en, tema: [kommunikacio, technika], cim: "A beleegyezés kereke: ingyenes videók", szerzo: "Betty Martin", jelzok: ["ingyenes"],
+     url: "https://bettymartin.org/videos/",
+     leiras: "Mintegy hét órányi oktatóvideó a beleegyezés kerekéről: adni, kapni, elvenni, megengedni, és a „szeretném” meg a „hajlandó vagyok” különbsége."}
+  - {tipus: video, nyelv: en, tema: [technika, test], cim: "OMGYES", szerzo: "kutatásra épülő oktatóoldal", jelzok: ["fizetős", "18+ oktatóvideók"],
+     url: "https://www.omgyes.com/",
+     leiras: "A női öröm technikái animációkkal és valódi nők bemutatóival, egyetemi kutatókkal közös felmérések alapján. Egyszeri díjért érhető el, előfizetés nincs."}
+  - {tipus: video, nyelv: en, tema: [test, egeszseg], cim: "Sexplanations", szerzo: "Lindsey Doe, YouTube", jelzok: ["ingyenes"],
+     kereses: "Sexplanations YouTube Lindsey Doe",
+     leiras: "Rövid, közérthető videók szinte minden témáról egy klinikai szexológustól. A csatorna 2013 és 2021 között készült, több száz epizóddal."}
+
+  # ---------------------------------------------------------------- podcastok
+  - {tipus: podcast, nyelv: en, tema: [melyebb, kommunikacio], cim: "Where Should We Begin?", szerzo: "Esther Perel",
+     url: "https://estherperel.com/podcast",
+     leiras: "Valódi párok névtelen terápiás ülései. Jó hallani, hogyan beszélnek mások arról, amiről nehéz."}
+  - {tipus: podcast, nyelv: en, tema: [vagy, test], cim: "Sex and Psychology Podcast", szerzo: "Justin Lehmiller",
+     url: "https://sexandpsychology.com/podcast",
+     leiras: "A Kinsey Intézet kutatója szexkutatókkal és terapeutákkal beszélget. Félórás epizódok, friss kutatásokról."}
+  - {tipus: podcast, nyelv: hu, tema: [kommunikacio, vagy], cim: "szexkultúra podcast", szerzo: "Szilágyi Szilárd, Lassányi Gábor",
+     url: "https://szexkultura.eu/",
+     leiras: "Magyar beszélgetések szexről és kultúráról. Az adások témái között a szerelem, a beleegyezés és a szexuális nevelés is szerepel."}
+  - {tipus: podcast, nyelv: hu, tema: [kommunikacio, melyebb], cim: "Bárcsak tudtam volna", szerzo: "Sereg Tímea, nlc.hu",
+     kereses: "Bárcsak tudtam volna podcast Sereg Tímea nlc",
+     leiras: "Magyar podcast a szexualitásról és a párkapcsolatról."}
+
+  # ---------------------------------------------------------------- weboldalak
+  - {tipus: web, nyelv: en, tema: [test, egeszseg, sokfeleseg], cim: "Scarleteen", jelzok: ["ingyenes"],
+     url: "https://www.scarleteen.com/",
+     leiras: "Befogadó, részletes felvilágosító oldal fiataloknak. Felnőttként is jól használható, ha egy alapkérdésnek néznél utána."}
+  - {tipus: web, nyelv: en, tema: [vagy, test], cim: "Sex and Psychology", szerzo: "Justin Lehmiller", jelzok: ["ingyenes"],
+     url: "https://www.sexandpsychology.com",
+     leiras: "Blog friss szexkutatásokról, közérthetően, forrásokkal."}
+  - {tipus: web, nyelv: en, tema: [test], cim: "Kinsey Institute", jelzok: ["ingyenes"],
+     url: "https://kinseyinstitute.org/",
+     leiras: "Az Indianai Egyetem szexkutató intézete. Kutatási hírek, nyilvános előadások és a gyűjtemény katalógusa."}
+  - {tipus: web, nyelv: en, tema: [vagy, technika], cim: "Érzéki fókusz: útmutató", szerzo: "Cornell Health", jelzok: ["ingyenes", "PDF"],
+     url: "https://health.cornell.edu/sites/health/files/pdf-library/sensate-focus.pdf",
+     leiras: "Öt lépésben vezet végig a szexuálterápia alapgyakorlatán, a nemi szerveket kihagyó érintéstől az együttlétig. Az Érzéki fókusz eszköz mellé."}
+  - {tipus: web, nyelv: en, tema: [vagy, test], cim: "Az érzékiség erősítése", szerzo: "Cornell Health", jelzok: ["ingyenes", "PDF"],
+     url: "https://health.cornell.edu/sites/health/files/pdf-library/sensuality-boosters.pdf",
+     leiras: "Rövid tanácsok az érzéki élmény akadályaihoz: a test elfogadása, a jelenlét, és az, hogy az orgazmus ne legyen cél."}
+  - {tipus: web, nyelv: en, tema: [vagy], cim: "Mi az érzéki fókusz, és hogyan működik?", szerzo: "Észak-amerikai Szexuális Medicina Társaság", jelzok: ["ingyenes"],
+     url: "https://www.smsna.org/patients/did-you-know/what-is-sensate-focus-and-how-does-it-work",
+     leiras: "Betegeknek szóló magyarázat egy szakmai társaság oldalán."}
+  - {tipus: web, nyelv: en, tema: [kommunikacio, technika], cim: "A háromperces játék", szerzo: "Betty Martin",
+     kereses: "Betty Martin how to play the 3 minute game",
+     leiras: "Két kérdés, három-három perc. Megtanít kérni, adni és nemet mondani. A Praktikák között is megtalálod."}
+  - {tipus: web, nyelv: en, tema: [technika, test], cim: "Négy technika, amely élvezetesebbé teszi a behatolást", szerzo: "kutatási közlemény", jelzok: ["ingyenes"],
+     url: "https://www.eurekalert.org/news-releases/592205",
+     leiras: "A 3017 nő válaszain alapuló amerikai felmérés összefoglalója: döntés, ringatás, sekély behatolás, párosítás."}
+  - {tipus: web, nyelv: en, tema: [test], cim: "Beszélnünk kell az orgazmusrésről", szerzo: "TED Ideas", jelzok: ["ingyenes"],
+     url: "https://www.ted.com/ideas/we-need-to-talk-about-the-orgasm-gap-and-how-to-fix-it/",
+     leiras: "Cikk arról, miért számolnak be a heteroszexuális nők kevesebb kielégülésről, és mi segíthet ezen: felvilágosítás, a pornó kritikus szemlélete, önbecsülés."}
+  - {tipus: web, nyelv: en, tema: [vagy], cim: "A tartós szexuális kapcsolat titkai", szerzo: "TED Ideas", jelzok: ["ingyenes"],
+     url: "https://www.ted.com/ideas/the-secrets-to-sustaining-a-strong-sexual-connection-over-the-long-haul/",
+     leiras: "Emily Nagoski előadásának írott összefoglalója: barátság, bizalom, és az, hogy a szexnek helyet csináltok."}
+  - {tipus: web, nyelv: en, tema: [test], cim: "The Vulva Gallery", jelzok: ["rajzok"],
+     url: "https://www.thevulvagallery.com",
+     leiras: "Rajzolt vulvák és a hozzájuk tartozó személyes történetek. Megmutatja, mennyire sokféle az, ami egészséges."}
+  - {tipus: web, nyelv: en, tema: [egeszseg, technika], cim: "Fertőzések kockázata orális szexnél", szerzo: "CDC", jelzok: ["ingyenes"],
+     url: "https://www.cdc.gov/sti/about/about-sti-risk-and-oral-sex.html",
+     leiras: "Az amerikai járványügyi központ összefoglalója arról, mi terjed orálisan, és hogyan lehet védekezni."}
+  - {tipus: web, nyelv: en, tema: [egeszseg], cim: "HIV-tesztek és ablakperiódusok", szerzo: "CDC", jelzok: ["ingyenes"],
+     url: "https://www.cdc.gov/hivpartners/php/hiv-testing/",
+     leiras: "Melyik teszt mennyi idővel a kockázatos helyzet után megbízható. A Szűrési kalkulátor ezekre az adatokra épül."}
+  - {tipus: web, nyelv: en, tema: [egeszseg], cim: "European Test Finder", jelzok: ["ingyenes"],
+     url: "https://www.testfinder.info/",
+     leiras: "Európai kereső HIV-, hepatitis- és nemibeteg-szűrőhelyekhez 46 országban, köztük Magyarországon."}
+  - {tipus: web, nyelv: en, tema: [kommunikacio], cim: "School of Consent",
+     url: "https://www.schoolofconsent.org/",
+     leiras: "A beleegyezés kerekére épülő képzések oldala."}
+
+  # ---------------------------------------------------------------- alkalmazások
+  - {tipus: app, nyelv: en, tema: [vagy, kommunikacio], cim: "Blueheart", jelzok: ["ingyenesen kipróbálható"],
+     url: "https://www.blueheart.io/",
+     leiras: "Pároknak szóló alkalmazás hanggal és szöveggel vezetett gyakorlatokkal, köztük az érzéki fókusszal. Akkor hasznos, ha a vágykülönbség vagy az alacsony vágy a gond."}
+  - {tipus: app, nyelv: en, tema: [kommunikacio], cim: "Paired", jelzok: ["ingyenesen kipróbálható"],
+     url: "https://www.paired.com/",
+     leiras: "Napi kérdések, kvízek és rövid játékok pároknak. A hangsúly a beszélgetésen van, a szexualitás az egyik téma."}
+
+  # ---------------------------------------------------------------- magyar segítő helyek
+  - {tipus: hely, nyelv: hu, tema: [sokfeleseg, egeszseg], cim: "Háttér Társaság", jelzok: ["ingyenes"],
+     url: "https://hatter.hu/",
+     leiras: "LMBTQ embereknek és hozzátartozóiknak: lelkisegély-szolgálat, személyes segítő beszélgetés, ingyenes jogsegély, HIV-vonal. A lelkisegély-szolgálat száma a Segítség oldalon van."}
+  - {tipus: hely, nyelv: hu, tema: [egeszseg], cim: "Háttér Társaság: HIV és szűrés", jelzok: ["ingyenes"],
+     url: "https://hatter.hu/hiv",
+     leiras: "Személyes és online tanácsadás, HIV-információs vonal, ingyenes és névtelen gyorsteszt HIV-re, szifiliszre és hepatitis C-re, sorstárscsoportok."}
+  - {tipus: hely, nyelv: hu, tema: [melyebb, kommunikacio], cim: "NANE Egyesület", jelzok: ["ingyenes"],
+     url: "https://nane.hu/",
+     leiras: "Bántalmazott nőknek és gyerekeknek. A segélyvonal ingyenes és névtelen. Az ügyelet ideje naponként más, az egyesület oldalán megtalálod."}
+  - {tipus: hely, nyelv: hu, tema: [egeszseg], cim: "Egészségvonal", jelzok: ["ingyenes"],
+     url: "https://egeszsegvonal.gov.hu/",
+     leiras: "Állami egészségügyi tájékoztató oldal betegségek és gyógyszerek ábécéjével, telefonos tanácsadó vonallal. A férfi szexuális zavarokról külön összefoglalója van."}
+  - {tipus: hely, nyelv: hu, tema: [egeszseg], cim: "Anonim AIDS Tanácsadó Szolgálat", jelzok: ["ingyenes"],
+     kereses: "Anonim AIDS Tanácsadó Szolgálat Budapest szűrés nyitvatartás",
+     leiras: "Budapesti szolgálat ingyenes, névtelen HIV-szűréssel és tanácsadással. A nyitvatartást indulás előtt ellenőrizd."}
+  - {tipus: hely, nyelv: hu, tema: [egeszseg], cim: "Anonim HIV-szűrés a kormányhivataloknál", jelzok: ["ingyenes"],
+     kereses: "anonim HIV szűrés tanácsadás kormányhivatal népegészségügyi főosztály",
+     leiras: "A vármegyei kormányhivatalok népegészségügyi szűrőhelyein beutaló nélkül, térítésmentesen lehet névtelenül szűrésre menni. A keresőben a saját vármegyédet is add meg."}
+  - {tipus: hely, nyelv: hu, tema: [vagy, melyebb], cim: "Magyar Szexuálpszichológusok Egyesülete",
+     kereses: "Magyar Szexuálpszichológusok Egyesülete",
+     leiras: "Szakmai egyesület. Jó kiindulópont, ha képzett szexuálpszichológust keresel."}
+  - {tipus: hely, nyelv: hu, tema: [melyebb, egeszseg], cim: "Hogyan keressünk szakembert", szerzo: "Semmelweis Egyetem", jelzok: ["ingyenes", "PDF"],
+     url: "https://semmelweis.hu/klinikai-pszichologia/files/2020/02/Hogyan-keress%C3%BCnk-szakembert.pdf",
+     leiras: "Eligazító arról, miben különbözik a klinikai szakpszichológus, a pszichoterapeuta, a tanácsadó szakpszichológus és a többi lelki segítő szakember képzettsége és hatásköre."}
+  - {tipus: hely, nyelv: hu, tema: [test, egeszseg], cim: "Intim torna és medencefenék-gyógytorna",
+     kereses: "medencefenék gyógytornász intim torna",
+     leiras: "A medencefenék erősítését és lazítását gyógytornász tanítja meg a legbiztosabban, nőknek és férfiaknak is. A Medencefenék-edző eszköz az otthoni gyakorláshoz ad ütemet."}

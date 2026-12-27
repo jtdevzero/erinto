@@ -1,0 +1,533 @@
+piller:
+  id: technika
+  cim: "Érintés és technika"
+  leiras: "Hogyan érints, mit kezdj a kezeddel és a száddal, mi a pozíciók logikája, hogyan biztonságos az anális szex, és mire jók az eszközök."
+  felulvizsgalva: "2026-12-25"
+
+leckek:
+  - id: L25
+    slug: erintes-es-masszazs
+    cim: "Érintés és masszázs: nyomás, tempó, ritmus"
+    osszefoglalo: "A kellemes érintésnek saját idegrostjai vannak a bőrben. A nyomás, a tempó és a ritmus tudatos változtatása többet ér bármilyen bonyolult fogásnál."
+    kulcspontok:
+      - "A lassú, könnyű simítás (másodpercenként 1–10 cm) aktiválja legerősebben a bőr örömre hangolt idegrostjait."
+      - "Az erogén zónák átlagos sorrendje nőknél és férfiaknál hasonló, egyénenként viszont nagyon eltér."
+      - "Négy dolgot változtathatsz: a nyomást, a tempót, a ritmust és azt, hogy mivel érintesz."
+      - "Az érintés a távolabbi testtájakon kezdődik, és fokozatosan halad a legérzékenyebb területek felé."
+    szakaszok:
+      - cim: "A kellemes érintés idegei"
+        szoveg: |
+          A bőrben kétféle tapintórendszer működik. Az egyik gyors, és arról tájékoztat, mihez értél hozzá, hol és milyen erősen. A másik lassú, és az érintés érzelmi értékét közvetíti. Ennek a rostjai a szőrös bőrben futnak, és svéd kutatók mérései szerint a másodpercenként 1–10 centiméteres, könnyű simításra reagálnak a legerősebben. A résztvevők ugyanezt a sebességet ítélték a legkellemesebbnek.
+
+          Ebből két gyakorlati dolog következik. A legtöbb ember gyorsabban simít, mint ami a legjobban esik, tehát érdemes lassítani. A kéz hőmérséklete is számít, mert ezek a rostok a testmeleg érintésre reagálnak a legjobban. A hideg kéz ugyanazzal a mozdulattal kevesebbet ad.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A gyengéd érintést közvetítő idegrostok a másodpercenként 1–10 cm sebességű simításra reagáltak a legerősebben, és a résztvevők ezt találták a legkellemesebbnek (Löken és mtsai, 2009)."
+      - cim: "Erogén zónák: az átlag és a saját térkép"
+        szoveg: |
+          Egy közel 800 fős brit és afrikai felmérés a nemi szerveken kívül a szájat, a tarkót és a nyakat, a mellbimbót, a belső combot és a fület találta a leginkább erogénnek. A nők és a férfiak sorrendje meglepően hasonló volt, a lábfej pedig mindkét nemnél a lista végére került. Egy finn vizsgálat azt is megmutatta, hogy partnerrel töltött együttlét közben szinte az egész testfelület erogénné válhat.
+
+          Ezek átlagok. Van, akinek a háta, a fejbőre vagy a csuklója a legérzékenyebb, és van, akit a nyakán az érintés csak csiklandoz. A partnered térképét tőle tudhatod meg, és ő is úgy ismeri meg a sajátját, ha valaki végigjárja vele.
+      - cim: "Négy változó és egy sorrend"
+        szoveg: |
+          Nyomás: a tollkönnyűtől a mély, izomig ható nyomásig. Tempó: lassú vagy gyors. Ritmus: egyenletes vagy változó. Felület: ujjbegy, egész tenyér, köröm, alkar, ajak, haj. Ha egyszerre csak egyet változtatsz, a másik pontosan meg tudja mondani, mi esik jól.
+
+          A sorrend a szélektől halad a közép felé. Kezdd a háton, a vállon, a karon, a lábszáron, és hagyd, hogy a tested közelsége előbb érkezzen meg, mint a kezed a legérzékenyebb helyekre. A várakozás maga is izgalmat kelt: közelíts, távolodj, és csak utána érkezz meg.
+
+          Masszázshoz elég egy illatmentes növényi olaj és egy meleg szoba. Egy dologra figyelj: az olaj tönkreteszi a latex óvszert. Ha később óvszert használtok, a nemi szervek közelében válts vízbázisú vagy szilikonos síkosítóra.
+    tevhitek:
+      - tevhit: "Az erogén zónák mindenkinél ugyanott vannak."
+        teny: "Az átlagos sorrend hasonló, az egyéni eltérések viszont nagyok. Ami az egyik embernek a legjobb, az a másikat csiklandozza vagy zavarja."
+      - tevhit: "A jó érintés határozott és gyors."
+        teny: "A kellemes érintés idegrostjai a lassú, könnyű simításra reagálnak a legerősebben. A gyorsaság és az erő később, magasabb izgalmi szinten kap szerepet."
+    gyik:
+      - k: "Csiklandós vagyok, a könnyű érintést nem bírom. Mit tehetünk?"
+        v: "A csiklandozást a könnyű, kiszámíthatatlan érintés váltja ki. Kérj határozottabb nyomást, teljes tenyeret és lassú, egyenletes mozdulatot. Sokat segít, ha tudod, hova érkezik a kéz, és ha előbb ellazulsz."
+      - k: "Mennyi ideig tartson az előjáték?"
+        v: "Erre nincs szabály. A testi izgalom csúcsához mérések szerint nagyjából tíz perc kell, és sokaknak ennél több idő esik jól. Többre jutsz, ha az érintést az együttlét teljes értékű részének tekinted, amelynek nem kell sehova vezetnie."
+      - k: "Milyen olajat használjunk masszázshoz?"
+        v: "A bőrre megfelel egy illatmentes mandula-, jojoba- vagy kókuszolaj. Dióallergiánál a mandulaolajat kerüld. A vulvára és a hüvelybe ne kerüljön illatosított olaj, mert irritálhat, és olaj mellett latex óvszert ne használjatok."
+    gyakorlat:
+      cim: "Három sebesség"
+      tipus: paros
+      perc: 20
+      lepesek:
+        - "Az egyikőtök lehunyt szemmel pihen, a másik az alkarját simítja három sebességgel: nagyon lassan, közepesen, gyorsan."
+        - "Aki kapja, mindegyiket pontozza egytől tízig. Ismételjétek meg könnyű, majd határozott nyomással."
+        - "Járjatok végig így öt testtájat: hát, tarkó, fejbőr, belső comb, talp."
+        - "Cseréljetek. A végén mindketten mondjátok el, mi lepett meg."
+    kviz:
+      - k: "Milyen simításra reagálnak legerősebben a gyengéd érintés idegrostjai?"
+        v: ["Gyors, erős dörzsölésre", "Lassú, könnyű simításra, másodpercenként 1–10 cm sebességgel", "Egy ponton tartott erős nyomásra"]
+        helyes: 1
+        m: "Ezt a sebességet a résztvevők is a legkellemesebbnek ítélték."
+      - k: "Miért ne használj olajat latex óvszer mellett?"
+        v: ["Mert az olaj meggyengíti a latexet", "Mert az olaj csökkenti az érzékenységet", "Mert az olaj mindenkinél allergiát okoz"]
+        helyes: 0
+        m: "Az olaj percek alatt károsítja a latexet. Óvszerhez vízbázisú vagy szilikonos síkosító való."
+      - k: "Hol érdemes kezdeni az érintést?"
+        v: ["Rögtön a legérzékenyebb területeken", "Mindig a lábfejnél", "A távolabbi testtájakon, onnan haladva a közép felé"]
+        helyes: 2
+        m: "A fokozatos közelítés várakozást kelt, és időt ad az izgalomnak."
+    szakember:
+      mikor:
+        - "Az érintés rendszeresen fájdalmat vagy égő érzést okoz ott, ahol nincs sérülés."
+        - "Egy testtájon zsibbadást vagy érzéskiesést tapasztalsz."
+        - "Az érintés szorongást, undort vagy rossz emlékeket hív elő."
+      kihez: "Fájdalomnál és zsibbadásnál háziorvos vagy neurológus. Ha az érintés lelki okból nehéz, pszichológus vagy szexuálpszichológus."
+    fogalmak:
+      - ["Gyengéd érintés idegrostjai", "Lassú vezetésű idegrostok a szőrös bőrben, amelyek a simítás kellemességét közvetítik. Szaknyelven C-taktilis rostok."]
+      - ["Erogén zóna", "Olyan testtáj, amelynek érintése szexuális izgalmat kelt. Helye és érzékenysége egyénenként eltér."]
+      - ["Érzéki masszázs", "Lassú, cél nélküli érintés, amely a figyelmet az érzetekre irányítja."]
+    kapcsolodo: [L03, L11, L26]
+    forrasok:
+      - "Löken LS, Wessberg J, Morrison I, McGlone F, Olausson H (2009). Coding of pleasant touch by unmyelinated afferents in humans. Nature Neuroscience, 12(5), 547–548."
+      - "Turnbull OH, Lovett VE, Chaldecott J, Lucas MD (2014). Reports of intimate touch: erogenous zones and somatosensory cortical organization. Cortex, 53, 146–154."
+      - "Nummenmaa L, Suvilehto JT, Glerean E, Santtila P, Hietanen JK (2016). Topography of human erogenous zones. Archives of Sexual Behavior, 45(5), 1207–1216."
+      - "Weiner L, Avery-Clark C (2017). Sensate Focus in Sex Therapy: The Illustrated Manual. New York: Routledge."
+
+  - id: L26
+    slug: kezzel
+    cim: "Kézzel: vulva és pénisz"
+    osszefoglalo: "A kéz a legpontosabb eszközöd, mert azonnal alkalmazkodni tud. A legtöbb embernek egy szűk, jól leírható érintésfajta esik a legjobban, és azt tőle lehet megtanulni."
+    kulcspontok:
+      - "A nők kétharmada a csikló közvetlen érintését szereti, sokan viszont a körülötte lévő bőrön keresztül."
+      - "A többség a könnyű vagy közepes nyomást kedveli, erőset nagyjából minden tizedik nő."
+      - "Ha valami működik, tartsd a ritmust: az orgazmus közelében a változtatás megtöri a felépülő izgalmat."
+      - "A síkosító a kézzel adott örömnél is alapfelszerelés."
+    szakaszok:
+      - cim: "Vulva: kívülről befelé, közvetve közvetlenül"
+        szoveg: |
+          Egy 1055 fős amerikai reprezentatív felmérés részletesen rákérdezett, ki milyen érintést szeret. A nők 66,6%-a a csikló közvetlen érintését kedvelte, 45%-uk a csikló körüli bőr érintését, több válasz is adható volt. A legnépszerűbb mozdulat a fel-le irányú volt (63,7%), ezt követte a körkörös (51,6%) és az oldalirányú (30,6%). A többség könnyű vagy közepes nyomást szeretett, erőset 11%. A válaszadók 41%-a egyetlen, jól körülírt érintésfajtát jelölt meg kedvencként.
+
+          A gyakorlatban kezdd az egész vulvával, a nagyajkakkal és a csikló környékével. A csikló makkja sokaknak eleinte túl érzékeny, ezért a fitymán keresztül vagy oldalról érdemes közelíteni. Nedvesíts: saját nedvesség, nyál vagy síkosító nélkül a száraz ujj dörzsöl.
+
+          Ha a partnered légzése gyorsul, a csípője a kezed felé mozdul, és hangot ad, jó úton jársz. Ilyenkor ne gyorsíts, ne erősíts és ne válts mozdulatot, hacsak ő nem kéri. Orgazmus után a csikló általában nagyon érzékeny, a közvetlen érintést ekkor hagyd abba.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A nők 63,7%-a a fel-le, 51,6%-a a körkörös, 30,6%-a az oldalirányú mozdulatot szerette. A többség könnyű vagy közepes nyomást kedvelt, erőset 11% (Herbenick és mtsai, 2018)."
+      - cim: "Pénisz: szorítás, ritmus, érzékeny pontok"
+        szoveg: |
+          A legérzékenyebb területek a makk pereme és az alsó oldalán a fék, vagyis az a kis redő, ahol a fityma a makkhoz kapcsolódik. Fitymával a kéz a bőrt mozgatja a makk fölött, így külön síkosító sokszor nem is kell. Ha a makk szabadon van, a száraz tenyér kellemetlen, ilyenkor használj síkosítót.
+
+          A változók ugyanazok, mint mindenütt: a szorítás ereje, a mozdulat hossza, a tempó, és az, hogy a kéz a teljes hosszon jár-e, vagy a makk környékén marad. A legtöbb férfi az orgazmus felé egyenletes, fokozatosan gyorsuló ritmust szeret, és azt, ha a kéz a magömlés alatt nem áll meg hirtelen. Utána a makk túlérzékeny, ekkor lazíts a fogáson.
+
+          A herék a gyengéd tartást szeretik, a szorítás fáj. A herezacskó és a végbélnyílás közötti terület, a gát, enyhe nyomásra sok férfinak kellemes.
+
+          A tanulás leggyorsabb útja, ha megkéred, mutassa meg, hogyan csinálja ő. A legtöbb férfi évek alatt alakította ki a saját módszerét, és néhány perc alatt meg tudja mutatni.
+      - cim: "Belső érintés és közös szabályok"
+        szoveg: |
+          A hüvelyben az elülső fal, a bemenettől 3–5 centiméterre, sokaknak érzékeny terület. Ide behajlított ujjal, hívogató mozdulattal lehet nyomást adni, és a legtöbben a csikló egyidejű érintésével együtt élvezik. A hüvely belső része a nyomásra és a teltségre érzékeny, a finom tapintásra kevésbé.
+
+          Néhány szabály mindkét esetben érvényes. Vágd rövidre és reszeld simára a körmöd. Moss kezet előtte. Ha a végbél környékét érintetted, ugyanazzal a kézzel ne nyúlj a hüvelyhez, mert a bélbaktériumok fertőzést okozhatnak. Ha elfárad a kezed, válts kezet vagy testhelyzetet, a tempón ne változtass.
+    tevhitek:
+      - tevhit: "A csiklót erősen és közvetlenül kell dörzsölni."
+        teny: "A nők többsége a könnyű vagy közepes nyomást szereti, és sokan a közvetett érintést. Az erős, közvetlen dörzsölés sokaknak fáj."
+      - tevhit: "A férfiaknak mindegy, hogyan fogod, úgyis jó."
+        teny: "A túl laza, a túl száraz és a túl erős fogás egyaránt gyakori panasz. A férfiak preferenciái ugyanolyan egyéniek, csak ritkábban kérdezik meg őket."
+    gyik:
+      - k: "Honnan tudom, hogy a partnerem közel jár az orgazmushoz?"
+        v: "A légzés felgyorsul vagy elakad, az izmok megfeszülnek, a csípő ritmikusan mozog, a hangok megváltoznak. Ilyenkor a legjobb, amit tehetsz, hogy pontosan ugyanazt folytatod."
+      - k: "A partnerem azt mondja, túl érzékeny a csiklója. Mit tegyek?"
+        v: "Érints nagyobb felülettel és közvetve: a fitymán vagy a nagyajkakon keresztül, lapos ujjakkal vagy a tenyered élével. Tarts szüneteket, és használj több síkosítót."
+      - k: "Kínos megkérni, hogy mutassa meg, hogyan csinálja. Van más út?"
+        v: "Tedd a kezed az övére, és kövesd a mozdulatát, vagy ő vezesse a te kezedet. Segítenek a választós kérdések is: lassabban vagy gyorsabban, erősebben vagy gyengébben."
+    gyakorlat:
+      cim: "Mutasd meg"
+      tipus: paros
+      perc: 20
+      lepesek:
+        - "Beszéljétek meg, hogy ez tanulás, és ma senkinek nem kell eljutnia az orgazmusig."
+        - "Az egyikőtök öt percig megmutatja a saját testén, hogyan szereti. A másik figyel, és megnevez három dolgot, amit észrevett."
+        - "Ezután a figyelő fél próbálja ugyanazt, a másik keze vezeti az övét."
+        - "Cseréljetek, vagy folytassátok egy másik napon."
+    kviz:
+      - k: "Milyen nyomást szeret a legtöbb nő a vulván a reprezentatív felmérés szerint?"
+        v: ["Könnyűt vagy közepeset", "Erőset", "Minél erősebbet, annál jobb"]
+        helyes: 0
+        m: "Erős nyomást a válaszadók 11%-a jelölt meg."
+      - k: "Mit tegyél, ha a partnered láthatóan közel jár az orgazmushoz?"
+        v: ["Gyorsíts és erősíts", "Válts mozdulatot a változatosság kedvéért", "Tartsd pontosan ugyanazt a ritmust és nyomást"]
+        helyes: 2
+        m: "A változtatás megtöri a felépülő izgalmat."
+      - k: "Mi a teendő, ha a makk szabadon van, és száraz a kezed?"
+        v: ["Erősebben kell fogni", "Síkosítót kell használni", "Gyorsabb tempó kell"]
+        helyes: 1
+        m: "A száraz tenyér dörzsöl. Fitymával a bőr mozog a makkon, anélkül síkosító kell."
+    szakember:
+      mikor:
+        - "A vulva vagy a hüvelybemenet érintése égő, szúró fájdalmat okoz."
+        - "A fityma nem húzható hátra, vagy hátrahúzva fáj és bereped."
+        - "A fék együttlét közben beszakad vagy vérzik."
+      kihez: "Nőgyógyász, illetve urológus."
+    fogalmak:
+      - ["Csiklófityma", "A csikló makkját fedő bőrredő. Sokan ezen keresztül szeretik az érintést."]
+      - ["Fék", "Bőrredő a pénisz alsó oldalán, ahol a fityma a makkhoz kapcsolódik. Az egyik legérzékenyebb pont."]
+      - ["Gát", "A nemi szervek és a végbélnyílás közötti terület."]
+    kapcsolodo: [L01, L02, L17]
+    forrasok:
+      - "Herbenick D, Fu TC, Arter J, Sanders SA, Dodge B (2018). Women's experiences with genital touching, sexual pleasure, and orgasm: results from a U.S. probability sample of women ages 18 to 94. Journal of Sex & Marital Therapy, 44(2), 201–212."
+      - "Joannides P (2017). Guide to Getting It On. 9. kiadás. Waldport: Goofy Foot Press."
+      - "Mintz LB (2017). Becoming Cliterate: Why Orgasm Equality Matters – And How to Get It. New York: HarperOne."
+
+  - id: L27
+    slug: oralis-szex
+    cim: "Orális szex"
+    osszefoglalo: "Az orális szex sok nőnek a legbiztosabb út az orgazmushoz, és a férfiak többsége is az együttlét kiemelt részének tartja. Akkor jó, ha mindkét fél szívesen csinálja, és tudja, mire figyeljen."
+    kulcspontok:
+      - "Egy ausztrál országos felmérésben a nők annál gyakrabban jutottak el orgazmusig, minél többféle dolog történt, főleg ha orális szex is volt."
+      - "A vulvánál a lapos, puha nyelv és az egyenletes ritmus a kiindulópont."
+      - "A pénisznél a kéz és a száj együtt dolgozik, a kéz szabályozza a mélységet."
+      - "Az orális szex is terjeszt fertőzéseket, az óvszer és a védőkendő itt is véd."
+    szakaszok:
+      - cim: "Miért számít, és mikor jó"
+        szoveg: |
+          Az ausztrál egészség- és kapcsolatvizsgálatban több ezer embert kérdeztek a legutóbbi együttlétükről. A férfiak 95%-a, a nők 69%-a jutott el orgazmusig. A nőknél az esély annál nagyobb volt, minél többféle dolog történt, és a legtöbbet az számított, ha kaptak orális szexet. Olyan együttlét, amelyben behatolás, kézi ingerlés és orális szex is volt, az alkalmak 32%-ában fordult elő.
+
+          Az orális szex akkor jó, ha mindketten akarják. Adni senkinek nem kötelező, és annak sem kell élveznie, aki kapja. A tisztaság kérdése egyszerű: egy zuhany vagy a szokásos mosakodás elég. Az egészséges nemi szervnek van saját szaga és íze. A kifejezetten erős, szokatlan szag fertőzést jelezhet.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A legutóbbi együttléten a férfiak 95%-a, a nők 69%-a jutott el orgazmusig. A nők esélye a többféle gyakorlattal, legfőképp az orális szexszel nőtt (Richters és mtsai, 2006)."
+      - cim: "Vulva"
+        szoveg: |
+          Kezdd távolabb: belső comb, szeméremdomb, nagyajkak. Az első érintés lapos, puha nyelvvel, könnyű nyomással, lassan történjen. Innen haladj a csikló felé, eleinte a fitymán keresztül vagy mellette.
+
+          Amikor megtaláltad, ami jó, tartsd. Az egyenletes ritmus és nyomás építi fel az orgazmust. A fejedet ne mozgasd ide-oda, hagyd, hogy a partnered csípője keresse meg a neki jó szöget. A kezed közben szabad: tarthatod a csípőjét, érintheted a mellét, vagy egy-két ujjal belülről adhatsz nyomást az elülső hüvelyfalra.
+
+          A saját kényelmed is számít, mert ez percekig tart. Egy párna a partnered csípője alatt megemeli a medencéjét, és kíméli a nyakadat. Lélegezz az orrodon át.
+
+          Egy dolgot soha ne tegyél: ne fújj levegőt a hüvelybe. Ritkán előfordult, hogy a levegő a véráramba került, és ez terhesség alatt különösen veszélyes.
+      - cim: "Pénisz, és a fertőzések"
+        szoveg: |
+          A száj a pénisz felső részével foglalkozik, a kéz a tövével. A kéz így meghatározza, milyen mélyre kerül a pénisz, ami megelőzi az öklendezést, és a kettő együtt nagyobb felületet ad. Az ajkak takarják a fogakat. A nyelv a makk alsó oldalán, a féknél és a makk peremén a leghatásosabb. A mélység nem cél, a legtöbb érzékeny pont a makkon van.
+
+          A magömlésről érdemes előre megegyezni. Aki ad, eldöntheti, hol szeretné, aki kap, szóljon előtte. Ez ízlés dolga, egyik válasz sem jobb a másiknál.
+
+          Az amerikai járványügyi központ szerint a gonorrhoea, a klamídia, a szifilisz, a herpesz és a HPV orális szexszel is terjed, a torokban többnyire tünet nélkül. A HIV átadásának kockázata orális szexnél nagyon kicsi. Óvszer a péniszen és védőkendő a vulván csökkenti a kockázatot. Védőkendő egy felvágott óvszerből is készíthető. Ha valamelyikőtök száján vagy nemi szervén seb vagy hólyag van, várjatok, amíg begyógyul.
+    tevhitek:
+      - tevhit: "Az orális szex csak bemelegítés a rendes szex előtt."
+        teny: "Sok nőnek ez a legmegbízhatóbb út az orgazmushoz. Az együttlét teljes értékű része lehet, akár a fő része is."
+      - tevhit: "Orális szexnél nem lehet semmit elkapni."
+        teny: "A gonorrhoea, a klamídia, a szifilisz, a herpesz és a HPV így is terjed. A torokfertőzés többnyire tünetmentes, ezért szűrésnél külön kell kérni a torokmintát."
+    gyik:
+      - k: "Zavar a saját szagom vagy ízem, ezért nem tudok ellazulni. Mit tehetek?"
+        v: "Az egészséges nemi szerv szaga és íze természetes, és a legtöbb partnert nem zavarja. Egy közös zuhany előtte megnyugtat. Ha a szag hirtelen megváltozott, erős vagy halszerű, azt érdemes megnézetni."
+      - k: "Nem szeretek orális szexet adni. Kötelező?"
+        v: "Nem. Érdemes viszont megnézni, pontosan mi zavar: az íz, a testhelyzet, a mélység, a nyomás alatt levés érzése vagy egy régi rossz élmény. Ezek egy részén lehet változtatni, és ami marad, azt a partnerednek el kell fogadnia."
+      - k: "Mit tegyek, ha könnyen öklendezem?"
+        v: "A kezeddel fogd a pénisz tövét, így te szabod meg a mélységet. Válassz olyan helyzetet, ahol te mozogsz, a partnered pedig nem. A makk környéke a legérzékenyebb, mélyre nem kell menni."
+    gyakorlat:
+      cim: "Négy szóval irányítva"
+      tipus: paros
+      perc: 15
+      lepesek:
+        - "Aki kap, négy utasítást használhat: lassabban, gyorsabban, gyengébben, erősebben. Ha valami jó, annyit mond: így."
+        - "Aki ad, azonnal követi az utasítást, és nem kérdez vissza."
+        - "Tíz perc után beszéljétek meg, melyik utasításra volt a legtöbbször szükség."
+        - "Egy másik alkalommal cseréljetek szerepet."
+    kviz:
+      - k: "Mi növelte leginkább a nők orgazmusának esélyét az ausztrál felmérésben?"
+        v: ["A hosszabb behatolás", "Ha az együttlétben orális szex is volt", "A gyakoribb pozícióváltás"]
+        helyes: 1
+        m: "A nők annál gyakrabban jutottak el orgazmusig, minél többféle dolog történt, főleg orális szexszel."
+      - k: "Mit nem szabad tenni orális szex közben?"
+        v: ["Levegőt fújni a hüvelybe", "Kezet is használni", "Szünetet tartani"]
+        helyes: 0
+        m: "A hüvelybe fújt levegő ritkán a véráramba kerülhet, ami terhesség alatt különösen veszélyes."
+      - k: "Mi véd a fertőzések ellen a vulva orális ingerlésekor?"
+        v: ["Az alapos fogmosás közvetlenül előtte", "Semmi, ilyenkor nincs kockázat", "A védőkendő, amely felvágott óvszerből is készíthető"]
+        helyes: 2
+        m: "A védőkendő elválasztja a szájat a nyálkahártyától."
+    szakember:
+      mikor:
+        - "Torokfájás, seb vagy lepedék a szájban védekezés nélküli orális szex után."
+        - "Seb, hólyag, szemölcs vagy szokatlan szagú váladék a nemi szerven."
+        - "Új partnerrel volt védekezés nélküli orális szex, és szűrésre mész: kérj torokmintát is."
+      kihez: "Bőr- és nemibeteg-gondozó."
+    fogalmak:
+      - ["Védőkendő", "Vékony latex- vagy poliuretánlap, amely orális szexnél a száj és a vulva vagy a végbélnyílás közé kerül."]
+      - ["Torokmintavétel", "Szűrővizsgálat, amely a garatban megtelepedő nemi fertőzéseket mutatja ki. Külön kérni kell."]
+    kapcsolodo: [L04, L19, L26]
+    forrasok:
+      - "Richters J, de Visser R, Rissel C, Smith A (2006). Sexual practices at last heterosexual encounter and occurrence of orgasm in a national survey. Journal of Sex Research, 43(3), 217–226."
+      - "Centers for Disease Control and Prevention. About STI risk and oral sex. | https://www.cdc.gov/sti/about/about-sti-risk-and-oral-sex.html"
+      - "Frederick DA, St. John HK, Garcia JR, Lloyd EA (2018). Differences in orgasm frequency among gay, lesbian, bisexual, and heterosexual men and women in a U.S. national sample. Archives of Sexual Behavior, 47(1), 273–288."
+      - "Hill BF, Jones JS (1993). Venous air embolism following orogenital sex during pregnancy. American Journal of Emergency Medicine, 11(2), 155–157."
+      - "Kerner I (2004). She Comes First: The Thinking Man's Guide to Pleasuring a Woman. New York: ReganBooks."
+
+  - id: L28
+    slug: poziciok
+    cim: "Pozíciók anatómiai logikája"
+    osszefoglalo: "A pozíciók három dologban különböznek: milyen szögben és milyen mélyen történik a behatolás, és kap-e közben ingert a csikló. Aki ezt a hármat érti, annak nem kell pozíciókat magolnia."
+    kulcspontok:
+      - "Három változó dönt: a szög, a mélység és a csikló ingerlése."
+      - "Egy 3017 nő válaszain alapuló amerikai felmérés négy bevált technikát nevezett meg: döntés, sekély behatolás, ringatás, párosítás."
+      - "A hüvely bemenethez közeli része a legérzékenyebb, a mély behatolás a méhszájnál fájhat."
+      - "Az a helyzet a legjobb, ahol az irányít, akinek a kényelme a kérdés."
+    szakaszok:
+      - cim: "Szög, mélység, csikló"
+        szoveg: |
+          A szög azt dönti el, a hüvely melyik fala kap nyomást. Az elülső fal mögött futnak a csikló belső részei, ezért sokaknak az a szög esik jól, amelyben a pénisz vagy az eszköz ezt a falat éri. A medence megemelése egy párnával, vagy a csípő előre-hátra billentése centiméterekkel változtatja meg az érintkezés helyét.
+
+          A mélység kétélű. A hüvely tapintásra legérzékenyebb része a bemenethez közeli harmad. A nagyon mély behatolás a méhszájat érheti, ami sokaknak tompa, kellemetlen fájdalom.
+
+          A csikló a legtöbb pozícióban magától nem kap elég ingert. Ezért számít, hogy a helyzet állandó érintkezést ad-e a másik szeméremcsontjával, vagy szabadon hagyja-e valamelyikőtök kezét.
+      - cim: "Négy technika, amelynek neve is van"
+        szoveg: |
+          Egy 3017 nő válaszain alapuló reprezentatív amerikai vizsgálat négy módszert azonosított, amelyekkel a nők élvezetesebbé teszik a behatolást.
+
+          Döntés: a medence forgatása, emelése vagy süllyesztése, hogy a pénisz vagy az eszköz máshol érjen. A nők 87,5%-a használja.
+
+          Sekély behatolás: az érintés a hüvelybemenetnél és közvetlenül mögötte történik. 83,8%.
+
+          Ringatás: a pénisz töve vagy az eszköz folyamatosan a csiklóhoz ér, mert bent marad, és a ki-be mozgás helyett a két test együtt ringatózik. 76,4%.
+
+          Párosítás: behatolás közben valamelyikőtök kézzel vagy vibrátorral ingerli a csiklót. 69,7%.
+
+          A ringatás rokona a szexuálterápiában régóta ismert illesztéses technika. A felül lévő férfi a szokásosnál feljebb csúszik, így a pénisz töve a csiklóra fekszik, és a lökések helyett a medencék együtt ringanak.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "A behatolást élvezetesebbé tevő technikák: döntés 87,5%, sekély behatolás 83,8%, ringatás 76,4%, párosítás 69,7% (Hensel és mtsai, 2021, 3017 amerikai nő)."
+      - cim: "Az alaphelyzetek előnyei"
+        szoveg: |
+          Szemben, a férfi felül: sok testfelület érintkezik, könnyű a szemkontaktus és a csók. Párnával a csípő alatt változik a szög, az illesztéses változatban a csikló is ingert kap.
+
+          A nő felül: ő szabja meg a mélységet, a szöget és a tempót, a ringatás itt a legkönnyebb, és mindkettőtök keze szabad. Jó választás, ha a behatolás néha fáj, vagy ha a férfi magömlése túl gyorsan közeleg, mert neki így kevesebb a mozgás.
+
+          Hátulról: mély behatolást és szabad kezet ad a csiklóhoz. Ha a mélység fáj, a nő hasra fekve, zárt lábbal sekélyebbé teheti.
+
+          Oldalfekvés: kevés erőt kíván, a behatolás sekély, a kezek szabadok. Jó fáradtan, terhesség alatt, hát- vagy csípőfájdalommal, és hosszú, lassú együttléthez.
+
+          Ülve, szemben: nagy közelség, lassú ringatás.
+
+          Pozíciót váltani akkor érdemes, ha valamelyikőtöknek kényelmetlen, vagy mást szeretne. A gyakori váltás sokaknál megtöri a felépülő izgalmat. Váltáskor lassítsatok: ha a pénisz kicsúszik, és lendületből a gátnak vagy a szeméremcsontnak ütközik, megsérülhet.
+    tevhitek:
+      - tevhit: "Minél mélyebb a behatolás, annál jobb."
+        teny: "A hüvely legérzékenyebb része a bemenet közelében van, és a nők 84%-a élvezetesebbnek találja a behatolást, ha sekély. A mély lökés a méhszájnál fájhat."
+      - tevhit: "A jó szerető sokféle pozíciót vált egy együttléten."
+        teny: "A legtöbb nő orgazmusához egyenletes, folyamatos inger kell. A sűrű váltás látványos, de sokszor éppen ezt szakítja meg."
+    gyik:
+      - k: "Melyik pozíció a legjobb a női orgazmushoz?"
+        v: "Az, amelyikben a csikló folyamatos ingert kap: a nő felül ringatással, az illesztéses változat, vagy bármelyik helyzet, ahol kéz vagy vibrátor is dolgozik. A felmérésben a nők 70%-a élt ez utóbbival."
+      - k: "A partneremnek mélyen fáj. Mit változtassunk?"
+        v: "Válasszatok olyan helyzetet, ahol ő szabja meg a mélységet, vagy ahol a behatolás eleve sekély, például oldalfekvésben. Hagyjatok több időt az izgalomra, mert a hüvely izgalomban megnyúlik. Ha a mély fájdalom visszatérő, nőgyógyászhoz érdemes menni vele."
+      - k: "Számít a méret a pozíció megválasztásában?"
+        v: "Igen, de megoldható. Nagyobb méretnél segít a több síkosító, a hosszabb ráhangolódás és az, ha a nő irányít. Kisebb méretnél a medence megemelése, a zárt lábak és a ringatás ad több érintkezést. A csikló ingerlése mindkét esetben többet számít a méretnél."
+    gyakorlat:
+      cim: "Egy helyzet, négy változat"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Válasszátok ki a megszokott pozíciótokat."
+        - "Próbáljátok ki párnával a csípő alatt, majd a medence billentésével, és figyeljétek meg, hol változik az érintkezés."
+        - "Két percig csak sekély behatolás legyen, utána két percig ringatás lökések nélkül."
+        - "Végül tegyetek hozzá kezet vagy vibrátort. Beszéljétek meg, melyik változat maradjon."
+    kviz:
+      - k: "Mit jelent a párosítás a felmérés szóhasználatában?"
+        v: ["Két pozíció váltogatását", "A csikló ingerlését kézzel vagy eszközzel behatolás közben", "Az egyidejű orgazmust"]
+        helyes: 1
+        m: "A nők 69,7%-a szerint így gyakoribb az orgazmus, vagy élvezetesebb a behatolás."
+      - k: "Hol a legérzékenyebb a hüvely tapintásra?"
+        v: ["A bemenethez közeli harmadban", "A méhszájnál", "Mindenhol egyformán"]
+        helyes: 0
+        m: "Ezért esik jól sokaknak a sekély behatolás."
+      - k: "Melyik helyzetben szabja meg leginkább a befogadó fél a mélységet és a tempót?"
+        v: ["Hátulról", "Szemben, amikor a másik van felül", "Amikor ő van felül"]
+        helyes: 2
+        m: "Felül ő irányítja a szöget, a mélységet és a ritmust."
+    szakember:
+      mikor:
+        - "Visszatérő mély fájdalom behatoláskor, vagy vérzés együttlét után."
+        - "Roppanó hang, éles fájdalom és gyors duzzanat a péniszen: azonnal sürgősségi osztály."
+        - "Hát-, csípő- vagy medencefájdalom, amely a legtöbb helyzetet lehetetlenné teszi."
+      kihez: "Nőgyógyász vagy urológus, mozgásszervi panasznál gyógytornász."
+    fogalmak:
+      - ["Ringatás", "Technika, amelyben a pénisz vagy az eszköz bent marad, és a két medence együtt mozog, így a csikló folyamatos érintkezést kap."]
+      - ["Sekély behatolás", "Olyan behatolás, amely csak a hüvelybemenetet és a közvetlenül mögötte lévő részt érinti."]
+      - ["Illesztéses technika", "A szemben fekvő helyzet változata, amelyben a férfi feljebb csúszik, és a pénisz töve a csiklóra fekszik."]
+    kapcsolodo: [L01, L04, L23]
+    forrasok:
+      - "Hensel DJ, von Hippel CD, Lapage CC, Perkins RH (2021). Women's techniques for making vaginal penetration more pleasurable: results from a nationally representative study of adult women in the United States. PLoS ONE, 16(4), e0249242."
+      - "Pierce AP (2000). The coital alignment technique (CAT): an overview of studies. Journal of Sex & Marital Therapy, 26(3), 257–268."
+      - "Herbenick D, Fu TC, Arter J, Sanders SA, Dodge B (2018). Women's experiences with genital touching, sexual pleasure, and orgasm: results from a U.S. probability sample of women ages 18 to 94. Journal of Sex & Marital Therapy, 44(2), 201–212."
+
+  - id: L29
+    slug: analis-szex
+    cim: "Anális szex biztonságosan"
+    osszefoglalo: "Az anális szex sok párnál része a szexuális életnek, de más szabályok szerint működik, mint a hüvelyi. Síkosító, lassúság és az kell hozzá, hogy a befogadó fél irányítson."
+    kulcspontok:
+      - "A végbél nem termel nedvességet, a síkosító ezért mindig kell."
+      - "A fájdalom megállást jelent. Érzéstelenítő krémet ne használj, mert elrejti a figyelmeztető jelet."
+      - "A védekezés nélküli anális szex jár a legnagyobb HIV-kockázattal a szexuális gyakorlatok közül."
+      - "Ami a végbélben járt, az mosás vagy óvszercsere nélkül ne kerüljön a hüvelybe."
+    szakaszok:
+      - cim: "Miben más ez a testrész"
+        szoveg: |
+          A végbélnyílás környéke sűrűn beidegzett, ezért az érintése sokaknak kellemes. Két záróizom veszi körül. A külsőt akarattal tudod megfeszíteni és ellazítani. A belső önállóan működik, sürgetni nem lehet: nyugalomban, idővel enged ki. Aki fél vagy megfeszül, annál zárva marad, és az erőltetés sérülést okoz.
+
+          A végbél nyálkahártyája vékonyabb és sérülékenyebb a hüvelyénél, és nem nedvesedik. Ezért terjednek itt könnyebben a fertőzések. Egy áttekintés szerint a befogadó fél HIV-kockázata védekezés nélküli anális szexnél alkalmanként nagyjából 138 a 10 000-hez, hüvelyi szexnél 8 a 10 000-hez.
+
+          Egy amerikai reprezentatív felmérésben a nők 72%-a számolt be fájdalomról a legutóbbi anális együttlétén. Ez a szám azt mutatja, mennyien csinálják felkészülés nélkül, mert a fájdalom nagy része megelőzhető.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Ami a végbélben járt (ujj, pénisz, eszköz), az mosás vagy óvszercsere nélkül ne kerüljön a hüvelybe vagy a szájba. A bélbaktériumok hüvelyi és húgyúti fertőzést okoznak."
+      - cim: "Lépésről lépésre"
+        szoveg: |
+          Az első feltétel a valódi kedv. Ha a befogadó fél csak a másik kedvéért megy bele, a teste feszült marad, és fájni fog. Alkohol és érzéstelenítő krém nélkül csináljátok, mert mindkettő elnyomja a fájdalmat, amely jelezné, ha baj van.
+
+          Kezdjétek kívül: érintés, masszázs a végbélnyílás körül, bő síkosítóval. Ha ez jólesik, jöhet egy ujjbegy, lassan, a befogadó fél kilégzésére. Segít, ha ő közben enyhén kifelé nyom, mert ettől a záróizom ellazul. Várjatok, amíg a belső izom enged, és csak utána haladjatok tovább. Ez percekig tarthat, és több alkalom is kellhet hozzá.
+
+          A pénisz vagy a nagyobb eszköz akkor következik, ha a kisebb már kényelmes. Az a helyzet a legjobb, ahol a befogadó fél szabja meg a tempót és a mélységet: felül vagy oldalfekvésben. Síkosítóból sok kell, és közben pótolni kell. A szilikonos tovább csúszik, szilikon eszközhöz viszont vízbázisú való.
+
+          A tompa teltségérzés természetes. Éles, szúró fájdalomnál meg kell állni.
+
+          Használjatok óvszert, mert a fertőzések és a baktériumok ellen is véd. Az eszközök közül csak az kerülhet a végbélbe, amelyiknek kiszélesedő talpa van. A végbél a sima tárgyakat beszívhatja, és azokat sokszor csak kórházban lehet eltávolítani.
+      - cim: "Prosztata, tisztaság, utána"
+        szoveg: |
+          Férfiaknál a prosztata a végbél elülső falán, nagyjából 5 centiméter mélyen tapintható, a has felé. Egyenletes nyomásra vagy hívogató ujjmozdulatra sok férfi erős élvezetet él át. Ez anatómia, a szexuális orientációról semmit nem mond.
+
+          A tisztasághoz elég, ha előtte volt széklet, és kívül megmosakodtok. Beöntés nem szükséges, a gyakori beöntés irritálja a nyálkahártyát.
+
+          Utána enyhe érzékenység előfordulhat. Néhány csepp vér kis berepedést jelezhet, amely többnyire magától gyógyul. Tartós fájdalom, ismétlődő vagy erősebb vérzés esetén orvos kell.
+    tevhitek:
+      - tevhit: "Az anális szex mindig fáj, ezt ki kell bírni."
+        teny: "Elegendő idővel, síkosítóval és a befogadó fél irányításával fájdalom nélkül is megy. A fájdalom azt jelzi, hogy meg kell állni."
+      - tevhit: "Aki élvezi a prosztata ingerlését, az meleg."
+        teny: "A prosztata minden férfinál ugyanott van, és ugyanúgy érzékeny. Hogy valaki kihez vonzódik, azt nem az dönti el, melyik testrésze érzékeny."
+    gyik:
+      - k: "A partnerem szeretné kipróbálni, én bizonytalan vagyok. Mit tegyek?"
+        v: "A bizonytalanság azt jelenti, hogy most nem. Mondhatod, hogy csak a külső érintést próbálnád ki, hogy te szabod meg a tempót, vagy hogy egyáltalán nem szeretnéd. Mindhárom válasz rendben van, és egyikről sem kell alkudnod."
+      - k: "Mennyire kockázatos fertőzés szempontjából?"
+        v: "Védekezés nélkül ez a legnagyobb kockázatú gyakorlat, a HIV és a többi fertőzés szempontjából is. Óvszerrel és bő síkosítóval a kockázat sokat csökken. Ha rendszeresen van védekezés nélküli anális együttléted nem ismert státuszú partnerrel, kérdezz rá a megelőző gyógyszerre egy infektológusnál."
+      - k: "Okozhat tartós problémát a záróizomnál?"
+        v: "Fájdalom nélküli, fokozatos gyakorlat mellett ez nem jellemző. Egy amerikai felmérés összefüggést talált az anális szex és a székletvisszatartási panaszok között, ok-okozati kapcsolatot viszont nem igazolt. A fájdalom elkerülése és a medencefenék tornája a legjobb megelőzés."
+    gyakorlat:
+      cim: "Ismerkedés egyedül"
+      tipus: egyeni
+      perc: 10
+      lepesek:
+        - "Ha kíváncsi vagy rá, zuhany alatt vagy fürdés után, nyugodt körülmények között kezdd."
+        - "Bő síkosítóval érintsd meg kívülről a végbélnyílást, és figyeld meg, mit érzel."
+        - "Lassú kilégzésre, enyhe kifelé nyomással engedd be az ujjbegyedet. Ha fáj, állj meg."
+        - "Jegyezd meg, mi segített ellazulni, és ha szeretnéd, mondd el a partnerednek."
+    kviz:
+      - k: "Miért kell mindig síkosító az anális szexhez?"
+        v: ["Mert a végbél nem termel nedvességet, és a szövete sérülékeny", "Mert a síkosító fertőtlenít", "Csak eszközhasználatnál kell"]
+        helyes: 0
+        m: "Síkosító nélkül a súrlódás apró sérüléseket okoz, amelyek fájnak, és utat nyitnak a fertőzéseknek."
+      - k: "Milyen eszköz kerülhet a végbélbe?"
+        v: ["Bármilyen sima felületű eszköz", "Csak kiszélesedő talpú eszköz", "Csak üvegből készült eszköz"]
+        helyes: 1
+        m: "A talp megakadályozza, hogy az eszköz teljesen becsússzon."
+      - k: "Mit tegyél, ha éles fájdalmat érzel?"
+        v: ["Használj érzéstelenítő krémet", "Folytasd lassabban", "Állj meg"]
+        helyes: 2
+        m: "Az éles fájdalom sérülést jelez. Az érzéstelenítő a jelet rejti el, a sérülést nem előzi meg."
+    szakember:
+      mikor:
+        - "Tartós fájdalom vagy ismétlődő vérzés."
+        - "Beszorult eszköz: ne próbáld erővel kivenni, menj a sürgősségi osztályra."
+        - "Csomó, viszketés vagy váladékozás a végbélnyílásnál."
+        - "Védekezés nélküli anális együttlét ismeretlen státuszú partnerrel: 72 órán belül orvos a HIV megelőzése miatt."
+      kihez: "Háziorvos, proktológus vagy sebész. Fertőzés gyanújánál bőr- és nemibeteg-gondozó, sürgős esetben sürgősségi osztály."
+    fogalmak:
+      - ["Belső záróizom", "A végbélnyílás akarattól független izma. Nyugalomban, idővel enged ki, erőltetni nem lehet."]
+      - ["Kiszélesedő talp", "Az anális eszközök széles alapja, amely megakadályozza, hogy az eszköz teljesen becsússzon."]
+    kapcsolodo: [L02, L19, L30]
+    forrasok:
+      - "Patel P, Borkowf CB, Brooks JT, Lasry A, Lansky A, Mermin J (2014). Estimating per-act HIV transmission risk: a systematic review. AIDS, 28(10), 1509–1519."
+      - "Herbenick D, Schick V, Sanders SA, Reece M, Fortenberry JD (2015). Pain experienced during vaginal and anal intercourse with other-sex partners: findings from a nationally representative probability study in the United States. Journal of Sexual Medicine, 12(4), 1040–1051."
+      - "Markland AD, Dunivan GC, Vaughan CP, Rogers RG (2016). Anal intercourse and fecal incontinence: evidence from the 2009–2010 National Health and Nutrition Examination Survey. American Journal of Gastroenterology, 111(2), 269–274."
+
+  - id: L30
+    slug: eszkozok-es-sikositok
+    cim: "Eszközök és síkosítók"
+    osszefoglalo: "A szexuális segédeszköz ugyanolyan eszköz, mint bármi más: bizonyos dolgokat könnyebbé tesz. A jó választás az anyagon, a formán és a tisztíthatóságon múlik."
+    kulcspontok:
+      - "Amerikai országos felmérések szerint a nők 53, a férfiak 45%-a használt már vibrátort."
+      - "A nem porózus anyagok tisztíthatók teljesen: orvosi szilikon, üveg, rozsdamentes acél, kemény műanyag."
+      - "Szilikon eszközhöz vízbázisú síkosító való, latex óvszer mellett olaj nem használható."
+      - "A péniszgyűrűt 20–30 percnél tovább ne hagyd fent."
+    szakaszok:
+      - cim: "Kinek való, és mire jó"
+        szoveg: |
+          Két amerikai reprezentatív felmérés szerint a nők 52,5%-a és a férfiak 44,8%-a használt már vibrátort, egyedül vagy partnerrel. A használók szexuális működése a vizsgálatokban jobb volt az átlagnál, a mellékhatás ritka és múló volt: a nők 71,5%-a soha semmilyen tünetet nem tapasztalt, a többieknél az átmeneti zsibbadás fordult elő a leggyakrabban.
+
+          Az eszköz ott segít, ahol a kéz elfárad, vagy ahol egyenletes, erős ingerre van szükség. A legtöbb nőnek az orgazmushoz csiklóingerlés kell, és ezt egy kis külső vibrátor behatolás közben is megadja. Férfiaknál a vibráció a féken és a gáton hat a legjobban.
+
+          Ha partnerrel használod, a megfogalmazás számít. Az eszköz kiegészítő, amellyel többet tudtok adni egymásnak.
+        kiemeles:
+          tipus: tipp
+          szoveg: "Ha a partnered tart tőle, kezdjétek úgy, hogy az ő kezében van az eszköz, és ő használja rajtad. Így azt éli meg, hogy az eszköz a keze meghosszabbítása."
+      - cim: "Anyag, forma, tisztítás"
+        szoveg: |
+          Az anyag a legfontosabb szempont. A nem porózus anyagok felülete zárt, ezért teljesen tisztíthatók: orvosi tisztaságú szilikon, boroszilikát üveg, rozsdamentes acél, kemény ABS műanyag. A puha, zselés, erős szagú eszközök többnyire porózus PVC-ből vagy gumiból készülnek. Ezek pórusaiban megtelepednek a kórokozók, és lágyítószereket is tartalmazhatnak. Ha ilyet használsz, húzz rá óvszert. A szexuális segédeszközök biztonságára 2021 óta nemzetközi szabvány létezik (ISO 3533), érdemes olyan gyártót választani, amely megfelel neki.
+
+          Tisztítás: minden használat után langyos víz és illatmentes szappan, majd teljes száradás. A motor nélküli szilikon, üveg és acél eszköz ki is főzhető. Ha egy eszközt ketten használtok, vagy a végbél után a hüvelybe kerülne, húzzatok rá óvszert, és cseréljétek.
+
+          Forma szerint: a külső vibrátorok a csiklóra és a péniszre valók, a léghullámos eszközök érintés nélkül, lüktető légnyomással ingerlik a csiklót. A belső eszközöknél a hajlított forma az elülső hüvelyfalat vagy a prosztatát célozza. Anális használatra csak kiszélesedő talpú eszköz alkalmas.
+
+          A péniszgyűrű lassítja a vér visszaáramlását, így a merevedés keményebb és tartósabb. Rugalmas szilikonból válassz, 20–30 percnél tovább ne viseld, és azonnal vedd le, ha a pénisz hideg, zsibbadt vagy fáj.
+      - cim: "Síkosítók"
+        szoveg: |
+          Vízbázisú: minden óvszerrel és eszközzel használható, könnyen lemosható, hamarabb beszárad. Egy kevés vízzel újra csúszóssá tehető.
+
+          Szilikonos: sokáig csúszik, vízben is, és óvszerrel használható. A szilikon eszközök felületét megtámadhatja, a textilen foltot hagy.
+
+          Olajos: a latex óvszert percek alatt tönkreteszi, és nehezen mosható le. A hüvelyben használt vazelin egy amerikai vizsgálatban több mint kétszeresére növelte a bakteriális hüvelyfertőzés esélyét.
+
+          Érdemes kerülni a melegítő, bizsergető és cukrot tartalmazó, ízesített termékeket a hüvelyben, mert irritálhatnak. A spermaölő nonoxinol-9 tartalmú síkosító károsítja a nyálkahártyát. A nyál hamar beszárad, és fertőzést is átvihet.
+
+          Egy naplózáson alapuló vizsgálatban a vízbázisú és a szilikonos síkosító használata nagyobb élvezettel és kevesebb panasszal járt együtt. Ha gyereket szeretnétek, tudnotok kell, hogy a legtöbb síkosító rontja a spermiumok mozgását. Ilyenkor kifejezetten erre a célra készült terméket válasszatok.
+    tevhitek:
+      - tevhit: "A vibrátor elzsibbaszt, és utána a partner már kevés lesz."
+        teny: "A zsibbadás, ha előfordul, rövid idő alatt elmúlik, tartós érzékenységcsökkenést a vizsgálatok nem találtak. Ha a megszokott inger túl egyoldalú lett, a változatosság segít."
+      - tevhit: "Aki eszközt hoz az ágyba, annak nem elég a partnere."
+        teny: "Az eszköz olyan ingert ad, amelyre a test nem képes: egyenletes, erős rezgést. Egy felmérés szerint a nők 70%-a élvezetesebbnek találja a behatolást, ha közben a csikló is ingert kap, kézzel vagy eszközzel."
+    gyik:
+      - k: "Mi legyen az első eszköz?"
+        v: "Egy kis, külső használatra való vibrátor orvosi szilikonból, több fokozattal. Sokoldalú, behatolás közben is elfér, egyedül és párban is használható."
+      - k: "Hogyan hozzam szóba a partneremnek?"
+        v: "Kíváncsiságként, és úgy, hogy az ő öröme is benne van: „Kipróbálnék veled valamit, szerintem neked is tetszene.” Válasszátok ki együtt, és az első alkalommal ne legyen cél, csak nézzétek meg, mit tud."
+      - k: "Biztonságos a péniszgyűrű?"
+        v: "Igen, ha rugalmas szilikonból van, a mérete megfelelő, és 20–30 perc után leveszed. Fémgyűrűt kezdőként ne válassz, mert ha a pénisz megduzzad, nehéz eltávolítani. Véralvadásgátló szedése vagy keringési betegség mellett előbb kérdezd meg az orvosodat."
+    gyakorlat:
+      cim: "Közös választás"
+      tipus: paros
+      perc: 20
+      lepesek:
+        - "Nyissatok meg együtt egy megbízható webáruházat, és nézzétek végig a kategóriákat."
+        - "Mindketten válasszatok egy dolgot, amelyre kíváncsiak vagytok, és egyet, amelyet biztosan nem szeretnétek."
+        - "Beszéljétek meg, mi vonz az egyikben, és mi taszít a másikban."
+        - "Ha van közös kíváncsiság, ellenőrizzétek az anyagát és a tisztíthatóságát, mielőtt megrendelitek."
+    kviz:
+      - k: "Melyik anyag porózus, vagyis nem tisztítható teljesen?"
+        v: ["Az orvosi szilikon", "A rozsdamentes acél", "A puha, zselés PVC"]
+        helyes: 2
+        m: "A porózus anyag apró üregeiben megmaradnak a kórokozók. Ilyen eszközre óvszert érdemes húzni."
+      - k: "Milyen síkosító való szilikon eszközhöz?"
+        v: ["Vízbázisú", "Szilikonos", "Olajos"]
+        helyes: 0
+        m: "A szilikonos síkosító megtámadhatja a szilikon eszköz felületét."
+      - k: "Mennyi ideig maradhat fent a péniszgyűrű?"
+        v: ["Legfeljebb 5 percig", "Legfeljebb 20–30 percig", "Akár órákig"]
+        helyes: 1
+        m: "Hosszabb viselésnél a pangó vér károsíthatja a szövetet."
+    szakember:
+      mikor:
+        - "Égő érzés, viszketés vagy kiütés eszköz vagy síkosító használata után."
+        - "Visszatérő hüvelyi fertőzés, amely egy termék használatával esik egybe."
+        - "Beszorult eszköz vagy le nem vehető gyűrű: azonnal sürgősségi osztály."
+      kihez: "Nőgyógyász, urológus vagy bőrgyógyász. Latexallergia gyanújánál allergológus."
+    fogalmak:
+      - ["Porózus anyag", "Olyan anyag, amelynek apró üregeiben megtapadnak a kórokozók, ezért nem tisztítható teljesen."]
+      - ["Léghullámos eszköz", "Csiklóstimulátor, amely érintés nélkül, lüktető légnyomással ingerel."]
+      - ["Péniszgyűrű", "A pénisz tövére húzott rugalmas gyűrű, amely lassítja a vér visszaáramlását."]
+    kapcsolodo: [L23, L28, L29]
+    forrasok:
+      - "Herbenick D, Reece M, Sanders S, Dodge B, Ghassemi A, Fortenberry JD (2009). Prevalence and characteristics of vibrator use by women in the United States: results from a nationally representative study. Journal of Sexual Medicine, 6(7), 1857–1866."
+      - "Reece M, Herbenick D, Sanders SA, Dodge B, Ghassemi A, Fortenberry JD (2009). Prevalence and characteristics of vibrator use by men in the United States. Journal of Sexual Medicine, 6(7), 1867–1874."
+      - "Herbenick D, Reece M, Hensel D, Sanders S, Jozkowski K, Fortenberry JD (2011). Association of lubricant use with women's sexual pleasure, sexual satisfaction, and genital symptoms: a prospective daily diary study. Journal of Sexual Medicine, 8(1), 202–212."
+      - "Brown JM, Hess KL, Brown S, Murphy C, Waldman AL, Hezareh M (2013). Intravaginal practices and risk of bacterial vaginosis and candidiasis infection among a cohort of women in the United States. Obstetrics & Gynecology, 121(4), 773–780."
+      - "World Health Organization, UNFPA, FHI360 (2012). Use and procurement of additional lubricants for male and female condoms: advisory note. Geneva: WHO."
+      - "ISO 3533:2021. Sex toys – Design and safety requirements for products in direct contact with genitalia, the anus, or both. International Organization for Standardization."

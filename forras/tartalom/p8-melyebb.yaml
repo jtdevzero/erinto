@@ -1,0 +1,564 @@
+piller:
+  id: melyebb
+  cim: "Mélyebb rétegek"
+  leiras: "Kötődés, trauma, féltékenység, hűtlenség, intimitás és önállóság: a szexuális élet lelki háttere."
+  felulvizsgalva: "2026-12-25"
+
+leckek:
+  - id: L43
+    slug: kotodes
+    cim: "Kötődési minták és szexualitás"
+    osszefoglalo: "Az, ahogyan gyerekként megtanultál kötődni, felnőttként a szexhez való viszonyodban is megjelenik. A minta felismerhető, és biztonságos kapcsolatban változik."
+    kulcspontok:
+      - "Az első felmérésben a felnőttek 56%-a biztonságos, 25%-a elkerülő, 19%-a szorongó kötődést írt le magáról."
+      - "A szorongó kötődésű ember a szexben gyakran megerősítést keres, az elkerülő távolságot tart."
+      - "A szorongó–elkerülő páros a vágykülönbség egyik gyakori háttere."
+      - "A kötődési minta megbízható kapcsolatban és terápiában változik."
+    szakaszok:
+      - cim: "A minták"
+        szoveg: |
+          A kötődéselmélet szerint a gyerek a gondozóival szerzett tapasztalataiból tanulja meg, mire számíthat másoktól: jönnek-e, ha szüksége van rájuk, és biztonságos-e közel lenni hozzájuk. Ez a belső térkép felnőttkorban a párkapcsolatokban kel életre.
+
+          Két amerikai kutató 1987-ben egy napilapban közölt kérdőívvel kérdezte meg az olvasókat, melyik leírás illik rájuk. A válaszadók 56%-a biztonságosnak írta le magát: könnyen kerül közel másokhoz, és nem aggódik sokat az elhagyás miatt. 25%-uk elkerülő volt: kényelmetlen neki a túl nagy közelség, nehezen bízik és támaszkodik másra. 19%-uk szorongó: többet szeretne a másikból, mint amennyit kap, és fél, hogy elhagyják.
+
+          A mai kutatás két tengelyen gondolkodik: mennyire szorongsz az elhagyástól, és mennyire kerülöd a közelséget. A legtöbb ember valahol a skálák közepén áll, és partnerenként is másként viselkedhet.
+      - cim: "Hogyan jelenik meg a szexben"
+        szoveg: |
+          A szorongó kötődésű ember számára a szex a kapcsolat hőmérője. Ha van, megnyugszik, ha nincs, veszélyt lát. Gyakran azért kezdeményez vagy megy bele, hogy szeretve érezze magát, és megtartsa a másikat. Nehezen mond nemet, és az együttlét közben is azt figyeli, elégedett-e a partnere.
+
+          Az elkerülő kötődésű ember a szexet könnyebben választja le az érzelmekről. Kevésbé szereti az összebújást és az együttlét utáni beszélgetést. Tartós kapcsolatban a szex nála ritkulhat, mert a közelség sok. Van, aki az alkalmi kapcsolatokban érzi magát biztonságban, mert ott senki nem vár tőle többet.
+
+          A biztonságosan kötődő ember a közelséget és a kísérletezést is jól bírja. El tudja mondani, mit szeretne, és a visszautasítást nem éli meg katasztrófaként.
+
+          Egy izraeli–amerikai naplós vizsgálat párokat követett. A szorongó kötődésűeknél egy-egy együttlét minősége erősebben hatott arra, milyennek látták másnap a kapcsolatot. Az elkerülőknél a jó együttlét kapcsolaterősítő hatása gyengébb volt.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Párok naplós vizsgálatában a szorongó kötődésűeknél az együttlét minősége erősebben hatott a másnapi kapcsolati élményre, az elkerülőknél gyengébben (Birnbaum és mtsai, 2006)."
+      - cim: "A szorongó–elkerülő páros"
+        szoveg: |
+          Ez a két minta gyakran egymásra talál. Az egyik közelséget keres, sokszor a szexen keresztül. A másik ezt nyomásnak érzi, és visszahúzódik. A visszahúzódás növeli az első szorongását, aki ettől még jobban közeledik. A vágykülönbség mögött sokszor ez a kör áll, és ilyenkor a gyakoriságról szóló alku keveset segít.
+
+          Az első lépés az, hogy a mintát nevezzétek meg, és ne egymást hibáztassátok: „Megint ez történik velünk: én közeledem, te hátrálsz.”
+
+          Ha te vagy a szorongóbb, kérj megerősítést közvetlenül, szóban, ahelyett hogy a szexszel tesztelnéd a kapcsolatot. Tanuld meg megnyugtatni magad, amikor a másik épp nem ér rá.
+
+          Ha te vagy az elkerülőbb, maradj egy kicsivel tovább a közelségben, mint ami kényelmes. Ha térre van szükséged, mondd meg, és azt is, mikor jössz vissza.
+
+          Az érzelmekre fókuszáló párterápia kifejezetten ezzel a körrel dolgozik, és a kutatási áttekintések szerint a párok többségénél javít a kapcsolaton.
+    tevhitek:
+      - tevhit: "A kötődési stílus egy életre szól."
+        teny: "A minta tartós, de változik. Megbízható partner, fontos élettapasztalatok és terápia hatására a szorongás és az elkerülés is csökkenhet."
+      - tevhit: "Az elkerülő ember nem tud szeretni."
+        teny: "Az elkerülő ember is kötődik. A túl nagy közelség fenyegetőnek hat rá, ezért távolsággal védi magát."
+    gyik:
+      - k: "Honnan tudom, melyik minta jellemző rám?"
+        v: "Figyeld meg, mit teszel, amikor a partnered távolságtartó, vagy nem válaszol. Ha kapaszkodsz, és megerősítést keresel, az a szorongó irány. Ha visszahúzódsz, és azt mondod magadnak, hogy nincs szükséged rá, az az elkerülő."
+      - k: "A partnerem szex után azonnal elfordul. Miért?"
+        v: "Sok oka lehet, az egyik az, hogy a közelség intenzitása ilyenkor sok neki. Kérdezd meg ítélkezés nélkül, és kérj konkrét, kis dolgot: öt perc ölelést."
+      - k: "Akkor kívánom a legjobban, amikor távolodik. Mit jelent ez?"
+        v: "Szorongó mintánál gyakori. Ilyenkor a vágy részben a kapcsolat biztosítását szolgálja. Érdemes megkérdezned magadtól, hogy most őt kívánod, vagy megnyugvást keresel."
+    gyakorlat:
+      cim: "A saját mintám"
+      tipus: reflexio
+      perc: 15
+      lepesek:
+        - "Idézd fel az utolsó alkalmat, amikor a partnered elutasította a közeledésedet. Mit éreztél, és mit tettél?"
+        - "Idézd fel, amikor ő közeledett, és neked nem volt kedved. Mit éreztél, és mit tettél?"
+        - "Melyik mondat áll közelebb hozzád: „Félek, hogy elhagynak”, vagy „Kényelmetlen, ha túl közel jönnek”?"
+        - "Írd le, mit kérnél a partneredtől, hogy nagyobb biztonságban érezd magad."
+    kviz:
+      - k: "Mit keres gyakran a szexben a szorongó kötődésű ember?"
+        v: ["Távolságot", "Megerősítést arról, hogy szeretik", "Kizárólag testi örömöt"]
+        helyes: 1
+        m: "Nála a szex a kapcsolat hőmérője."
+      - k: "Mi jellemző a szorongó–elkerülő párosra?"
+        v: ["Az egyik közeledik, a másik visszahúzódik, és ez egymást erősíti", "Mindketten kerülik a szexet", "Soha nincs köztük vágykülönbség"]
+        helyes: 0
+        m: "A kör megnevezése az első lépés a megszakításához."
+      - k: "Mit tudunk a kötődési minta változásáról?"
+        v: ["Hároméves kor után rögzül", "Csak gyógyszerrel módosítható", "Megbízható kapcsolatban és terápiában változhat"]
+        helyes: 2
+        m: "A minta tartós, de nem végleges."
+    szakember:
+      mikor:
+        - "Ugyanaz a közeledő–távolodó kör ismétlődik minden kapcsolatodban."
+        - "A kapaszkodás vagy a visszahúzódás tönkreteszi a kapcsolataidat."
+        - "A szexet rendszeresen arra használod, hogy megnyugtasd magad vagy megtartsd a másikat, és ez rossz érzést hagy benned."
+      kihez: "Párterapeuta (érzelmekre fókuszáló párterápia) vagy egyéni pszichoterápia."
+    fogalmak:
+      - ["Kötődési stílus", "Az a tartós minta, ahogyan valaki a közeli kapcsolataiban a közelséget és a távolságot kezeli."]
+      - ["Szorongó kötődés", "A kapcsolat elvesztésétől való erős félelem, amely megerősítéskereséssel jár."]
+      - ["Elkerülő kötődés", "Olyan minta, amelyben a túl nagy közelség kényelmetlen, és az ember távolsággal védi az önállóságát."]
+    kapcsolodo: [L07, L16, L45, L47]
+    forrasok:
+      - "Hazan C, Shaver P (1987). Romantic love conceptualized as an attachment process. Journal of Personality and Social Psychology, 52(3), 511–524."
+      - "Birnbaum GE, Reis HT, Mikulincer M, Gillath O, Orpaz A (2006). When sex is more than just sex: attachment orientations, sexual experience, and relationship quality. Journal of Personality and Social Psychology, 91(5), 929–943."
+      - "Mikulincer M, Shaver PR (2016). Attachment in Adulthood: Structure, Dynamics, and Change (2. kiadás). New York: Guilford Press."
+      - "Wiebe SA, Johnson SM (2016). A review of the research in emotionally focused therapy for couples. Family Process, 55(3), 390–407."
+
+  - id: L44
+    slug: trauma
+    cim: "Trauma és szexualitás"
+    osszefoglalo: "A szexuális erőszak és más traumák nyomot hagynak a test válaszaiban. Ezek a reakciók érthetők, a gyógyulás lehetséges, és a tempót te szabod meg."
+    kulcspontok:
+      - "A WHO becslése szerint világszerte csaknem minden harmadik nő él át élete során testi vagy szexuális erőszakot."
+      - "A lefagyás gyakori, akaratlan védekező reakció: egy svéd vizsgálatban az áldozatok 70%-a élte át."
+      - "A testi izgalom erőszak közben is jelentkezhet. Ez reflex, és semmit nem mond a beleegyezésről."
+      - "A traumafókuszú terápiák hatásosak, és a szexuális élet is helyreállhat."
+    szakaszok:
+      - cim: "Mi történik a testben"
+        szoveg: |
+          Ez a lecke a szexuális erőszak következményeiről szól. Ha most nehéz olvasni, hagyd ki, és térj vissza, amikor jobban vagy.
+
+          A szexuális erőszak gyakori. A WHO becslése szerint világszerte csaknem minden harmadik nő él át élete során testi vagy szexuális erőszakot, legtöbbször a partnere részéről. Férfiak is áldozattá válnak. Róluk kevesebb az adat, mert ritkábban beszélnek róla.
+
+          Veszélyben az idegrendszer választ a harc, a menekülés és a lefagyás között, akaratunktól függetlenül. Egy stockholmi klinikán 298 nőt kérdeztek meg az erőszakot követő egy hónapon belül. 70%-uk jelentős, 48%-uk szélsőséges lefagyásról számolt be: nem tudott mozdulni, megszólalni, ellenállni. Akik lefagytak, azoknál később nagyobb eséllyel alakult ki poszttraumás stressz és súlyos depresszió. Sokan utólag magukat vádolják azért, hogy nem ellenkeztek, pedig a lefagyás nem döntés.
+
+          A nemi szervek az érintésre reflexszerűen válaszolhatnak, erőszak közben is. Egy szakirodalmi áttekintés szerint a nedvesedés, a merevedés, sőt az orgazmus is előfordul akarat ellenére. Ez a test automatikus működése.
+
+          A felelősség minden esetben az elkövetőé.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Egy stockholmi klinika 298 betege közül 70% számolt be jelentős, 48% szélsőséges lefagyásról az erőszak alatt (Möller és mtsai, 2017)."
+      - cim: "Hogyan jelenik meg később"
+        szoveg: |
+          A trauma után a test sokáig veszélyként kezelheti azt, ami az eseményre emlékeztet: egy szagot, egy testhelyzetet, egy szót, a sötétet, azt, ha lefogják.
+
+          A következmények sokfélék. Van, aki kerüli a szexet és az érintést. Van, akinek együttlét közben hirtelen betörnek az emlékek. Van, aki eltávolodik a testétől, mintha kívülről nézné magát, vagy elzsibbad. Gyakori a fájdalom, a hüvely görcsös összehúzódása, a merevedési gond és a vágy hiánya. Az ellenkezője is előfordul: sok, kockázatos szex, amelyben nehéz nemet mondani.
+
+          Egy áttekintés szerint a poszttraumás stressz férfiaknál és nőknél is a vágy, az izgalom és az orgazmus zavaraival jár együtt. A szerzők magyarázata szerint a szexuális izgalom és a félelem testi jelei hasonlítanak: gyors szívverés, kapkodó légzés. A trauma után a test az izgalmat is veszélyként olvashatja.
+
+          Ezek a túlélést szolgáló idegrendszer reakciói, és nem jellemhibák.
+      - cim: "A gyógyulás útjai"
+        szoveg: |
+          A gyógyulás alapja a kontroll visszaszerzése. Te döntöd el, mi történik, milyen tempóban, és bármikor megállhatsz.
+
+          Térképezd fel, mi vált ki rossz reakciót, és mi ad biztonságot: fény, nyitott szem, beszéd, az, hogy te vagy felül.
+
+          Ha együttlét közben eltávolodsz vagy betör egy emlék, álljatok meg. Segít, ha kinyitod a szemed, megnevezel öt tárgyat a szobában, érzed a talpadat a földön, és kimondod a partnered nevét.
+
+          Partnerként kérdezz, ne sürgess, és ne vedd magadra a reakciókat. Ha megálltok, az a bizalom jele. A gyógyítás nem a te feladatod. Az a dolgod, hogy kiszámítható és türelmes legyél.
+
+          A szakmai irányelvek poszttraumás stresszre traumafókuszú kognitív viselkedésterápiát és EMDR-t ajánlanak. A szexuális élet újraépítése többnyire ezután következik, fokozatos, cél nélküli érintéssel.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Friss erőszak után menj biztonságos helyre, és hívd a 112-t. Ha teheted, az orvosi vizsgálatig ne mosakodj, és ne öltözz át. 72 órán belül sürgősségi fogamzásgátlás és HIV-megelőző kezelés is kérhető. Áldozatsegítő Vonal: 06 80 225 225."
+    tevhitek:
+      - tevhit: "Ha nem védekezett és nem kiabált, akkor beleegyezett."
+        teny: "A lefagyás az idegrendszer akaratlan válasza, és az áldozatok többsége átéli. Az ellenállás hiánya semmit nem mond a beleegyezésről."
+      - tevhit: "Aki erőszakot élt át, annak a szexuális élete végleg tönkrement."
+        teny: "A legtöbben idővel visszatalálnak az örömteli szexhez, sokan terápia segítségével. A gyógyulás lassú, és megvalósítható."
+    gyik:
+      - k: "Együttlét közben hirtelen eltávolodom, mintha nem lennék ott. Mi ez?"
+        v: "Ez disszociáció: a tested így véd egy régi veszélytől. Álljatok meg, nyisd ki a szemed, és térj vissza a szobába a tárgyak megnevezésével. Ha gyakran megtörténik, traumával foglalkozó terapeuta tud segíteni."
+      - k: "A partnerem traumát élt át. Hogyan segíthetek?"
+        v: "Kérdezd meg, mi ad neki biztonságot, és mi az, amit kerüljetek. Hagyd, hogy ő irányítsa a tempót. Ha megállást kér, állj meg kérdés nélkül. A történet részleteit ne firtasd, annyit mond el, amennyit szeretne."
+      - k: "El kell mondanom egy új partnernek, mi történt velem?"
+        v: "Nem kötelező. Annyit érdemes megosztanod, amennyi a biztonságodhoz kell: mi az, ami nem megy, és mi a megállást jelentő szó vagy jel. A részletek a tieid."
+    gyakorlat:
+      cim: "Biztonsági térkép"
+      tipus: egyeni
+      perc: 10
+      lepesek:
+        - "Írd össze, mi ad biztonságot együttlét közben: fény, nyitott szem, beszéd, egy bizonyos testhelyzet."
+        - "Írd össze, amit most kerülnél: helyzetet, érintést, szót."
+        - "Válassz egy megállást jelentő szót, és egy mondatot, amelyet utána szeretnél hallani."
+        - "Ha írás közben elárasztanak az emlékek, hagyd abba, és keress szakembert. Ha késznek érzed magad, oszd meg a listát a partnereddel."
+    kviz:
+      - k: "Mit jelez az, ha valaki az erőszak alatt nem ellenkezett?"
+        v: ["Beleegyezést", "Azt, hogy az eset nem volt súlyos", "A beleegyezésről semmit: a lefagyás gyakori, akaratlan reakció"]
+        helyes: 2
+        m: "A svéd vizsgálatban az áldozatok 70%-a élte át."
+      - k: "Mit jelent, ha erőszak közben testi izgalom jelentkezett?"
+        v: ["Hogy az áldozat valójában élvezte", "Reflexes testi választ, amely nem jelent beleegyezést", "Hogy nem történt trauma"]
+        helyes: 1
+        m: "A nemi szervek az érintésre akarat ellenére is válaszolhatnak."
+      - k: "Mit ajánlanak a szakmai irányelvek poszttraumás stresszre?"
+        v: ["Traumafókuszú kognitív viselkedésterápiát és EMDR-t", "Kizárólag nyugtatót", "Azt, hogy az érintett soha ne beszéljen az eseményről"]
+        helyes: 0
+        m: "Mindkét módszer hatásosságát vizsgálatok igazolják."
+    szakember:
+      mikor:
+        - "Friss erőszak: 112, sürgősségi ellátás, Áldozatsegítő Vonal."
+        - "Visszatérő emlékbetörések, rémálmok, lefagyás vagy eltávolodás érintéskor."
+        - "A szexet teljesen kerülöd, vagy olyan helyzetekbe kerülsz, amelyeket nem akarsz."
+      kihez: "Traumával foglalkozó pszichoterapeuta. NANE segélyvonal: 06 80 505 101. Áldozatsegítő Vonal: 06 80 225 225."
+    fogalmak:
+      - ["Disszociáció", "Az az állapot, amikor valaki eltávolodik a testétől vagy a helyzettől, mintha kívülről figyelné."]
+      - ["Kiváltó inger", "Szag, hang, érintés vagy helyzet, amely előhívja a trauma emlékét és a hozzá tartozó testi reakciót."]
+      - ["EMDR", "Szemmozgásokkal végzett traumafeldolgozó terápia."]
+    kapcsolodo: [L13, L15, L23, L24]
+    forrasok:
+      - "World Health Organization (2021). Violence against women prevalence estimates, 2018. Geneva: WHO."
+      - "Möller A, Söndergaard HP, Helström L (2017). Tonic immobility during sexual assault – a common reaction predicting post-traumatic stress disorder and severe depression. Acta Obstetricia et Gynecologica Scandinavica, 96(8), 932–938. | https://doi.org/10.1111/aogs.13174"
+      - "Levin RJ, van Berlo W (2004). Sexual arousal and orgasm in subjects who experience forced or non-consensual sexual stimulation – a review. Journal of Clinical Forensic Medicine, 11(2), 82–88."
+      - "Yehuda R, Lehrner A, Rosenbaum TY (2015). PTSD and sexual dysfunction in men and women. Journal of Sexual Medicine, 12(5), 1107–1119."
+      - "World Health Organization (2013). Guidelines for the management of conditions specifically related to stress. Geneva: WHO."
+      - "National Institute for Health and Care Excellence (2018). Post-traumatic stress disorder. NICE guideline NG116."
+
+  - id: L45
+    slug: feltekenyseg
+    cim: "Féltékenység"
+    osszefoglalo: "A féltékenység azt jelzi, hogy féltesz valamit, ami fontos neked. Másként kell kezelni, ha valós helyzetre válaszol, és másként, ha a saját szorongásodból táplálkozik."
+    kulcspontok:
+      - "A kutatók három formáját különítik el: a reaktív, a szorongó és a megelőző, birtokló féltékenységet."
+      - "A szorongó féltékenység rosszabb kapcsolati minőséggel jár együtt, a reaktív nem."
+      - "A telefon ellenőrzése, a tiltás és az elszigetelés kontroll, amely kapcsolati erőszak előjele lehet."
+      - "Megnevezni az érzést és megerősítést kérni többet ér, mint ellenőrizni."
+    szakaszok:
+      - cim: "Három forma"
+        szoveg: |
+          Egy holland kutató három, egymástól eltérő féltékenységet írt le.
+
+          A reaktív féltékenység valós eseményre adott érzelmi válasz: a partnered flörtöl valakivel, és ez bánt vagy feldühít. Ez a kapcsolat védelmét szolgáló, érthető reakció.
+
+          A szorongó féltékenység fejben zajlik. Valós ok nélkül rágódsz azon, mit csinálhat a másik, képeket gyártasz, gyanakszol.
+
+          A megelőző, birtokló féltékenység viselkedés: megpróbálod megakadályozni, hogy a partnered másokkal találkozzon, ellenőrzöd, korlátozod.
+
+          Egy holland vizsgálatban a heteroszexuális résztvevőknél a szorongó féltékenység rosszabb kapcsolati minőséggel járt együtt, a reaktív pedig jobbal. Aki tehát felkapja a fejét egy valós helyzetre, az a kapcsolatát félti. Aki ok nélkül gyanakszik, az a saját szorongásával küzd.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Heteroszexuális résztvevőknél a szorongó féltékenység rosszabb, a reaktív féltékenység jobb kapcsolati minőséggel járt együtt (Barelds és Dijkstra, 2006)."
+      - cim: "Honnan jön"
+        szoveg: |
+          A szorongó kötődés az egyik legerősebb forrás: aki fél az elhagyástól, az a veszély jeleit mindenhol észreveszi. Hozzájárul az alacsony önértékelés, vagyis az a meggyőződés, hogy a másik bárkivel jobban járna. A korábbi megcsalás emléke is ide tartozik, akár a mostani, akár egy régi kapcsolatból.
+
+          A közösségi média táplálja a rágódást, mert sok kétértelmű információt ad. Egy kanadai vizsgálatban azok az egyetemisták, akik több időt töltöttek a Facebookon, több ott kiváltott féltékenységről számoltak be. A kutatók szerint a kör önmagát erősíti: a kétértelmű bejegyzés gyanút kelt, a gyanú további nézelődésre visz.
+
+          A kultúra is alakítja. Sok film és dal a féltékenységet a szerelem bizonyítékaként mutatja be, ezért a birtokló viselkedés is romantikusnak hat.
+      - cim: "Mit kezdj vele"
+        szoveg: |
+          Ha te vagy féltékeny, először nevezd meg magadban a félelmet az érzés alatt. Többnyire ez áll ott: nem vagyok elég, lecserélnek, kimaradok valamiből.
+
+          Válaszd szét a tényt és a történetet. Tény az, hogy későn írt vissza. Történet az, hogy mással volt.
+
+          Mondd el első személyben, kéréssel együtt: „Amikor nem tudom, mikor jössz, elbizonytalanodom. Jólesne, ha szólnál, ha később érkezel.”
+
+          Ne ellenőrizz. A telefon átnézése rövid megnyugvást ad, utána még több bizonyosságot kívánsz, a partnered pedig megfigyelve érzi magát.
+
+          Ha a partnered féltékeny, adj megerősítést szóban és tettel, és legyél kiszámítható. Ettől még nem kell feladnod a barátaidat, átadnod a jelszavaidat, és elszámolnod minden órával.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Ha a partnered ellenőrzi a telefonodat, megszabja, kivel találkozhatsz, vagy a féltékenységével indokolja a dühkitöréseit, az kontroll. Segítség: NANE segélyvonal, 06 80 505 101."
+    tevhitek:
+      - tevhit: "Aki nem féltékeny, az nem szeret igazán."
+        teny: "A féltékenység a bizonytalanság és a veszteségtől való félelem jele. Szeretni féltékenység nélkül is lehet, a gyanakvó féltékenység pedig rontja a kapcsolatot."
+      - tevhit: "Ha mindent megmutat nekem, megnyugszom."
+        teny: "Az ellenőrzés csak rövid időre csökkenti a szorongást. Utána újabb és újabb bizonyíték kell, mert a bizonytalanság benned van."
+    gyik:
+      - k: "A partnerem múltja miatt vagyok féltékeny. Mit tegyek?"
+        v: "A múlt nem fenyegeti a kapcsolatotokat, az összehasonlítás viszont gyötör. Ne kérdezz részleteket, mert azokból képek lesznek. Inkább azt kérdezd meg magadtól, mitől félsz. Ha a gondolatok nem hagynak nyugodni, pszichológus segíthet."
+      - k: "Jogos a féltékenységem, ha a partnerem flörtöl?"
+        v: "Az érzésed valós. A kérdés az, miben állapodtatok meg. Beszéljétek meg, nálatok mi fér bele, és mi nem, mert erről a párok ritkán egyeznek meg kimondva."
+      - k: "Hogyan nyugtassam meg a féltékeny partneremet úgy, hogy ne adjam fel magam?"
+        v: "Adj megerősítést, és húzz határt az ellenőrzésnél. Például: „Szívesen elmondom, merre járok. A telefonomat nem adom oda.”"
+    gyakorlat:
+      cim: "Mi van a féltékenység alatt"
+      tipus: reflexio
+      perc: 10
+      lepesek:
+        - "Idézz fel egy friss helyzetet, és írd le tényszerűen, mi történt."
+        - "Írd le, milyen történetet meséltél magadnak róla."
+        - "Fejezd be a mondatot: „Attól félek, hogy…”"
+        - "Írj egy kérést a partnerednek, amely megerősítést kér, és semmit nem tilt."
+    kviz:
+      - k: "Melyik féltékenység járt együtt rosszabb kapcsolati minőséggel?"
+        v: ["A szorongó, gyanakvó féltékenység", "A reaktív féltékenység", "Egyik sem"]
+        helyes: 0
+        m: "A reaktív féltékenység valós helyzetre válaszol, és a kapcsolatnak nem árt."
+      - k: "Minek a jele, ha valaki megszabja, kivel találkozhat a partnere?"
+        v: ["Az erős szerelemnek", "A jó kommunikációnak", "A kontrollnak, amely kapcsolati erőszak előjele lehet"]
+        helyes: 2
+        m: "A tiltás és az elszigetelés nem a szeretet kifejezése."
+      - k: "Miért nem segít tartósan a partner telefonjának ellenőrzése?"
+        v: ["Mert a telefonban úgysincs semmi", "Mert a rövid megnyugvás után még több bizonyosságot kívánsz", "Mert a partner előbb-utóbb észreveszi"]
+        helyes: 1
+        m: "Az ellenőrzés a szorongást táplálja."
+    szakember:
+      mikor:
+        - "A féltékeny gondolatok naponta gyötörnek, és nem tudod leállítani őket."
+        - "Ellenőrzöl, követsz vagy tiltasz, és nem tudod abbahagyni."
+        - "A partnered féltékenysége miatt félsz, vagy elszigetelődtél a barátaidtól."
+      kihez: "Pszichológus (kognitív viselkedésterápia) vagy párterapeuta. Kontroll és fenyegetés esetén NANE segélyvonal: 06 80 505 101."
+    fogalmak:
+      - ["Reaktív féltékenység", "Valós eseményre, például a partner flörtjére adott érzelmi válasz."]
+      - ["Szorongó féltékenység", "Gyanakvás és rágódás a partner lehetséges hűtlenségén, valós ok nélkül."]
+      - ["Kényszerítő kontroll", "Olyan viselkedésminta, amellyel valaki ellenőrzi, korlátozza és elszigeteli a partnerét."]
+    kapcsolodo: [L15, L34, L43, L46]
+    forrasok:
+      - "Buunk BP (1997). Personality, birth order and attachment styles as related to various types of jealousy. Personality and Individual Differences, 23(6), 997–1006."
+      - "Barelds DPH, Dijkstra P (2006). Reactive, anxious and possessive forms of jealousy and their relation to relationship quality among heterosexuals and homosexuals. Journal of Homosexuality, 51(3), 183–198. | https://pubmed.ncbi.nlm.nih.gov/17135120/"
+      - "Barelds DPH, Barelds-Dijkstra P (2007). Relations between different types of jealousy and self and partner perceptions of relationship quality. Clinical Psychology & Psychotherapy, 14(3), 176–188."
+      - "Muise A, Christofides E, Desmarais S (2009). More information than you ever wanted: does Facebook bring out the green-eyed monster of jealousy? CyberPsychology & Behavior, 12(4), 441–444."
+      - "Stark E (2007). Coercive Control: How Men Entrap Women in Personal Life. New York: Oxford University Press."
+
+  - id: L46
+    slug: hutlenseg
+    cim: "Hűtlenség: miért történik, és mi jön utána"
+    osszefoglalo: "A megcsalás gyakori, és többféle okból történik. A kapcsolat utána véget érhet, és újra is épülhet, ha a titok kiderül, és mindketten dolgoztok rajta."
+    kulcspontok:
+      - "Egy amerikai országos felmérésben a valaha házas férfiak 20%-a, a nők 13%-a számolt be házasságon kívüli szexről."
+      - "Az indítékok sokfélék: düh, elhanyagoltság, önértékelés, változatosság, alkalom. Jó kapcsolatban is megtörténik."
+      - "A helyreállás három szakasza: a megrázkódtatás kezelése, a megértés, majd a döntés a folytatásról."
+      - "Egy kis párterápiás vizsgálatban a feltárt hűtlenségű párok többsége öt év múlva is együtt volt."
+    szakaszok:
+      - cim: "Mennyire gyakori, és mi számít annak"
+        szoveg: |
+          Az amerikai Általános Társadalmi Felmérés adatai szerint a valaha házasságban élt férfiak 20%-a és a nők 13%-a mondta, hogy a házassága alatt volt szexuális kapcsolata mással.
+
+          Azt, hogy mi számít hűtlenségnek, a párok ritkán beszélik meg. Van, akinél a csók már az, van, akinél az üzenetváltás is, és van, akinél a szex nélküli, titkolt érzelmi kötődés fáj a legjobban. A hűtlenség lényege a megállapodás megszegése és a titok. Ezért érdemes kimondani, nálatok hol a határ.
+
+          A korábbi hűtlenség kockázati tényező. Egy 484 főt két egymást követő kapcsolatán át követő vizsgálatban azoknál, akik az elsőben megcsalták a partnerüket, háromszoros volt az esélye, hogy a következőben is megteszik. A kockázat azonban nem végzet, sokan nem ismétlik meg.
+      - cim: "Miért történik"
+        szoveg: |
+          Egy amerikai vizsgálatban 495, többségében fiatal felnőtt válaszolt arra, miért csalta meg a partnerét. A kutatók nyolc indítékot azonosítottak: düh, önértékelés, a szerelem hiánya, alacsony elköteleződés, változatosság iránti igény, elhanyagoltság, szexuális vágy, és a helyzet adta alkalom, például alkohol vagy utazás.
+
+          Ezek egy része a kapcsolatról szól: az elhanyagoltság, a düh, a kihűlt szerelem. Más része arról, aki megcsal: az önbecsülését akarja helyreállítani, újdonságot keres, vagy egyszerűen adódott egy helyzet. Esther Perel párterapeuta leírása szerint a megcsaló sokszor önmaga egy elveszettnek hitt részét keresi, és kevésbé a másik embert.
+
+          A magyarázat nem felmentés. A megállapodást az szegte meg, aki megcsalt, és a felelősség az övé akkor is, ha a kapcsolatban mindkettőtöknek volt mit javítani.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "495 megcsalást elkövető felnőtt nyolcféle indítékot nevezett meg: düh, önértékelés, a szerelem hiánya, alacsony elköteleződés, változatosság, elhanyagoltság, szexuális vágy és a helyzet (Selterman és mtsai, 2019)."
+      - cim: "Mi jön utána"
+        szoveg: |
+          A felfedezés megrázkódtatás. Akit megcsaltak, annál gyakoriak a betörő képek, az alvászavar és az állandó készenlét. Ez hetekig, hónapokig tart.
+
+          A kutatók által kidolgozott helyreállítási modell három szakaszból áll. Az elsőben a megrázkódtatást kell kezelni: a viszonynak véget kell érnie, határok kellenek, és nagy döntést ilyenkor nem érdemes hozni. Ha volt védekezés nélküli szex, szűrés is kell. A másodikban a megértés következik: mi vezetett ide. Aki megcsalt, őszintén válaszol, és vállalja a felelősséget. A harmadik a döntés arról, hogy együtt folytatjátok-e. A megbocsátás itt azt jelenti, hogy a düh már nem irányítja az életedet. A felejtés nem feltétele.
+
+          Egy párterápiás vizsgálat öt éven át követte a párokat. Ahol a hűtlenség kiderült, a párok 43%-a vált el, a hűtlenséggel nem érintett pároknál 23%. Ahol titokban maradt, öt párból négy elvált. A minta kicsi volt, 19 érintett pár, ezért ez óvatosan kezelendő. Annyit mégis jelez, hogy a titokkal a terápia sem tud mit kezdeni.
+    tevhitek:
+      - tevhit: "Csak a boldogtalan kapcsolatból csalnak ki."
+        teny: "Az indítékok egy része nem a kapcsolatról szól: önértékelés, változatosság, a helyzet adta alkalom. Megcsalás jól működő kapcsolatban is történik."
+      - tevhit: "Megcsalás után a kapcsolatnak vége."
+        teny: "A párterápiás vizsgálatban a feltárt hűtlenségű párok többsége öt év múlva is együtt volt, és az együtt maradók elégedettsége nem maradt el a többi párétól."
+    gyik:
+      - k: "Megcsaltam a páromat. El kell mondanom?"
+        v: "Erre nincs mindenkire érvényes válasz. Az őszinteség mellett szól, hogy a partnerednek joga van a saját életéről és egészségéről a tények ismeretében dönteni, és a titok a kapcsolatot is terheli. Ha elmondod, zárd le előbb a viszonyt, vállald a felelősséget, és kerüld a részletező leírásokat. Párterapeuta segít felkészülni."
+      - k: "Megcsaltak. Mennyi részletet kérdezzek?"
+        v: "A tények segítenek: ki volt, mióta tartott, vége van-e, volt-e védekezés. A szexuális részletekből képek lesznek, amelyek később gyötörnek. Mielőtt kérdezel, gondold végig, mire kell a válasz."
+      - k: "Mennyi idő a helyreállás?"
+        v: "A terapeuták tapasztalata szerint egy-két év, hullámzó menettel. A jó hetek után jöhet visszaesés, és ez a folyamat része."
+    gyakorlat:
+      cim: "Sebezhető pontok"
+      tipus: reflexio
+      perc: 15
+      lepesek:
+        - "Írd le, mikor érezted utoljára elhanyagolva magad a kapcsolatban, és szóltál-e róla."
+        - "Írd le, milyen helyzetekben vagy a leginkább kitéve a kísértésnek: alkohol, utazás, egy bizonyos ismerős, online beszélgetések."
+        - "Fogalmazd meg, mit teszel ezekben a helyzetekben."
+        - "Válassz egy hiányt, amelyet ezen a héten szóba hozol a partnerednél."
+    kviz:
+      - k: "A valaha házas férfiak és nők mekkora része számolt be házasságon kívüli szexről az amerikai felmérésben?"
+        v: ["50% és 45%", "20% és 13%", "3% és 1%"]
+        helyes: 1
+        m: "Az Általános Társadalmi Felmérés adatai szerint."
+      - k: "Mi a helyreállás első szakaszának feladata?"
+        v: ["A teljes megbocsátás", "A döntés a válásról", "A megrázkódtatás kezelése: a viszony lezárása, határok, öngondoskodás"]
+        helyes: 2
+        m: "Nagy döntést az első hetekben nem érdemes hozni."
+      - k: "Mit mutatott a párterápiás vizsgálat a titokban maradt hűtlenségről?"
+        v: ["Ezeknek a pároknak a többsége elvált", "Ezek a párok lettek a legelégedettebbek", "Nem volt különbség a többi párhoz képest"]
+        helyes: 0
+        m: "Öt ilyen párból négy elvált. A minta kicsi volt."
+    szakember:
+      mikor:
+        - "A felfedezés óta nem alszol, nem eszel, nem tudsz dolgozni."
+        - "Hónapok óta ugyanazokat a köröket futjátok vádaskodás és védekezés között."
+        - "Nem tudod eldönteni, maradj-e, és ez felőröl."
+      kihez: "Hűtlenséggel foglalkozó párterapeuta. Egyéni terápia annak is segít, aki megcsalt, és annak is, akit megcsaltak."
+    fogalmak:
+      - ["Hűtlenség", "A pár kimondott vagy hallgatólagos megállapodásának megszegése szexuális vagy érzelmi kapcsolattal."]
+      - ["Érzelmi viszony", "Szexuális érintkezés nélküli, titkolt, bensőséges kapcsolat valaki mással."]
+    kapcsolodo: [L19, L34, L45, L47]
+    forrasok:
+      - "Wang W (2018). Who cheats more? The demographics of infidelity in America. Institute for Family Studies. | https://ifstudies.org/blog/who-cheats-more-the-demographics-of-cheating-in-america"
+      - "Selterman D, Garcia JR, Tsapelas I (2019). Motivations for extradyadic infidelity revisited. Journal of Sex Research, 56(3), 273–286."
+      - "Knopp K, Scott S, Ritchie L, Rhoades GK, Markman HJ, Stanley SM (2017). Once a cheater, always a cheater? Serial infidelity across subsequent relationships. Archives of Sexual Behavior, 46(8), 2301–2311."
+      - "Gordon KC, Baucom DH, Snyder DK (2004). An integrative intervention for promoting recovery from extramarital affairs. Journal of Marital and Family Therapy, 30(2), 213–231."
+      - "Marín RA, Christensen A, Atkins DC (2014). Infidelity and behavioral couple therapy: relationship outcomes over 5 years following therapy. Couple and Family Psychology: Research and Practice, 3(1), 1–12."
+      - "Perel E (2017). The State of Affairs: Rethinking Infidelity. New York: Harper."
+
+  - id: L47
+    slug: intimitas
+    cim: "Intimitás és sebezhetőség"
+    osszefoglalo: "A közelség abból épül, hogy megmutatsz magadból valamit, és a másik értően fogadja. A szexben ez azt jelenti, hogy látszani mersz."
+    kulcspontok:
+      - "Az intimitás folyamat: önfeltárásból és a partner értő, elfogadó válaszából jön létre."
+      - "Az érzések megosztása közelebb hoz, mint a tények megosztása."
+      - "Egy jó együttlét hatása nagyjából 48 órán át érezhető, és a kapcsolattal való elégedettséget is erősíti."
+      - "A sebezhetőség kockázattal jár. Biztonságos kapcsolatban megéri vállalni, bántalmazóban nem."
+    szakaszok:
+      - cim: "Miből lesz a közelség"
+        szoveg: |
+          A kutatók az intimitást folyamatként írják le, amely két lépésből áll. Az egyik fél megoszt valami személyeset. A másik úgy válaszol, hogy az első megértve, elfogadva és fontosnak érzi magát. Ha a válasz elmarad, vagy elutasító, a közelség csökken, és legközelebb kevesebbet mutatsz meg.
+
+          Egy naplós vizsgálatban a résztvevők egy-két héten át minden hosszabb beszélgetésük után feljegyezték, mit osztottak meg, és hogyan fogadta a másik. A közelség érzését az önfeltárás és a partner értő válasza együtt jelezte előre. Az érzések megosztása többet számított, mint a tényeké.
+
+          Egy másik kísérletben egymásnak ismeretlen emberek 45 percen át egyre személyesebb kérdésekre válaszoltak kölcsönösen. A végén közelebb érezték magukat egymáshoz, mint azok, akik ugyanennyi ideig hétköznapi témákról beszélgettek. A közelséget tehát kevésbé az együtt töltött idő hozza létre, inkább az, hogy mit mutattok meg egymásnak.
+      - cim: "Intimitás a szexben"
+        szoveg: |
+          A szexben az intimitás azt jelenti, hogy jelen vagy, és látszol: a vágyad, az örömöd, a bizonytalanságod is. Ide tartozik a szemkontaktus, a hang, az, hogy kimondod, mi jó, és az is, hogy megmutatod, ha valami nem megy.
+
+          Az ellentéte az, amikor kívülről figyeled magad: jól nézel-e ki, elég jól csinálod-e. Ez a megfigyelő állás megvéd a szégyentől, és közben elvágja az élménytől és a másiktól is.
+
+          A közelség az együttlét után is épül. Friss házasok két naplós vizsgálatában a szexuális elégedettség az együttlét után 48 órával is magasabb volt. Akiknél ez az utóhatás erősebb volt, azok négy-hat hónappal később is elégedettebbek voltak a házasságukkal. Más vizsgálatok szerint az együttlét utáni összebújás és beszélgetés szintén nagyobb elégedettséggel jár.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Friss házasoknál a szexuális elégedettség az együttlét után 48 órával is magasabb volt, és az erősebb utóhatás hónapokkal később nagyobb házassági elégedettséggel járt (Meltzer és mtsai, 2017)."
+      - cim: "Miért nehéz, és hogyan gyakorold"
+        szoveg: |
+          A megmutatkozás kockázatos: a másik elutasíthat, kinevethet, vagy később felhasználhatja ellened. Akit gyerekként megszégyenítettek az érzéseiért, vagy akit egy korábbi partnere megbántott, az megtanulta, hogy biztonságosabb rejtve maradni.
+
+          Kezdd kicsiben. Mondj egy mondattal többet, mint szoktál: mi esett jól, mitől tartottál, mire vágynál.
+
+          Amikor a másik oszt meg valamit, figyelj, köszönd meg, és ne javítsd ki. A viccel elütött vagy tanáccsal lezárt vallomás után a másik legközelebb hallgatni fog.
+
+          Nem kell mindent megosztanod. A magánszféra és a titok két külön dolog: a gondolataid egy része a tiéd maradhat, attól még nem hazudsz.
+
+          Mindennek a biztonság a feltétele. Ha a partnered rendszeresen kigúnyol, vagy ellened fordítja, amit elmondasz, akkor a gond a biztonsággal van. Ilyen helyzetben a visszahúzódás észszerű önvédelem.
+    tevhitek:
+      - tevhit: "A jó szexhez nem kell beszélni, a testek tudják a dolgukat."
+        teny: "A kutatások szerint azok a párok elégedettebbek, akik elmondják egymásnak, mit szeretnek. A kimondatlan elvárás ritkán teljesül."
+      - tevhit: "A sebezhetőség gyengeség."
+        teny: "Megmutatni a vágyadat vagy a bizonytalanságodat bátorság kell hozzá, és ez teszi lehetővé, hogy a másik valóban megismerjen."
+    gyik:
+      - k: "Nehezen mutatom ki, mit érzek szex közben. Hogyan kezdjem?"
+        v: "A legkisebb lépéssel: engedd, hogy a légzésed és a hangod hallatsszon, és mondj ki egy-egy szót, például azt, hogy „ez jó”. Később jöhet egy mondat arról, mit szeretnél."
+      - k: "A partnerem bezárkózik, ha érzésekről kérdezem. Mit tegyek?"
+        v: "Kérdezz kisebbet, és inkább séta vagy autózás közben, amikor nem kell egymás szemébe nézni. Kezdd a saját megosztásoddal, és értékeld a kis lépést is. A faggatás az ellenkezőjét éri el."
+      - k: "Lehet túl sok a közelség?"
+        v: "Igen. A vágyhoz távolság is kell: saját tér, saját élet. Erről szól az „Önállóság a kapcsolatban” lecke."
+    gyakorlat:
+      cim: "Három kérdés"
+      tipus: paros
+      perc: 20
+      lepesek:
+        - "Üljetek le egymással szemben, telefon nélkül."
+        - "Felváltva válaszoljatok: Mikor érezted magad a legközelebb hozzám az elmúlt hónapban? Mit nem mertem még elmondani neked a szexről? Mit szeretnék gyakrabban hallani tőled?"
+        - "Aki hallgat, csak ennyit mond: „Köszönöm, hogy elmondtad.”"
+        - "Zárásként két percig nézzetek egymás szemébe szó nélkül. További kérdéseket a Beszélgetésindító kártyák között találtok."
+    kviz:
+      - k: "Mi kell az intimitás kialakulásához a kutatók modellje szerint?"
+        v: ["Sok együtt töltött idő", "Közös hobbi", "Önfeltárás és a partner értő válasza"]
+        helyes: 2
+        m: "Ha a válasz elmarad vagy elutasító, a közelség csökken."
+      - k: "Meddig volt kimutatható az együttlét utóhatása a friss házasok vizsgálatában?"
+        v: ["Nagyjából 48 óráig", "Nagyjából 10 percig", "Két hétig"]
+        helyes: 0
+        m: "Az erősebb utóhatás hónapokkal később nagyobb házassági elégedettséggel járt."
+      - k: "Minek a megosztása hozott közelebb a naplós vizsgálat szerint?"
+        v: ["A tényeké", "Az érzéseké", "A napi teendőké"]
+        helyes: 1
+        m: "Az érzések megosztása többet számított, mint a tényeké."
+    szakember:
+      mikor:
+        - "A közelségtől rendszeresen szorongsz vagy menekülsz."
+        - "Amit megosztasz, azt a partnered kigúnyolja, vagy ellened fordítja."
+        - "Évek óta nem tudtok személyes dolgokról beszélni egymással."
+      kihez: "Párterapeuta vagy egyéni pszichoterápia. Megalázás és fenyegetés esetén NANE segélyvonal: 06 80 505 101."
+    fogalmak:
+      - ["Értő válasz", "Olyan reakció, amelyből a másik azt érzi, hogy megértették, elfogadták, és törődnek vele."]
+      - ["Utóhatás", "Az együttlét után egy-két napig megmaradó szexuális elégedettség."]
+    kapcsolodo: [L14, L17, L43, L48]
+    forrasok:
+      - "Reis HT, Shaver P (1988). Intimacy as an interpersonal process. In: Duck S (szerk.), Handbook of Personal Relationships (367–389). Chichester: Wiley."
+      - "Laurenceau JP, Barrett LF, Pietromonaco PR (1998). Intimacy as an interpersonal process: the importance of self-disclosure, partner disclosure, and perceived partner responsiveness in interpersonal exchanges. Journal of Personality and Social Psychology, 74(5), 1238–1251."
+      - "Aron A, Melinat E, Aron EN, Vallone RD, Bator RJ (1997). The experimental generation of interpersonal closeness: a procedure and some preliminary findings. Personality and Social Psychology Bulletin, 23(4), 363–377."
+      - "Meltzer AL, Makhanova A, Hicks LL, French JE, McNulty JK, Bradbury TN (2017). Quantifying the sexual afterglow: the lingering benefits of sex and their implications for pair-bonded relationships. Psychological Science, 28(5), 587–598."
+      - "Muise A, Giang E, Impett EA (2014). Post sex affectionate exchanges promote sexual and relationship satisfaction. Archives of Sexual Behavior, 43(7), 1391–1402."
+      - "MacNeil S, Byers ES (2009). Role of sexual self-disclosure in the sexual satisfaction of long-term heterosexual couples. Journal of Sex Research, 46(1), 3–14."
+
+  - id: L48
+    slug: onallosag
+    cim: "Önállóság a kapcsolatban"
+    osszefoglalo: "A vágyhoz közelség és távolság egyaránt kell. Aki a kapcsolatban is megőrzi önmagát, az a másikat is újra meg újra fel tudja fedezni."
+    kulcspontok:
+      - "A differenciáltság az a képesség, hogy közel maradsz valakihez, és közben megtartod a saját álláspontodat és nyugalmadat."
+      - "Tartós kapcsolatban a vágyat a megszokás és a szerepekbe merevedés koptatja."
+      - "A közös újdonság és a saját élet egyaránt táplálja a vágyat."
+      - "Az önállóság mást jelent, mint a távolságtartás: biztonságos kötődés mellett működik jól."
+    szakaszok:
+      - cim: "Mit jelent a differenciáltság"
+        szoveg: |
+          A fogalom Murray Bowen családterapeutától származik. Két képességet foglal magában. Az egyik az, hogy meg tudod különböztetni, amit gondolsz, attól, amit érzel, és a másik hangulata nem sodor el. A másik az, hogy a saját álláspontodat akkor is képviseled, ha a partnered mást gondol, és közben kapcsolatban maradsz vele.
+
+          Ahol ez hiányzik, ott kétféle minta alakul ki. Az egybeolvadásban a felek mindenben egyetértést várnak, a különbség fenyegetésnek hat, és mindketten a másik jóváhagyásából élnek. Az érzelmi elvágásban valaki úgy védi magát, hogy visszahúzódik.
+
+          David Schnarch szexuálterapeuta ezt a szexre alkalmazta. Leírása szerint az a közelség tartós, amelyben meg tudod mutatni magad akkor is, ha nem tudod előre, hogy a másik helyesli-e. Aki csak akkor mer megszólalni, ha biztos a jóváhagyásban, az egyre kevesebbet mutat meg magából.
+
+          Ez klinikai megfigyelésekre épülő modell, kevés vizsgálat ellenőrizte. Egy portugál felmérésben a differenciáltabb embereknek nagyobb volt a vágyuk, és elégedettebbek voltak a kapcsolatukkal.
+      - cim: "Miért koptatja a megszokás a vágyat"
+        szoveg: |
+          A biztonság és az ismerősség a kötődésnek jót tesz. A vágy viszont ott ébred, ahol a másikban van valami, amit még nem ismersz.
+
+          Egy amerikai vizsgálatban 19 házas nőt kérdeztek arról, miért csökkent a vágyuk a házasságuk során. Három okot neveztek meg. Az első a kapcsolat intézménnyé válása: a szex elérhető lett, és kötelességnek kezdett hatni. A második a túlzott megszokás: a partner kiszámíthatóvá vált, az együttlét forgatókönyve nem változott. A harmadik a szerepek: anyaként, feleségként és a háztartás szervezőjeként nem érezték magukat szexuális lénynek.
+
+          A terapeuták megfigyelése szerint sokan akkor kívánják leginkább a párjukat, amikor az elemében van: előad, sportol, másokkal beszélget, és egy pillanatra idegenként látják.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "19 házas nő három dologgal magyarázta a vágya csökkenését: a kapcsolat intézménnyé válásával, a túlzott megszokással és azzal, hogy a szerepeiből kikopott a szexualitás (Sims és Meana, 2010)."
+      - cim: "A gyakorlatban"
+        szoveg: |
+          Tarts meg valamit, ami csak a tiéd: barátokat, sportot, egy tervet, egyedül töltött időt. Aki a saját életéből hoz haza élményt, az érdekesebb a másiknak, és ő maga is jobban érzi magát.
+
+          Mondd ki, amit szeretnél, akkor is, ha a partnered talán mást akar. Az ő csalódottsága kibírható, és őszintébb alapot ad, mint a csendes alkalmazkodás.
+
+          Amikor a másik feszült, kérdezd meg, mire van szüksége, és ne vedd át a hangulatát. Mellette maradhatsz úgy is, hogy közben nyugodt vagy.
+
+          Csináljatok együtt újat. Egy kísérletben azok a párok, akik hét percig új, mozgalmas közös feladatot végeztek, utána jobbnak ítélték a kapcsolatukat, mint akik megszokott feladatot kaptak.
+
+          Nézd meg a párodat olyan helyzetben, ahol elemében van.
+
+          Az önállóság nem jelent közönyt. A másik akkor tud elengedni, ha biztos benne, hogy visszajössz. A saját élet a biztonságos kötődésre épül.
+    tevhitek:
+      - tevhit: "Az igazi pár mindent együtt csinál, és mindenben egyetért."
+        teny: "A teljes egybeolvadás biztonságot ad, a vágyat viszont gyengíti. A másikat a különbség és a saját élet teszi érdekessé."
+      - tevhit: "Ha több saját időt kér, távolodik tőlem."
+        teny: "A saját tér iránti igény többnyire a feltöltődésről szól. Aki megkapja, az szívesebben tér vissza."
+    gyik:
+      - k: "Hogyan kérjek saját időt úgy, hogy ne bántsam meg?"
+        v: "Mondd meg, mire kell, és mikor leszel újra vele. Például: „Szombat délelőtt egyedül szeretnék lenni, délután a tiéd vagyok.”"
+      - k: "Már mindent tudunk egymásról. Hogyan legyen újra izgalmas?"
+        v: "Senkit nem lehet teljesen ismerni. Kérdezz olyat, amit még soha, csináljatok együtt újat, és nézd meg őt ott, ahol elemében van. A Beszélgetésindító kártyák ehhez adnak kérdéseket."
+      - k: "A partnerem hangulata azonnal átragad rám. Mit tegyek?"
+        v: "Vedd észre, és mondd ki magadban: ez az ő érzése. Lélegezz lassan, és kérdezd meg, mire van szüksége. Segíteni akkor tudsz, ha te magad nyugodt maradsz."
+    gyakorlat:
+      cim: "Valami új, valami saját"
+      tipus: paros
+      perc: 30
+      lepesek:
+        - "Külön-külön írjatok fel három dolgot, amit még soha nem csináltatok együtt, és kíváncsiak vagytok rá."
+        - "Válasszatok egyet, amely mindkettőtöknek új, és kicsit kihívás is."
+        - "Írjátok be a naptárba két héten belülre."
+        - "Mindketten tervezzetek a hétre egy programot egyedül vagy a saját barátaitokkal, és meséljetek róla egymásnak."
+    kviz:
+      - k: "Mit jelent a differenciáltság?"
+        v: ["Közel maradni úgy, hogy megtartod a saját álláspontodat és nyugalmadat", "Érzelmi távolságot tartani a partnertől", "Mindenben egyetérteni a partnerrel"]
+        helyes: 0
+        m: "A közelség és az önállóság együtt alkotja."
+      - k: "Mit találtak abban a kísérletben, amelyben párok új, mozgalmas közös feladatot kaptak?"
+        v: ["Többet veszekedtek utána", "Jobbnak ítélték a kapcsolatukat, mint a megszokott feladatot végzők", "Nem volt különbség"]
+        helyes: 1
+        m: "A közös újdonság a kapcsolat megítélését is javítja."
+      - k: "Mivel magyarázták a megkérdezett házas nők a vágyuk csökkenését?"
+        v: ["A túl kevés közös idővel", "A partner külsejének változásával", "A megszokással, a kapcsolat intézménnyé válásával és a szerepekkel"]
+        helyes: 2
+        m: "A 19 nővel készült interjúk három visszatérő témája ez volt."
+    szakember:
+      mikor:
+        - "Úgy érzed, feloldódtál a kapcsolatban, és már nem tudod, te mit szeretnél."
+        - "A partnered nem engedi, hogy saját barátaid és programjaid legyenek."
+        - "A közelségről és a távolságról szóló viták állandósultak."
+      kihez: "Párterapeuta vagy egyéni pszichoterápia. Ha a partnered elszigetel vagy tilt, NANE segélyvonal: 06 80 505 101."
+    fogalmak:
+      - ["Differenciáltság", "Az a képesség, hogy valaki érzelmileg közel marad másokhoz, és közben megőrzi a saját gondolatait és nyugalmát."]
+      - ["Egybeolvadás", "Olyan kapcsolati állapot, amelyben a felek érzései és döntései annyira összefonódnak, hogy az önálló álláspont fenyegetésnek hat."]
+    kapcsolodo: [L16, L18, L43, L47]
+    forrasok:
+      - "Bowen M (1978). Family Therapy in Clinical Practice. New York: Jason Aronson."
+      - "Schnarch D (2009). Intimacy & Desire: Awaken the Passion in Your Relationship. New York: Beaufort Books."
+      - "Ferreira LC, Narciso I, Novo RF, Pereira CR (2014). Predicting couple satisfaction: the role of differentiation of self, sexual desire and intimacy in heterosexual individuals. Sexual and Relationship Therapy, 29(4), 390–404."
+      - "Sims KE, Meana M (2010). Why did passion wane? A qualitative study of married women's attributions for declines in sexual desire. Journal of Sex & Marital Therapy, 36(4), 360–380."
+      - "Aron A, Norman CC, Aron EN, McKenna C, Heyman RE (2000). Couples' shared participation in novel and arousing activities and experienced relationship quality. Journal of Personality and Social Psychology, 78(2), 273–284."
+      - "Perel E (2006). Mating in Captivity: Reconciling the Erotic and the Domestic. New York: HarperCollins."

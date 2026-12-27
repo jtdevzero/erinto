@@ -1,0 +1,340 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lecke.schema.json",
+  "title": "Lecke",
+  "description": "Egy lecke teljes tartalma. A felület minden nézete (kurzus, tudástár, kvíz, fogalomtár) ebből az egy rekordból épül.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "slug",
+    "piller",
+    "sorrend",
+    "cim",
+    "perc",
+    "osszefoglalo",
+    "kulcspontok",
+    "szakaszok",
+    "tevhitek",
+    "gyik",
+    "gyakorlat",
+    "kviz",
+    "szakember",
+    "fogalmak",
+    "kapcsolodo",
+    "forrasok",
+    "felulvizsgalva"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^L[0-9]{2}$",
+      "description": "Állandó azonosító, pl. L07. Soha nem változik."
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "URL-barát név ékezet nélkül."
+    },
+    "piller": {
+      "type": "string",
+      "enum": [
+        "test",
+        "vagy",
+        "kommunikacio",
+        "egeszseg",
+        "technika",
+        "sokfeleseg",
+        "eletszakaszok",
+        "melyebb"
+      ],
+      "description": "A pillér azonosítója (lásd tartalom.json / pillerek)."
+    },
+    "sorrend": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Sorszám a pilléren belül."
+    },
+    "cim": {
+      "type": "string",
+      "maxLength": 80
+    },
+    "perc": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Becsült olvasási idő percben, kvíz nélkül."
+    },
+    "osszefoglalo": {
+      "type": "string",
+      "description": "1–2 mondat. Listanézetben és a lecke tetején jelenik meg."
+    },
+    "kulcspontok": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "string"
+      },
+      "description": "A lecke elvihető állításai. Jó ismétlőkártyának is."
+    },
+    "szakaszok": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "cim",
+          "bekezdesek"
+        ],
+        "properties": {
+          "cim": {
+            "type": "string"
+          },
+          "bekezdesek": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "kiemeles": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "tipus",
+              "szoveg"
+            ],
+            "properties": {
+              "tipus": {
+                "type": "string",
+                "enum": [
+                  "tipp",
+                  "figyelem",
+                  "kutatas"
+                ],
+                "description": "tipp = gyakorlati tanács; figyelem = biztonsági vagy egészségügyi figyelmeztetés; kutatas = konkrét kutatási adat."
+              },
+              "szoveg": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "abrak": {
+      "type": "array",
+      "description": "Ábrajavaslatok a tervezőnek. Nem kész kép, hanem leírás arról, mit mutasson az ábra. Mindig sematikus, nem fotó.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "cim",
+          "leiras"
+        ],
+        "properties": {
+          "cim": {
+            "type": "string"
+          },
+          "leiras": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "tevhitek": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "tevhit",
+          "teny"
+        ],
+        "properties": {
+          "tevhit": {
+            "type": "string"
+          },
+          "teny": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "gyik": {
+      "type": "array",
+      "minItems": 3,
+      "description": "Kérdés–válasz párok. Ezekből épül a tudástár.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kerdes",
+          "valasz"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^L[0-9]{2}-K[0-9]+$"
+          },
+          "kerdes": {
+            "type": "string"
+          },
+          "valasz": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "gyakorlat": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cim",
+        "tipus",
+        "perc",
+        "lepesek"
+      ],
+      "properties": {
+        "cim": {
+          "type": "string"
+        },
+        "tipus": {
+          "type": "string",
+          "enum": [
+            "egyeni",
+            "paros",
+            "reflexio"
+          ],
+          "description": "egyeni = egyedül végezhető; paros = partnerrel; reflexio = írásos önvizsgálat."
+        },
+        "perc": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lepesek": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "kviz": {
+      "type": "array",
+      "minItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "kerdes",
+          "valaszok",
+          "helyes",
+          "magyarazat"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^L[0-9]{2}-Q[0-9]+$"
+          },
+          "kerdes": {
+            "type": "string"
+          },
+          "valaszok": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 4,
+            "items": {
+              "type": "string"
+            }
+          },
+          "helyes": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "A helyes válasz indexe a valaszok tömbben, 0-tól számolva. A felület keverheti a sorrendet."
+          },
+          "magyarazat": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "szakember": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mikor",
+        "kihez"
+      ],
+      "properties": {
+        "mikor": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          },
+          "description": "Jelek, amelyeknél már nem elég az olvasás."
+        },
+        "kihez": {
+          "type": "string"
+        }
+      }
+    },
+    "fogalmak": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "fogalom",
+          "meghatarozas"
+        ],
+        "properties": {
+          "fogalom": {
+            "type": "string"
+          },
+          "meghatarozas": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "kapcsolodo": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^L[0-9]{2}$"
+      },
+      "description": "Kapcsolódó leckék azonosítói."
+    },
+    "forrasok": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "hivatkozas"
+        ],
+        "properties": {
+          "hivatkozas": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "felulvizsgalva": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "A tartalom utolsó átnézésének dátuma."
+    }
+  }
+}

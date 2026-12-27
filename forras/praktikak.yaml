@@ -1,0 +1,555 @@
+# Praktikák: rövid, kipróbálható tippek. Minden tétel azonosítója állandó, a kedvencek erre épülnek.
+# kinek: egyeni | paros | mind. lecke: a kapcsolódó leckék. eszkoz: kapcsolódó eszköz azonosítója. lepesek: ellenőrzőlista.
+
+kategoriak:
+  - {id: hangulat, cim: "Hangulat és ráhangolódás", piller: vagy}
+  - {id: erintes, cim: "Érintés, csók, masszázs", piller: technika}
+  - {id: kez-vulva, cim: "Kézzel: vulva és csikló", piller: technika}
+  - {id: kez-penisz, cim: "Kézzel: pénisz és here", piller: technika}
+  - {id: oralis, cim: "Orális szex", piller: technika}
+  - {id: behatolas, cim: "Behatolás és pozíciók", piller: technika}
+  - {id: orgazmus, cim: "Orgazmus", piller: test}
+  - {id: kitartas, cim: "Kitartás és merevedés", piller: egeszseg}
+  - {id: vagy, cim: "Vágy a hosszú kapcsolatban", piller: vagy}
+  - {id: jatekszer, cim: "Játékszerek és síkosító", piller: technika}
+  - {id: analis, cim: "Anális játék", piller: technika}
+  - {id: kaland, cim: "Szerepek, fantázia, újdonság", piller: sokfeleseg}
+  - {id: egyedul, cim: "Egyedül", piller: test}
+  - {id: mondatok, cim: "Kész mondatok", piller: kommunikacio}
+  - {id: kapcsolat, cim: "Bizalom és közelség", piller: melyebb}
+  - {id: utana, cim: "Utána és másnap", piller: kommunikacio}
+  - {id: biztonsag, cim: "Higiénia és biztonság", piller: egeszseg}
+  - {id: helyzetek, cim: "Különleges helyzetek", piller: eletszakaszok}
+  - {id: listak, cim: "Ellenőrzőlisták", piller: egeszseg}
+
+tippek:
+  # ---------------------------------------------------------------- Hangulat és ráhangolódás
+  - {id: hangulat-01, kat: hangulat, kinek: mind, lecke: [L08], eszkoz: gaz-fek, cim: "Vedd le a lábad a fékről",
+     szoveg: "Mielőtt bármit hozzáadnál, vedd el, ami zavar: csukd be az ajtót, tedd el a telefont, állítsd be a fűtést, pakold el a szennyest. A legtöbb embernél a zavaró tényezők kiiktatása többet ér egy újabb ingernél."}
+  - {id: hangulat-02, kat: hangulat, kinek: mind, lecke: [L08], cim: "Húsz perc átmenet",
+     szoveg: "A munkanapból nem lehet egy lépéssel az ágyba érkezni. Egy zuhany, tíz perc beszélgetés vagy egy rövid séta jelzi a testnek, hogy vége a napnak."}
+  - {id: hangulat-03, kat: hangulat, kinek: paros, lecke: [L18], cim: "Az este reggel kezdődik",
+     szoveg: "Egy üzenet napközben, egy hosszabb ölelés indulás előtt, egy mondat arról, hogy várod az estét. A várakozás az izgalom része."}
+  - {id: hangulat-04, kat: hangulat, kinek: mind, cim: "Meleg szoba, meleg láb",
+     szoveg: "Aki fázik, az nehezebben lazul el. Legyen kéznél takaró, és a zokni nyugodtan maradhat."}
+  - {id: hangulat-05, kat: hangulat, kinek: mind, lecke: [L10], cim: "Olyan fény, amelyben jól érzed magad",
+     szoveg: "Sokan a testük miatti aggódás miatt nem tudnak ellazulni. A szűrt fény, egy kislámpa vagy egy gyertya segít, hogy egymásra figyeljetek."}
+  - {id: hangulat-06, kat: hangulat, kinek: mind, cim: "Zene mint időkeret",
+     szoveg: "Egy 30–40 perces lejátszási lista hátteret ad, eltakarja a zajokat, és segít, hogy ne az órát nézd."}
+  - {id: hangulat-07, kat: hangulat, kinek: paros, lecke: [L16], cim: "Előbb beszélgetés, aztán érintés",
+     szoveg: "Ha feszültség van köztetek, a test nem enged. Tíz perc valódi beszélgetés előtte sokszor többet ér bármilyen technikánál."}
+  - {id: hangulat-08, kat: hangulat, kinek: paros, cim: "Közös zuhany",
+     szoveg: "Egyszerre átmenet, érintés és megnyugtatás annak, aki a tisztaság miatt aggódik."}
+  - {id: hangulat-09, kat: hangulat, kinek: paros, lecke: [L11], cim: "Mondjátok ki, hogy ráértek",
+     szoveg: "A sietség fék. Ha kimondjátok, hogy nincs hova sietni, és az orgazmus nem cél, a test könnyebben indul be."}
+  - {id: hangulat-10, kat: hangulat, kinek: mind, lecke: [L06], cim: "Alkoholból egy pohár",
+     szoveg: "Kis mennyiség oldja a gátlást. A több rontja a merevedést, a nedvesedést és az orgazmust, és a beleegyezést is bizonytalanná teszi."}
+  - {id: hangulat-11, kat: hangulat, kinek: mind, lecke: [L06], cim: "Mozgás előtte",
+     szoveg: "Nőkkel végzett vizsgálatokban húsz perc élénk mozgás után a test erősebben válaszolt a szexuális ingerre. Egy rövid edzés után érdemes kipróbálni, rád hogyan hat."}
+
+  # ---------------------------------------------------------------- Érintés, csók, masszázs
+  - {id: erintes-01, kat: erintes, kinek: mind, lecke: [L25], cim: "Lassíts a felére",
+     szoveg: "A legtöbb érintés túl gyors. A simogatásra érzékeny idegrostok a lassú, másodpercenként néhány centiméteres mozdulatra válaszolnak a legjobban."}
+  - {id: erintes-02, kat: erintes, kinek: mind, lecke: [L25], cim: "Négy állítható elem",
+     szoveg: "Minden érintésnek négy változója van: nyomás, tempó, ritmus, hely. Egyszerre csak egyet változtass, így kiderül, melyik számít."}
+  - {id: erintes-03, kat: erintes, kinek: paros, lecke: [L25], cim: "Kívülről befelé",
+     szoveg: "Kezdd a háton, a karon, a combon, és csak aztán közelíts az érzékenyebb területek felé. A várakozás növeli az érzékenységet."}
+  - {id: erintes-04, kat: erintes, kinek: paros, cim: "Kerülgetés",
+     szoveg: "Közelíts az érzékeny területhez, aztán távolodj el tőle. Néhány ilyen kör után a közvetlen érintés sokkal erősebben hat."}
+  - {id: erintes-05, kat: erintes, kinek: paros, lecke: [L17], cim: "Kérdezz két lehetőséggel",
+     szoveg: "A „jó így?” kérdésre szinte mindenki igent mond. Kérdezz inkább így: „Erősebben vagy gyengébben? Gyorsabban vagy lassabban?”"}
+  - {id: erintes-06, kat: erintes, kinek: paros, lecke: [L25], cim: "Nyak, fül, fejbőr, derék",
+     szoveg: "A nemi szerveken kívül ezek és a belső comb a leggyakrabban megnevezett érzékeny területek. Mindenkinek saját térképe van, érdemes közösen felfedezni."}
+  - {id: erintes-07, kat: erintes, kinek: paros, cim: "Csók: előbb kövess, aztán vezess",
+     szoveg: "Néhány másodpercig vedd át a másik tempóját és nyomását, aztán változtass te. A csók attól jó, hogy mindketten alakítjátok."}
+  - {id: erintes-08, kat: erintes, kinek: paros, cim: "Csók mindenhová",
+     szoveg: "A nyak, a váll, a csukló belső oldala és a has is érzékeny az ajak érintésére. A csóknak az együttlét közepén is van helye."}
+  - {id: erintes-09, kat: erintes, kinek: paros, cim: "Tízperces masszázs",
+     szoveg: "Váll, tarkó, fejbőr, talp. A cél a megérkezés. Nem kell, hogy szex legyen belőle, és ezt érdemes ki is mondani."}
+  - {id: erintes-10, kat: erintes, kinek: paros, lecke: [L30], cim: "Olaj és óvszer nem fér össze",
+     szoveg: "A masszázsolaj és a testápoló tönkreteszi a latex óvszert. Ha óvszert használtok, a masszázshoz is vízbázisú vagy szilikonos síkosítót válassz."}
+  - {id: erintes-11, kat: erintes, kinek: paros, lecke: [L14], cim: "Három perc, két kérdés",
+     szoveg: "Az egyik megkérdezi: „Hogyan szeretnéd, hogy megérintselek három percig?” Aztán: „Hogyan szeretnél megérinteni engem három percig?” Utána csere. A játék megtanít kérni és nemet mondani."}
+  - {id: erintes-12, kat: erintes, kinek: paros, cim: "Meleg kéz",
+     szoveg: "Hideg kézzel ne kezdj. Dörzsöld össze a tenyeredet, vagy tartsd előtte meleg víz alá."}
+  - {id: erintes-13, kat: erintes, kinek: paros, cim: "Jég, meleg lehelet, puha anyag",
+     szoveg: "A hőmérséklet és a felület változása új érzetet ad: jégkocka a háton, meleg lehelet a nyakon, selyem a bőrön. Előtte kérdezd meg, szeretné-e."}
+  - {id: erintes-14, kat: erintes, kinek: paros, lecke: [L33], cim: "Szemkötő",
+     szoveg: "Ha a látás kiesik, a bőr érzékenyebb lesz. Először csak néhány percre, és úgy, hogy a másik bármikor levehesse."}
+
+  # ---------------------------------------------------------------- Kézzel: vulva és csikló
+  - {id: kez-vulva-01, kat: kez-vulva, kinek: mind, lecke: [L26], cim: "Előbb nedvesség, aztán érintés",
+     szoveg: "Száraz ujjal a csikló érintése kellemetlen. Használj síkosítót, vagy vidd fel az ujjadra a hüvely saját nedvességét."}
+  - {id: kez-vulva-02, kat: kez-vulva, kinek: mind, lecke: [L26, L01], cim: "Kezdd közvetve",
+     szoveg: "A csikló makkja nagyon érzékeny. Kezdd körülötte és a csuklyán át, és csak akkor érintsd közvetlenül, ha jólesik. Van, aki a közvetlen érintést szereti, és van, akinek az túl erős."}
+  - {id: kez-vulva-03, kat: kez-vulva, kinek: paros, lecke: [L26], cim: "Könnyű nyomás",
+     szoveg: "A legtöbb nő könnyű vagy közepes nyomást szeret, erőset csak kevesen. Ha bizonytalan vagy, kezdd gyengébben, és kérdezz."}
+  - {id: kez-vulva-04, kat: kez-vulva, kinek: mind, lecke: [L26], cim: "Fel-le, körbe, oldalra",
+     szoveg: "Ez a három leggyakoribb mozdulat. Próbáld végig mindhármat lassan, és figyeld, melyiknél változik a légzés."}
+  - {id: kez-vulva-05, kat: kez-vulva, kinek: paros, lecke: [L26], cim: "Ha jó, ne változtass",
+     szoveg: "Amikor közeledik az orgazmus, tartsd ugyanazt a mozdulatot, tempót és nyomást. A leggyakoribb hiba ilyenkor gyorsítani vagy erősíteni."}
+  - {id: kez-vulva-06, kat: kez-vulva, kinek: mind, cim: "Óralap",
+     szoveg: "Képzeld a csiklót óralapnak, és érintsd végig lassan a számokat. A legtöbb embernek van kedvenc pontja, és ezt csak így lehet megtalálni."}
+  - {id: kez-vulva-07, kat: kez-vulva, kinek: mind, cim: "Egész tenyér",
+     szoveg: "A tenyér vagy több ujj lapos felülete az egész vulvára ad nyomást. Sokaknak ez jobb bemelegítés, mint egy ujjbegy pontos érintése."}
+  - {id: kez-vulva-08, kat: kez-vulva, kinek: paros, lecke: [L26], cim: "Vezesd a kezét",
+     szoveg: "Tedd a kezed az övére, és mutasd meg a nyomást és a tempót. Szavak nélkül is pontosan átjön, mit szeretsz."}
+  - {id: kez-vulva-09, kat: kez-vulva, kinek: mind, lecke: [L26, L01], cim: "Belül: hívogató mozdulat",
+     szoveg: "A hüvely elülső falán, a bemenettől néhány centiméterre érzékenyebb, bordázott terület van. Sokaknak a behajlított ujj hívogató mozdulata esik itt jól, a csikló egyidejű érintésével."}
+  - {id: kez-vulva-10, kat: kez-vulva, kinek: paros, lecke: [L03], cim: "Belül csak izgalom után",
+     szoveg: "A belső érintés akkor kellemes, amikor a hüvely már megnyúlt és nedves. Ha szoros vagy száraz, még korai."}
+  - {id: kez-vulva-11, kat: kez-vulva, kinek: mind, lecke: [L04], cim: "Szünet az orgazmus után",
+     szoveg: "A csikló utána percekig túlérzékeny lehet. Válts a környező területekre, vagy pihenjetek egy kicsit."}
+  - {id: kez-vulva-12, kat: kez-vulva, kinek: paros, lecke: [L26], cim: "Rövid, sima köröm",
+     szoveg: "A belső érintéshez rövid köröm és tiszta kéz kell. A hosszú vagy töredezett köröm apró sérüléseket okoz."}
+
+  # ---------------------------------------------------------------- Kézzel: pénisz és here
+  - {id: kez-penisz-01, kat: kez-penisz, kinek: mind, lecke: [L26, L30], cim: "Síkosítóval",
+     szoveg: "Síkosítóval a kéz simán csúszik, és az érzet közelebb áll a behatoláshoz. A nyál hamar szárad, a rendes síkosító tovább tart."}
+  - {id: kez-penisz-02, kat: kez-penisz, kinek: mind, lecke: [L02, L26], cim: "A fék és a perem",
+     szoveg: "A makk alsó oldalán a fitymaféknél és a makk peremén van a legtöbb idegvégződés. A hüvelykujj itt körözhet, miközben a kéz mozog."}
+  - {id: kez-penisz-03, kat: kez-penisz, kinek: paros, lecke: [L26], cim: "Erősebb fogás, mint gondolnád",
+     szoveg: "Sok férfi erősebb szorítást szeret, mint amit a partnere magától adna. Kérd meg, hogy mutassa meg a saját kezével."}
+  - {id: kez-penisz-04, kat: kez-penisz, kinek: paros, cim: "Tartsd a ritmust",
+     szoveg: "Ahogy közeledik a magömlés, ne válts tempót és fogást. A hirtelen változás megakasztja."}
+  - {id: kez-penisz-05, kat: kez-penisz, kinek: mind, cim: "Csavarás",
+     szoveg: "Felfelé haladva fordíts egy keveset a csuklódon, mintha kupakot nyitnál. A makk peremén áthaladó forgó mozdulat sokaknak új érzet."}
+  - {id: kez-penisz-06, kat: kez-penisz, kinek: paros, cim: "Két kéz",
+     szoveg: "Az egyik kéz a tőnél tart, a másik mozog, vagy a két kéz egymás után halad felfelé. Így a teljes hossz kap érintést."}
+  - {id: kez-penisz-07, kat: kez-penisz, kinek: paros, lecke: [L02], cim: "Fitymával vagy nélküle",
+     szoveg: "Ha van fityma, a kéz többnyire azzal együtt mozog a makkon. Kérdezd meg, mennyire húzhatod hátra, mert ebben nagy az egyéni különbség."}
+  - {id: kez-penisz-08, kat: kez-penisz, kinek: paros, lecke: [L02], cim: "A herék: gyengéden",
+     szoveg: "A herezacskót lehet tenyérben tartani, finoman húzni és simítani. Szorítani nem szabad. Magömlés előtt a herék a testhez húzódnak, ez jelzés."}
+  - {id: kez-penisz-09, kat: kez-penisz, kinek: mind, lecke: [L02, L29], cim: "A gát",
+     szoveg: "A herezacskó és a végbélnyílás közötti terület mögött fekszik a prosztata. Két-három ujj egyenletes nyomását itt sok férfi kellemesnek találja, főleg a csúcs közelében."}
+  - {id: kez-penisz-10, kat: kez-penisz, kinek: paros, cim: "Magömlés után állj meg",
+     szoveg: "A makk közvetlenül utána túlérzékeny. Lazíts a fogáson, és tartsd nyugodtan a kezed."}
+  - {id: kez-penisz-11, kat: kez-penisz, kinek: paros, lecke: [L11, L21], cim: "A lágy pénisz is szereti az érintést",
+     szoveg: "A merevedés jön és megy, ez természetes. A lágy pénisz érintése ugyanúgy jólesik, és leveszi a terhet a teljesítményről."}
+
+  # ---------------------------------------------------------------- Orális szex
+  - {id: oralis-01, kat: oralis, kinek: paros, lecke: [L27], cim: "Vulva: lapos nyelv, lassú kezdés",
+     szoveg: "Kezdd széles, lapos nyelvvel és hosszú, lassú mozdulatokkal az egész vulván. A hegyes nyelv pontos érintése később jön, ha a másik kéri."}
+  - {id: oralis-02, kat: oralis, kinek: paros, lecke: [L27], cim: "Vulva: járd be az egészet",
+     szoveg: "A belső ajkak, a hüvelybemenet és a csikló környéke is érzékeny. Fedezd fel mindet, mielőtt egy pontra összpontosítasz."}
+  - {id: oralis-03, kat: oralis, kinek: paros, lecke: [L27], cim: "Tartsd, ami működik",
+     szoveg: "Ha a légzése gyorsul, vagy a csípője feléd mozdul, csináld tovább ugyanúgy. A változatosság az elején jó, a végén az állandóság."}
+  - {id: oralis-04, kat: oralis, kinek: paros, cim: "Kéz és száj együtt",
+     szoveg: "Az ujjad közben lehet a hüvely bemeneténél vagy belül, a másik kezed a hasán vagy a mellén. A több ponton érkező inger sokaknál hamarabb vezet orgazmushoz."}
+  - {id: oralis-05, kat: oralis, kinek: paros, cim: "Emeld meg a csípőt",
+     szoveg: "Egy párna a csípő alatt megemeli a medencét. A nyakad kevésbé fárad, és jobb a hozzáférés."}
+  - {id: oralis-06, kat: oralis, kinek: paros, cim: "Az ajkak és az áll is dolgoznak",
+     szoveg: "Az ajkak gyengéd szívása és az áll nyomása pihenteti a nyelvet, és más érzetet ad."}
+  - {id: oralis-07, kat: oralis, kinek: paros, lecke: [L27], cim: "Négy szó",
+     szoveg: "Egyezzetek meg négy szóban: feljebb, lejjebb, erősebben, gyengébben. Ennyi elég a pontos irányításhoz, és nem töri meg a pillanatot."}
+  - {id: oralis-08, kat: oralis, kinek: paros, lecke: [L27], cim: "Pénisz: a kéz a száj folytatása",
+     szoveg: "A nedves kéz a pénisz tövén mozog együtt a szájjal. Így nem kell mélyre venned, és a teljes hossz kap ingert."}
+  - {id: oralis-09, kat: oralis, kinek: paros, lecke: [L27, L02], cim: "Pénisz: a makk számít",
+     szoveg: "Az érzékenység nagy része a makkon és a féken van. A nyelv körözése a perem körül többet ad, mint a mélység."}
+  - {id: oralis-10, kat: oralis, kinek: paros, cim: "Fogak és állkapocs",
+     szoveg: "Húzd az ajkadat a fogaidra, és tartsd lazán az állkapcsodat. Ha elfáradsz, válts néhány percre kézre."}
+  - {id: oralis-11, kat: oralis, kinek: paros, lecke: [L13], cim: "A mélységet az szabja meg, aki ad",
+     szoveg: "A kezed a pénisz tövén megállítja a mozdulatot ott, ahol neked kényelmes. A fej lenyomása csak akkor fér bele, ha előre megbeszéltétek."}
+  - {id: oralis-12, kat: oralis, kinek: paros, cim: "Beszéljétek meg a végét",
+     szoveg: "Előre tisztázzátok, hol érjen véget: szájban, kézben, máshol. A jelzés a csúcs előtt udvariasság."}
+  - {id: oralis-13, kat: oralis, kinek: mind, lecke: [L01], cim: "Íz és illat",
+     szoveg: "Az egészséges nemi szervnek saját, enyhe illata van, és ez rendben van. Elég a napi zuhany. Az illatosított intimmosó és a hüvelyöblítés felborítja a hüvely egyensúlyát."}
+  - {id: oralis-14, kat: oralis, kinek: mind, lecke: [L19, L27], cim: "Védelem orális szexnél",
+     szoveg: "Orálisan is terjed a gonorrhoea, a szifilisz, a herpesz és a HPV. Új partnerrel óvszer vagy védőkendő véd. Védőkendőt hosszában felvágott óvszerből is készíthetsz."}
+  - {id: oralis-15, kat: oralis, kinek: paros, cim: "Egyszerre: inkább oldalt fekve",
+     szoveg: "Oldalfekvésben egyikőtöknek sem kell súlyt tartania. Sokan úgy tapasztalják, hogy egyszerre adni és kapni nehéz. Ilyenkor érdemes felváltva."}
+
+  # ---------------------------------------------------------------- Behatolás és pozíciók
+  - {id: behatolas-01, kat: behatolas, kinek: paros, lecke: [L03], cim: "Csak teljes izgalomnál",
+     szoveg: "A hüvely izgalom hatására megnyúlik és benedvesedik. Ehhez idő kell, sokszor negyedóra vagy több. Ha a behatolás húz vagy feszít, még korai."}
+  - {id: behatolas-02, kat: behatolas, kinek: paros, lecke: [L23], cim: "Az vezesse be, aki befogad",
+     szoveg: "Ha a befogadó fél irányítja a behatolás pillanatát és mélységét, kevesebb a fájdalom és a szorongás."}
+  - {id: behatolas-03, kat: behatolas, kinek: paros, lecke: [L28], cim: "Sekélyen",
+     szoveg: "A hüvely legérzékenyebb része a bemenet közelében van. A sekély, lassú mozgás sok nőnek jobb, mint a mély lökés."}
+  - {id: behatolas-04, kat: behatolas, kinek: paros, lecke: [L28], cim: "Döntés",
+     szoveg: "Változtasd a medence szögét: párna a csípő alatt, felhúzott térd, hátradőlés. Néhány fok is máshová irányítja a nyomást."}
+  - {id: behatolas-05, kat: behatolas, kinek: paros, lecke: [L28], cim: "Ringatás",
+     szoveg: "Ki-be mozgás helyett maradjatok összesimulva, és ringassátok a medencéteket, hogy a csikló folyamatos nyomást kapjon."}
+  - {id: behatolas-06, kat: behatolas, kinek: paros, lecke: [L28, L04], cim: "Párosítás",
+     szoveg: "Behatolás közben a csikló is kapjon ingert, kézzel vagy vibrátorral, bármelyikőtöktől. A nők többsége a behatolástól önmagában nem jut orgazmusig."}
+  - {id: behatolas-07, kat: behatolas, kinek: paros, lecke: [L28], cim: "Illesztéses technika",
+     szoveg: "Misszionárius helyzetben a felül lévő csússzon néhány centivel feljebb, hogy a pénisz töve a csiklóra feküdjön. Lökések helyett ringjatok együtt."}
+  - {id: behatolas-08, kat: behatolas, kinek: paros, cim: "Zárt láb",
+     szoveg: "Ha a befogadó fél összezárja a lábát, hason vagy háton fekve, nő a súrlódás és a csikló nyomása, a behatolás pedig sekélyebb lesz."}
+  - {id: behatolas-09, kat: behatolas, kinek: paros, lecke: [L23, L28], cim: "Ha a mélység fáj",
+     szoveg: "Válassz olyan helyzetet, ahol a befogadó fél szabályozza a mélységet: felül vagy oldalt fekve. Kapható a pénisz tövére húzható puha ütközőgyűrű is. Tartós mély fájdalommal nőgyógyászhoz kell menni."}
+  - {id: behatolas-10, kat: behatolas, kinek: paros, cim: "Az ágy széle",
+     szoveg: "Ha az egyik fél az ágy szélén fekszik, a másik áll vagy térdel, a magasság és a szög könnyen állítható, és senkinek nem kell súlyt tartania."}
+  - {id: behatolas-11, kat: behatolas, kinek: paros, lecke: [L28], cim: "Oldalfekvés fáradt napokra",
+     szoveg: "Kanál helyzetben kevés erő kell, a kezek szabadok, a tempó magától lassú."}
+  - {id: behatolas-12, kat: behatolas, kinek: paros, cim: "Tempóváltás",
+     szoveg: "A folyamatos gyors mozgás hamar eltompít. Váltogasd: néhány lassú, sekély mozdulat, egy mélyebb, aztán szünet."}
+  - {id: behatolas-13, kat: behatolas, kinek: paros, lecke: [L30], cim: "Síkosító menet közben is",
+     szoveg: "Hosszabb együttlétnél a nedvesség csökken, és ez nem az izgalom hiányát jelzi. Legyen a síkosító kézközelben, és pótoljátok."}
+  - {id: behatolas-14, kat: behatolas, kinek: paros, lecke: [L22], cim: "Mozdulatlanul egymásban",
+     szoveg: "Időnként álljatok meg, lélegezzetek, nézzetek egymásra. A szünet közelebb hoz, és annak is segít, aki túl gyorsan haladna."}
+  - {id: behatolas-15, kat: behatolas, kinek: paros, lecke: [L28], cim: "Ő felül",
+     szoveg: "Aki felül van, az szabja meg a mélységet, a szöget és a tempót, és mindkettőtök keze szabad. Jó választás, ha a behatolás néha fáj, vagy ha a magömlés túl gyorsan közeleg."}
+
+  # ---------------------------------------------------------------- Orgazmus
+  - {id: orgazmus-01, kat: orgazmus, kinek: mind, lecke: [L11], cim: "Ne az orgazmus legyen a cél",
+     szoveg: "Minél jobban figyeled, jön-e, annál nehezebben jön. Figyelj arra az érzetre, amely éppen most van."}
+  - {id: orgazmus-02, kat: orgazmus, kinek: mind, cim: "Lélegezz",
+     szoveg: "Sokan visszatartják a levegőt, amikor közelednek. A lassú, mély légzés és a kiengedett hang segít."}
+  - {id: orgazmus-03, kat: orgazmus, kinek: mind, lecke: [L02], eszkoz: medencefenek, cim: "Medencefenék: feszíts és engedj",
+     szoveg: "Az izgalom közben megfeszített, majd elengedett medencefenék-izmok sokaknál erősítik az érzetet. Aki hajlamos görcsösen feszíteni, annak az elengedés a fontosabb."}
+  - {id: orgazmus-04, kat: orgazmus, kinek: mind, lecke: [L22], cim: "Megállás a csúcs előtt",
+     szoveg: "Közelíts az orgazmushoz, aztán lassíts vagy állj meg fél percre. Ismételd meg kétszer-háromszor. Az így felépített orgazmus sokaknál erősebb."}
+  - {id: orgazmus-05, kat: orgazmus, kinek: mind, lecke: [L04], cim: "Nőknél a csikló a kulcs",
+     szoveg: "A legtöbb nő a csikló ingerlésével jut orgazmushoz, kézzel, szájjal vagy eszközzel. Ez az anatómiából következik, és semmi köze a partner ügyességéhez."}
+  - {id: orgazmus-06, kat: orgazmus, kinek: mind, lecke: [L09], cim: "A fantázia segít",
+     szoveg: "A fejben futó kép vagy történet sokaknak segít átlépni a küszöböt. Ez az izgalom természetes része, és semmit nem vesz el a partneredtől."}
+  - {id: orgazmus-07, kat: orgazmus, kinek: mind, lecke: [L04, L03], cim: "Második orgazmus",
+     szoveg: "Nőknél az első után rövid szünettel és gyengébb, közvetett érintéssel sokszor jöhet a következő. Férfiaknál a szünet hosszabb, és az életkorral nő."}
+  - {id: orgazmus-08, kat: orgazmus, kinek: mind, lecke: [L30], cim: "A vibrátor eszköz",
+     szoveg: "Akinek erősebb vagy egyenletesebb inger kell, annak a vibrátor megadja. Partnerrel együtt használva segít, és senkit nem helyettesít."}
+  - {id: orgazmus-09, kat: orgazmus, kinek: paros, lecke: [L04], cim: "Egyszerre nem kell",
+     szoveg: "Az egyszerre átélt orgazmus ritka, és a jó szexnek nem mércéje. Felváltva mindketten jobban tudtok figyelni."}
+  - {id: orgazmus-10, kat: orgazmus, kinek: mind, lecke: [L24], cim: "Ha nem jön",
+     szoveg: "Az orgazmus nélküli együttlét is lehet jó. Ha egyedül megy, partnerrel pedig soha, mutasd meg neki, hogyan csinálod. Ha egyedül sem megy, szexuálpszichológus célzottan segít."}
+  - {id: orgazmus-11, kat: orgazmus, kinek: paros, lecke: [L17], cim: "Színlelés helyett",
+     szoveg: "A színlelt orgazmus azt tanítja a partnerednek, hogy az működik, ami valójában nem. Mondd inkább: „Ez jó, de másképp jutnék el.”"}
+
+  # ---------------------------------------------------------------- Kitartás és merevedés
+  - {id: kitartas-01, kat: kitartas, kinek: mind, lecke: [L22], cim: "Megállás és indulás",
+     szoveg: "Amikor érzed, hogy közeledik, állj meg, várd meg, amíg a késztetés csökken, aztán folytasd. Egyedül gyakorolva néhány hét alatt megtanulod felismerni a pontot."}
+  - {id: kitartas-02, kat: kitartas, kinek: mind, lecke: [L22], cim: "Szorítás",
+     szoveg: "A csúcs előtt szorítsd meg a makkot a perem alatt néhány másodpercre, amíg a késztetés elmúlik."}
+  - {id: kitartas-03, kat: kitartas, kinek: mind, lecke: [L22], eszkoz: medencefenek, cim: "Engedd el a medencefeneket",
+     szoveg: "Magömlés előtt a medencefenék megfeszül. Ha tudatosan elengeded, és lassan kifújod a levegőt, időt nyersz."}
+  - {id: kitartas-04, kat: kitartas, kinek: paros, lecke: [L28, L22], cim: "Lassabban, sekélyebben",
+     szoveg: "A gyors, mély lökés a legrövidebb út a magömléshez. A ringatás és a sekély mozgás kevesebb ingert ad neked, és többet a partnerednek."}
+  - {id: kitartas-05, kat: kitartas, kinek: paros, lecke: [L22], cim: "Vastagabb óvszer",
+     szoveg: "A vastagabb falú vagy enyhe érzéstelenítőt tartalmazó óvszer csökkenti az ingert. Az érzéstelenítő krémekről és spray-kről kérdezd meg az orvost."}
+  - {id: kitartas-06, kat: kitartas, kinek: paros, lecke: [L22, L11], cim: "Előbb a partnered",
+     szoveg: "Ha a partnered előbb jut orgazmushoz kézzel vagy szájjal, a behatolás hosszáról lekerül a teher."}
+  - {id: kitartas-07, kat: kitartas, kinek: mind, cim: "Második kör",
+     szoveg: "Az első magömlés után a második együttlét többnyire tovább tart."}
+  - {id: kitartas-08, kat: kitartas, kinek: mind, lecke: [L22], cim: "A szorzótábla nem segít",
+     szoveg: "A figyelem elterelése elszakít az élménytől, és semmit nem tanít. Az segít, ha megtanulod észlelni, hol tartasz egy tízes skálán, és hétnél lassítasz."}
+  - {id: kitartas-09, kat: kitartas, kinek: mind, lecke: [L21, L11], cim: "Ha a merevedés elmegy",
+     szoveg: "Ne próbáld erővel visszahozni. Válts kézre, szájra, csókra. Lehet, hogy visszajön, lehet, hogy nem, az együttlét mindkét esetben folytatódhat."}
+  - {id: kitartas-10, kat: kitartas, kinek: mind, lecke: [L21], cim: "Reggel könnyebb",
+     szoveg: "A tesztoszteronszint reggel a legmagasabb, és ilyenkor kisebb a fáradtság. Akinek este nehezen megy, próbálja reggel."}
+  - {id: kitartas-11, kat: kitartas, kinek: mind, lecke: [L21, L30], cim: "Péniszgyűrű: legfeljebb fél óra",
+     szoveg: "A gyűrű a tőnél visszatartja a vért, és segíti a merevedés megtartását. Legfeljebb 30 percig maradjon fent, és azonnal vedd le, ha a pénisz zsibbad, hideg vagy fáj. Véralvadásgátló mellett előbb kérdezd meg az orvost."}
+  - {id: kitartas-12, kat: kitartas, kinek: mind, lecke: [L21, L35], cim: "Internetes potencianövelők",
+     szoveg: "A hatóságok rendszeresen találnak rejtett gyógyszerhatóanyagot a „természetes” potencianövelőkben. Merevedést segítő szert orvos írjon fel. Nitrát tartalmú szívgyógyszerrel együtt életveszélyes."}
+  - {id: kitartas-13, kat: kitartas, kinek: mind, lecke: [L06, L21], cim: "Ami az ereknek jó",
+     szoveg: "A merevedés az erek munkája. A rendszeres mozgás, az alvás, a kevesebb alkohol és a dohányzás elhagyása hónapok alatt javít rajta."}
+
+  # ---------------------------------------------------------------- Vágy a hosszú kapcsolatban
+  - {id: vagy-01, kat: vagy, kinek: mind, lecke: [L07], cim: "A hajlandóság is elég",
+     szoveg: "Tartós kapcsolatban a vágy gyakran az érintés közben érkezik meg. Elég annyi, hogy nyitott vagy elkezdeni, és megállhatsz, ha nem jön."}
+  - {id: vagy-02, kat: vagy, kinek: paros, lecke: [L18, L39], cim: "Írjátok be a naptárba",
+     szoveg: "A beírt időpont időt és figyelmet véd meg. Azt ígéritek meg, hogy együtt lesztek. Azt, hogy mi történik, ráértek ott eldönteni."}
+  - {id: vagy-03, kat: vagy, kinek: paros, lecke: [L18], cim: "Tartsátok melegen",
+     szoveg: "Egy hosszabb csók, egy érintés elmenőben, egy kétértelmű üzenet, folytatás nélkül. Így az együttlét nem a nulláról indul."}
+  - {id: vagy-04, kat: vagy, kinek: paros, cim: "Egy hosszú csók naponta",
+     szoveg: "Naponta egyszer csókoljátok meg egymást úgy, hogy az tovább tartson a megszokott puszinál. Kis szokás, amely fenntartja a testi kapcsolatot."}
+  - {id: vagy-05, kat: vagy, kinek: paros, lecke: [L18], cim: "Havonta valami új",
+     szoveg: "Egy új hely, napszak, helyzet vagy eszköz havonta elég. A közös újdonság a kutatások szerint növeli a vágyat."}
+  - {id: vagy-06, kat: vagy, kinek: paros, lecke: [L48], cim: "Nézd meg az elemében",
+     szoveg: "Menj el oda, ahol a párod jó valamiben: előad, sportol, másoknak főz. Távolabbról nézve újra külön embert látsz."}
+  - {id: vagy-07, kat: vagy, kinek: mind, lecke: [L08], eszkoz: gaz-fek, cim: "Saját gáz- és féklista",
+     szoveg: "Írd össze, mi indít be, és mi állít le, aztán cseréljétek ki a listát. A Gáz–fék eszköz végigvezet rajta."}
+  - {id: vagy-08, kat: vagy, kinek: paros, lecke: [L15, L16], cim: "Nem most, de…",
+     szoveg: "Ha nincs kedved, ajánlj mást helyette: „Ma nem, de szombat délelőtt szívesen”, vagy „Szexhez fáradt vagyok, de bújjunk össze.” Így a nem a helyzetnek szól, és a másik nem érzi elutasítva magát."}
+  - {id: vagy-09, kat: vagy, kinek: paros, lecke: [L16], cim: "A kezdeményezés is teher",
+     szoveg: "Ha mindig ugyanaz kezdeményez, ő viseli a visszautasítás minden kockázatát. Egyezzetek meg, hogy ezen a héten a másikon a sor."}
+  - {id: vagy-10, kat: vagy, kinek: paros, lecke: [L16], cim: "Szex-étlap",
+     szoveg: "Írjatok közös listát mindenről, amit szexnek tekintetek, az ötperces simogatástól a hosszú estéig. Ha fáradtak vagytok, válasszatok a rövidebbekből."}
+  - {id: vagy-11, kat: vagy, kinek: paros, lecke: [L06, L39], cim: "Külön ágy, közös este",
+     szoveg: "Ha a horkolás vagy a gyerek miatt külön alszotok, legyen közös negyedóra lefekvés előtt. A kialudt éjszaka többet ér a közös ágynál."}
+  - {id: vagy-12, kat: vagy, kinek: paros, lecke: [L39], cim: "Oszd meg a terhet",
+     szoveg: "Kutatások szerint akire a háztartás nagyobb része jut, annak alacsonyabb a vágya. Egy teljes feladat átvétele többet ér egy csokor virágnál."}
+  - {id: vagy-13, kat: vagy, kinek: paros, lecke: [L16], eszkoz: vagyterkep, cim: "Nézzétek meg, miből szeretnétek többet",
+     szoveg: "A vágyban a gyakoriság csak az egyik szempont. A Vágytérkép tíz tengelyen mutatja meg, miből van most elég, és miből szeretnétek többet."}
+
+  # ---------------------------------------------------------------- Játékszerek és síkosító
+  - {id: jatekszer-01, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Az első vibrátor",
+     szoveg: "Kezdésnek egy kisebb, külső használatra szánt, több fokozatú, testbarát szilikonból készült darab a legjobb. A legkisebb fokozaton, ruhán vagy takarón át kezdd."}
+  - {id: jatekszer-02, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Anyag",
+     szoveg: "A testbarát szilikon, az üveg és a rozsdamentes acél jól tisztítható. A puha, szagos, olcsó zselés anyagok porózusak: húzz rájuk óvszert, vagy kerüld őket."}
+  - {id: jatekszer-03, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Szilikon eszközhöz vízbázisú síkosító",
+     szoveg: "A szilikonos síkosító megtámadhatja a szilikon eszközök felületét."}
+  - {id: jatekszer-04, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Háromféle síkosító",
+     szoveg: "A vízbázisú mindenhez jó, de hamarabb szárad. A szilikonos tovább tart, vízben is működik, és latex óvszerrel is használható. Az olajos latex óvszerrel tilos."}
+  - {id: jatekszer-05, kat: jatekszer, kinek: mind, cim: "Melegítsd meg",
+     szoveg: "A hideg síkosító megakaszt. Melegítsd a tenyeredben, vagy tedd a flakont előtte meleg vízbe."}
+  - {id: jatekszer-06, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Több kell, mint gondolnád",
+     szoveg: "A legtöbben túl kevés síkosítót használnak. Tegyél mindkettőtökre, és pótold menet közben."}
+  - {id: jatekszer-07, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Illatos, melegítő, bizsergető",
+     szoveg: "Az ilyen adalékok irritálhatják az érzékeny nyálkahártyát. Ha égő érzést okoz, mosd le, és válts adalékmentesre."}
+  - {id: jatekszer-08, kat: jatekszer, kinek: paros, lecke: [L28, L30], cim: "Vibrátor párban",
+     szoveg: "Behatolás közben a kis vibrátor elfér kettőtök között a csiklón. Tarthatja az is, akié a csikló. Előtte beszéljétek meg, kinek mit jelent, hogy eszköz is van az ágyban."}
+  - {id: jatekszer-09, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Férfiaknak is",
+     szoveg: "A vibrátor a fitymaféken, a gáton és a herezacskón is jól működik. A maszturbátor egyedül és párban is használható."}
+  - {id: jatekszer-10, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Tisztítás",
+     szoveg: "Használat után langyos víz és illatmentes szappan, aztán teljes száradás. Ha többen használjátok, vagy a végbél után a hüvely következik, húzz rá óvszert, és cseréld."}
+  - {id: jatekszer-11, kat: jatekszer, kinek: mind, cim: "Tárolás",
+     szoveg: "Külön, tiszta tasakban tartsd őket. Az egymáshoz érő puha eszközök anyaga összetapadhat."}
+  - {id: jatekszer-12, kat: jatekszer, kinek: mind, lecke: [L30], cim: "Vásárlás",
+     szoveg: "Olyan boltból vegyél, amely megadja az anyagot és a gyártót. Méretben az első választás legyen a kisebb."}
+
+  # ---------------------------------------------------------------- Anális játék
+  - {id: analis-01, kat: analis, kinek: paros, lecke: [L29], cim: "Három szabály",
+     szoveg: "Sok síkosító, lassú tempó, és a befogadó fél irányít. Ha fáj, megálltok."}
+  - {id: analis-02, kat: analis, kinek: mind, lecke: [L29], cim: "Kezdd kívül",
+     szoveg: "A végbélnyílás környéke idegekben gazdag. Egy síkosított ujj körkörös mozdulata kívül sokaknak önmagában is jó, és megmutatja, akar-e a másik továbbmenni."}
+  - {id: analis-03, kat: analis, kinek: mind, lecke: [L29], cim: "Enyhén kifelé nyomva",
+     szoveg: "Az ujj vagy az eszköz bevezetésekor a befogadó fél nyomjon enyhén kifelé, mint székelésnél. Ettől a záróizom ellazul."}
+  - {id: analis-04, kat: analis, kinek: mind, lecke: [L29], cim: "Várj a belső izomra",
+     szoveg: "Két záróizom van, a belsőt nem irányítja az akarat. Bevezetés után várj mozdulatlanul fél percet, amíg elenged."}
+  - {id: analis-05, kat: analis, kinek: mind, lecke: [L29, L30], cim: "Sűrű síkosító, sokat",
+     szoveg: "A végbél nem nedvesedik. A sűrűbb, zselés vízbázisú vagy a szilikonos síkosító a legjobb, és menet közben is pótolni kell."}
+  - {id: analis-06, kat: analis, kinek: mind, lecke: [L29], cim: "Érzéstelenítő krémet ne",
+     szoveg: "A fájdalom a sérülés jelzése. Ha elnyomod, nem veszed észre, hogy baj van."}
+  - {id: analis-07, kat: analis, kinek: mind, lecke: [L29, L30], cim: "Csak talpas eszköz",
+     szoveg: "A végbélbe csak széles talpú, kifejezetten erre készült eszköz kerüljön. A talp nélküli tárgy becsúszhat, és a sürgősségi osztályon ér véget a történet."}
+  - {id: analis-08, kat: analis, kinek: paros, lecke: [L29], cim: "Végbélből hüvelybe soha",
+     szoveg: "A végbél baktériumai a hüvelyben és a húgycsőben fertőzést okoznak. Váltás előtt cserélj óvszert, és moss kezet."}
+  - {id: analis-09, kat: analis, kinek: mind, lecke: [L29, L02], cim: "Prosztata",
+     szoveg: "A végbél elülső falán, a has felé, nagyjából öt centiméter mélyen tapintható, dió méretű mirigy. A hasfal felé irányuló, hívogató mozdulat egyenletes nyomása esik jól."}
+  - {id: analis-10, kat: analis, kinek: mind, lecke: [L29], cim: "Tisztaság",
+     szoveg: "Elég előtte a vécé és a zuhany. A beöntés nem kötelező, a gyakori beöntés pedig irritálja a nyálkahártyát. Tegyetek alá sötét törölközőt, és beszéljétek meg előre, hogy baleset előfordulhat."}
+  - {id: analis-11, kat: analis, kinek: paros, lecke: [L29, L19], cim: "Óvszerrel",
+     szoveg: "A végbél nyálkahártyája vékony, ezért itt a legnagyobb a fertőzések átadásának esélye. Óvszer és sok síkosító kell."}
+
+  # ---------------------------------------------------------------- Szerepek, fantázia, újdonság
+  - {id: kaland-01, kat: kaland, kinek: paros, lecke: [L09], cim: "Fantázia megosztása kis lépésben",
+     szoveg: "Kezdd egy enyhébb változattal, és mondd el, mi vonz benne. A fantázia elmondása még nem kérés, és ezt érdemes ki is mondani."}
+  - {id: kaland-02, kat: kaland, kinek: paros, cim: "Felolvasás",
+     szoveg: "Olvassatok fel egymásnak egy erotikus novellát. Könnyebb valaki más szavaival kezdeni, mint a sajátunkkal."}
+  - {id: kaland-03, kat: kaland, kinek: paros, lecke: [L33], cim: "Szerep egy mondatban",
+     szoveg: "Jelmez nélkül is megy. Elég egy helyzet: idegenek egy bárban, masszőr és vendég. Egyezzetek meg egy szóban, amely kilép a játékból."}
+  - {id: kaland-04, kat: kaland, kinek: paros, lecke: [L14], eszkoz: igen-talan-nem, cim: "Igen, talán, nem",
+     szoveg: "A közös lista megmutatja, mire vagytok mindketten kíváncsiak, úgy, hogy egyikőtöknek sem kell elsőként kimondania."}
+  - {id: kaland-05, kat: kaland, kinek: paros, lecke: [L18], cim: "Más hely, más napszak",
+     szoveg: "A konyha, a kanapé, a zuhany, egy szállodai szoba, egy délelőtt. A megszokott forgatókönyv kis változtatással is megtörik."}
+  - {id: kaland-06, kat: kaland, kinek: paros, lecke: [L33], cim: "Lefogott kéz, szemkötő",
+     szoveg: "Az irányítás átadásának legenyhébb formái. Előtte beszéljétek meg, mi fér bele, és legyen megállító szó."}
+  - {id: kaland-07, kat: kaland, kinek: paros, lecke: [L33], cim: "Közlekedési lámpa",
+     szoveg: "Zöld: mehet tovább. Sárga: lassíts vagy változtass. Piros: állj. Új dolognál a vezető fél kérdezzen rá menet közben is."}
+  - {id: kaland-08, kat: kaland, kinek: paros, cim: "Ruhában",
+     szoveg: "Nem kell mindig levetkőzni. A ruhán át adott érintés és a félig levett ruha sokaknál fokozza az izgalmat."}
+  - {id: kaland-09, kat: kaland, kinek: mind, lecke: [L10], cim: "Tükör",
+     szoveg: "Aki szeret látni, annak a tükör új nézőpontot ad. Akit zavar a saját látványa, annak ez nem való, és az is rendben van."}
+  - {id: kaland-10, kat: kaland, kinek: paros, lecke: [L26], cim: "Közös önkielégítés",
+     szoveg: "Egymás mellett, egymást nézve. Megtanuljátok, hogyan ér a másik magához, és egyikőtökön sincs teljesítménykényszer."}
+  - {id: kaland-11, kat: kaland, kinek: paros, lecke: [L13], cim: "Üzenetek napközben",
+     szoveg: "Egy mondat arról, mire gondolsz. Képet csak olyannak küldj, akiben megbízol, arc és azonosító jel nélkül, és egyezzetek meg a törlésben."}
+  - {id: kaland-12, kat: kaland, kinek: paros, lecke: [L12], cim: "Közösen nézett film",
+     szoveg: "Ha néztek pornót vagy erotikus filmet, válasszátok együtt, és beszéljétek meg utána, mi tetszett belőle. A film nem használati utasítás."}
+
+  # ---------------------------------------------------------------- Egyedül
+  - {id: egyedul-01, kat: egyedul, kinek: egyeni, lecke: [L10], cim: "Ismerd meg magad",
+     szoveg: "Amit egyedül megtanulsz a testedről, azt tudod megmutatni a partnerednek. Az önkielégítés minden életkorban és kapcsolat mellett is természetes."}
+  - {id: egyedul-02, kat: egyedul, kinek: egyeni, lecke: [L01], cim: "Kézitükörrel",
+     szoveg: "Nézd meg a vulvádat tükörrel, és keresd meg a részeit. Aki ismeri, könnyebben irányít."}
+  - {id: egyedul-03, kat: egyedul, kinek: egyeni, lecke: [L22], cim: "Váltogasd a módszert",
+     szoveg: "Ha mindig ugyanúgy, ugyanabban a helyzetben, ugyanolyan erővel csinálod, a tested ehhez szokik. Más kéz, más tempó, más helyzet rugalmasabbá tesz."}
+  - {id: egyedul-04, kat: egyedul, kinek: egyeni, lecke: [L22], cim: "Lazíts a fogáson",
+     szoveg: "Ha nagyon erős szorításhoz szoktál, partnerrel nehezebb lehet eljutni a csúcsig. Néhány hét lazább fogással és síkosítóval sokaknál javít ezen."}
+  - {id: egyedul-05, kat: egyedul, kinek: egyeni, lecke: [L22], cim: "Gyakorold a megállást",
+     szoveg: "Egyedül a legkönnyebb megtanulni, hol van a pont, ahonnan nincs visszaút. Állj meg előtte háromszor, mielőtt továbbmész."}
+  - {id: egyedul-06, kat: egyedul, kinek: egyeni, cim: "Az egész tested",
+     szoveg: "A másik kezed se pihenjen: mell, has, comb, gát. Aki egyedül is az egész testére figyel, partnerrel is többet érez."}
+  - {id: egyedul-07, kat: egyedul, kinek: egyeni, lecke: [L12], cim: "Képernyő nélkül is",
+     szoveg: "Időnként hagyd el a pornót, és figyelj az érzetre meg a saját fantáziádra. Így az izgalmad nem kötődik egyetlen ingerhez."}
+  - {id: egyedul-08, kat: egyedul, kinek: egyeni, lecke: [L30], cim: "Síkosító egyedül is",
+     szoveg: "Csökkenti a súrlódást és az irritációt, és más érzetet ad."}
+  - {id: egyedul-09, kat: egyedul, kinek: egyeni, lecke: [L12, L24], cim: "Mennyi a sok",
+     szoveg: "A gyakoriságnak nincs egészségügyi felső határa. Akkor érdemes foglalkozni vele, ha a mindennapjaid, a kapcsolatod vagy a munkád rovására megy."}
+
+  # ---------------------------------------------------------------- Kész mondatok
+  - {id: mondatok-01, kat: mondatok, kinek: paros, lecke: [L14], cim: "Ha kérnél valamit",
+     szoveg: "„Nagyon szeretem, amikor… Kipróbálnád úgy is, hogy…?” A kérés könnyebben célba ér, ha azzal kezded, ami már jó."}
+  - {id: mondatok-02, kat: mondatok, kinek: paros, lecke: [L17], cim: "Ha közben irányítanál",
+     szoveg: "„Egy kicsit gyengébben.” „Maradj ott.” „Lassabban.” Rövid, egyszerű, magyarázat nélkül."}
+  - {id: mondatok-03, kat: mondatok, kinek: paros, lecke: [L15], cim: "Ha meg akarsz állni",
+     szoveg: "„Álljunk meg egy percre.” Nem kell megindokolnod."}
+  - {id: mondatok-04, kat: mondatok, kinek: paros, lecke: [L15, L16], cim: "Ha nemet mondasz",
+     szoveg: "„Ma nincs kedvem, és ennek semmi köze hozzád. Bújjunk össze?”"}
+  - {id: mondatok-05, kat: mondatok, kinek: paros, lecke: [L15], cim: "Ha nemet kapsz",
+     szoveg: "„Rendben, köszönöm, hogy megmondtad.” A sértődés arra tanítja a másikat, hogy legközelebb ne legyen őszinte."}
+  - {id: mondatok-06, kat: mondatok, kinek: paros, lecke: [L19], cim: "Ha óvszert kérsz",
+     szoveg: "„Én csak óvszerrel. Van nálam.” Kijelentésként mondd, alku nélkül."}
+  - {id: mondatok-07, kat: mondatok, kinek: paros, lecke: [L37, L19], cim: "Ha a szűrésről kérdeznél",
+     szoveg: "„Tavasszal voltam szűrésen, minden negatív lett. Te mikor voltál utoljára?”"}
+  - {id: mondatok-08, kat: mondatok, kinek: paros, lecke: [L14, L09], cim: "Ha új dolgot vetnél fel",
+     szoveg: "„Olvastam valamiről, és kíváncsi lettem. Elmondhatom? Nem kell rá most válaszolnod.”"}
+  - {id: mondatok-09, kat: mondatok, kinek: paros, lecke: [L17], cim: "Ha visszajelzést kérnél",
+     szoveg: "„Mi volt a kedvenc pillanatod?” Aztán: „Mit csinálnál legközelebb másképp?” Ebben a sorrendben."}
+  - {id: mondatok-10, kat: mondatok, kinek: paros, lecke: [L23], cim: "Ha fáj",
+     szoveg: "„Ez fáj, álljunk meg.” A fájdalmat nem kell tűrni, és nem kell szépíteni."}
+  - {id: mondatok-11, kat: mondatok, kinek: paros, lecke: [L21], cim: "Ha elmegy a merevedés: mit mondj",
+     szoveg: "A partnernek: „Semmi baj, ráérünk.” Annak, akivel történik: „Ez most nem megy, csináljunk mást.”"}
+  - {id: mondatok-12, kat: mondatok, kinek: paros, lecke: [L22], cim: "Ha hamar vége lett",
+     szoveg: "„Jó volt veled. Folytatnád kézzel?” A magömlés után a kéz és a száj ugyanúgy működik."}
+  - {id: mondatok-13, kat: mondatok, kinek: paros, lecke: [L16], cim: "Ha ritkán van szex, és ez bánt",
+     szoveg: "„Hiányzik a közelséged. Szeretném megérteni, neked mi segítene.”"}
+  - {id: mondatok-14, kat: mondatok, kinek: paros, lecke: [L10], cim: "Ha a partnered aggódik a teste miatt",
+     szoveg: "„Szeretek rád nézni, és szeretek hozzád érni.” A konkrét dicséret többet ér az általánosnál: mondd meg, mit szeretsz rajta."}
+  - {id: mondatok-15, kat: mondatok, kinek: egyeni, lecke: [L24, L35], eszkoz: vizit, cim: "Ha az orvosnál hoznád szóba",
+     szoveg: "„Az utóbbi időben megváltozott a szexuális életem, és szeretnék ezen javítani. Mit lehet tenni?”"}
+  - {id: mondatok-16, kat: mondatok, kinek: paros, lecke: [L09], cim: "Ha a fantáziádat mondanád el",
+     szoveg: "„Van egy fantáziám. Nem biztos, hogy meg akarom valósítani, de szeretném, ha tudnál róla.”"}
+  - {id: mondatok-17, kat: mondatok, kinek: paros, lecke: [L15], cim: "Ha abbahagynál valamit, amit eddig csináltatok",
+     szoveg: "„Ezt eddig nem mondtam, de ez nekem nem esik jól. Helyette ezt szeretném…”"}
+  - {id: mondatok-18, kat: mondatok, kinek: paros, lecke: [L17], cim: "Ha megköszönnéd",
+     szoveg: "„Jó volt veled.” Egyszerű mondat, ritkán mondjuk ki."}
+
+  # ---------------------------------------------------------------- Bizalom és közelség
+  - {id: kapcsolat-01, kat: kapcsolat, kinek: paros, lecke: [L43, L16], cim: "Nevezzétek meg a kört",
+     szoveg: "Ha egyikőtök közeledik, a másik hátrál, és ettől az első még jobban közeledik, mondjátok ki: „Megint ez történik velünk.” Ha a mintát nevezitek meg, egyikőtöknek sem kell a másikat hibáztatnia."}
+  - {id: kapcsolat-02, kat: kapcsolat, kinek: mind, lecke: [L43, L47], cim: "Kérj megerősítést szóban",
+     szoveg: "Ha elbizonytalanodsz, mondd ki: „Most jólesne, ha megölelnél.” Ha a szexszel teszteled, szeret-e a másik, mindketten nyomás alá kerültök."}
+  - {id: kapcsolat-03, kat: kapcsolat, kinek: mind, lecke: [L43], cim: "Ha térre van szükséged",
+     szoveg: "Mondd meg, és azt is, mikor jössz vissza: „Kell egy óra egyedül, utána folytassuk.” A visszatérés időpontja megnyugtatja azt, aki vár."}
+  - {id: kapcsolat-04, kat: kapcsolat, kinek: mind, lecke: [L45], cim: "Tény és történet",
+     szoveg: "Féltékenységnél válaszd szét a kettőt. Tény, hogy későn írt vissza. Történet, hogy mással volt. A tényre rákérdezhetsz, a történetet te írtad hozzá."}
+  - {id: kapcsolat-05, kat: kapcsolat, kinek: mind, lecke: [L45], cim: "Ellenőrzés helyett kérés",
+     szoveg: "A telefon átnézése rövid megnyugvást ad, utána még több bizonyosság kell. Kérj megerősítést: „Amikor nem tudom, mikor jössz, elbizonytalanodom. Jólesne, ha szólnál.”"}
+  - {id: kapcsolat-06, kat: kapcsolat, kinek: paros, lecke: [L44], cim: "Ha együttlét közben betör egy rossz emlék",
+     szoveg: "Álljatok meg. Segít kinyitni a szemet, megnevezni öt tárgyat a szobában, érezni a talpat a földön. Partnerként ne faggasd, kérdezd meg, mi esne most jól neki."}
+  - {id: kapcsolat-07, kat: kapcsolat, kinek: mind, lecke: [L44], cim: "Biztonsági térkép",
+     szoveg: "Írd össze, mi ad biztonságot együttlét közben: fény, nyitott szem, beszéd, egy testhelyzet. Azt is, amit most kerülnél. Ha késznek érzed magad, mutasd meg a partnerednek."}
+  - {id: kapcsolat-08, kat: kapcsolat, kinek: paros, lecke: [L46, L19], cim: "Hűtlenség kiderülése után",
+     szoveg: "Az első hetekben ne hozzatok nagy döntést. A viszonynak véget kell érnie, és ha volt védekezés nélküli szex, szűrés is kell. A megértés és a döntés a folytatásról ezután jön, sokszor párterapeutával."}
+  - {id: kapcsolat-09, kat: kapcsolat, kinek: paros, lecke: [L34, L46], cim: "Mi számít nálatok megcsalásnak",
+     szoveg: "Írjátok le külön-külön: flört, üzenetváltás, csók, szex, érzelmi kötődés. A két lista ritkán egyezik, és jobb ezt előre tudni."}
+  - {id: kapcsolat-10, kat: kapcsolat, kinek: mind, lecke: [L32, L16], cim: "Ha egyikőtök ritkán vagy soha nem kíván szexet",
+     szoveg: "Az aszexualitás szexuális orientáció, kezelni nem kell. Beszéljétek meg, milyen közelség esik jól mindkettőtöknek: összebújás, masszázs, közös alvás. Ha a vágy hirtelen csökkent, az más kérdés, azzal érdemes orvoshoz fordulni."}
+  - {id: kapcsolat-11, kat: kapcsolat, kinek: mind, lecke: [L31], cim: "Ha valaki előbújik neked",
+     szoveg: "Köszönd meg a bizalmat, és kérdezd meg, kinek mondhatod el. A faggatás és a „mindig is sejtettem” nem segít. Elég ennyi: „Köszönöm, hogy elmondtad.”"}
+  - {id: kapcsolat-12, kat: kapcsolat, kinek: mind, lecke: [L36, L10], cim: "Örökölt szabályok",
+     szoveg: "Írj le öt szabályt a szexről, amelyet otthonról vagy a vallásodból hoztál. Mindegyik mellé: megtartom, átfogalmazom, elengedem. A partnered listája más lesz, érdemes összevetni."}
+  - {id: kapcsolat-13, kat: kapcsolat, kinek: paros, lecke: [L47], eszkoz: kartyak, cim: "Három kérdés",
+     szoveg: "Mikor érezted magad a legközelebb hozzám az elmúlt hónapban? Mit nem mertem még elmondani neked a szexről? Mit szeretnék gyakrabban hallani tőled? Aki hallgat, csak megköszöni."}
+  - {id: kapcsolat-14, kat: kapcsolat, kinek: paros, lecke: [L48, L18], cim: "Legyen saját életetek is",
+     szoveg: "Egy program a héten egyedül vagy a saját barátaiddal, aztán mesélj róla. Akinek saját élete is van, arra a párja kíváncsi marad."}
+
+  # ---------------------------------------------------------------- Utána és másnap
+  - {id: utana-01, kat: utana, kinek: paros, lecke: [L17, L47], cim: "Maradj még",
+     szoveg: "Az együttlét utáni összebújás és beszélgetés a kutatások szerint nagyobb elégedettséggel jár. Ne nyúlj azonnal a telefonért."}
+  - {id: utana-02, kat: utana, kinek: mind, cim: "Pisilés",
+     szoveg: "Hüvelyi együttlét után sokan pisilnek, hogy a húgycsőbe jutott baktériumok kiürüljenek. A bizonyíték erre gyenge, ártani viszont nem árt, és visszatérő hólyaghurutnál az orvosok is javasolják."}
+  - {id: utana-03, kat: utana, kinek: mind, cim: "Törölköző és víz kéznél",
+     szoveg: "Egy kis előkészület megkíméli a pillanatot attól, hogy valakinek fel kelljen kelnie."}
+  - {id: utana-04, kat: utana, kinek: mind, lecke: [L01], cim: "Belül nem kell mosni",
+     szoveg: "A hüvely öntisztuló. Kívül elég a langyos víz, belül semmit nem kell mosni."}
+  - {id: utana-05, kat: utana, kinek: paros, lecke: [L17], cim: "Egy kérdés másnap",
+     szoveg: "„Mi volt a kedvenc pillanatod tegnap?” A jó élmény felidézése megerősíti, és megmutatja, mit érdemes megismételni."}
+  - {id: utana-06, kat: utana, kinek: paros, lecke: [L17], cim: "Ha rosszul sikerült",
+     szoveg: "Ne közvetlenül utána beszéljétek meg. Másnap, semleges helyzetben, egy mondattal: „Tegnap nem voltam jelen, legközelebb másképp szeretném.”"}
+  - {id: utana-07, kat: utana, kinek: mind, lecke: [L33], cim: "Hangulatesés",
+     szoveg: "Intenzív élmény után órákkal vagy másnap levertség jöhet. Ismert jelenség. Pihenés, evés és egy ölelés segít."}
+  - {id: utana-08, kat: utana, kinek: mind, lecke: [L23], cim: "Enyhe vérzés, égő érzés",
+     szoveg: "Egy-egy alkalommal a súrlódástól előfordulhat, több síkosítóval megelőzhető. Ha visszatér, erős, vagy fájdalommal jár, orvoshoz kell menni."}
+
+  # ---------------------------------------------------------------- Higiénia és biztonság
+  - {id: biztonsag-01, kat: biztonsag, kinek: mind, lecke: [L19], cim: "Óvszer: méret",
+     szoveg: "A szoros óvszer szorít és könnyebben szakad, a bő lecsúszik. A dobozon lévő névleges szélesség a mérvadó. Érdemes két-három méretet kipróbálni."}
+  - {id: biztonsag-02, kat: biztonsag, kinek: mind, lecke: [L19], cim: "Óvszer: felhelyezés",
+     szoveg: "Nézd meg a lejáratot, és a csomagot ne foggal nyisd ki. A csúcsát nyomd össze, hogy ne maradjon benne levegő, és görgesd le a tőig. Magömlés után a tövénél fogva húzd ki, amíg a pénisz még merev."}
+  - {id: biztonsag-03, kat: biztonsag, kinek: mind, cim: "Egy csepp síkosító belülre",
+     szoveg: "Egy csepp síkosító az óvszer csúcsába, felhelyezés előtt, növeli az érzetet. Többet ne tegyél, mert lecsúszhat."}
+  - {id: biztonsag-04, kat: biztonsag, kinek: mind, lecke: [L19], cim: "Két óvszer nem jobb",
+     szoveg: "Két óvszer egymáson súrlódik, és könnyebben szakad. Egy kell, jól felhelyezve."}
+  - {id: biztonsag-05, kat: biztonsag, kinek: mind, cim: "Hol tartsd az óvszert",
+     szoveg: "Hűvös, száraz helyen. A pénztárcában és a kesztyűtartóban a hő és a súrlódás tönkreteszi."}
+  - {id: biztonsag-06, kat: biztonsag, kinek: mind, lecke: [L19], cim: "Spermicid nélkül",
+     szoveg: "A nonoxinol-9 spermicidet tartalmazó óvszer irritálja a nyálkahártyát, és gyakori használat mellett növeli a fertőzés esélyét. Válassz spermicid nélkülit."}
+  - {id: biztonsag-07, kat: biztonsag, kinek: mind, cim: "Köröm és kéz",
+     szoveg: "Rövid, sima köröm és tiszta kéz. Ha seb van az ujjadon, húzz rá kesztyűt vagy óvszert."}
+  - {id: biztonsag-08, kat: biztonsag, kinek: mind, cim: "Elölről hátra",
+     szoveg: "Törlés és mosakodás mindig a hüvely felől a végbél felé, soha nem fordítva."}
+  - {id: biztonsag-09, kat: biztonsag, kinek: mind, cim: "Édes dolog nem való a hüvelybe",
+     szoveg: "A tejszínhab, a méz és a csokoládé kívül játék, belül a gombás fertőzésnek kedvez."}
+  - {id: biztonsag-10, kat: biztonsag, kinek: paros, lecke: [L30], cim: "Zuhany alatt",
+     szoveg: "A víz lemossa a természetes nedvességet, ezért szilikonos síkosító kell. Csúszásgátló nélkül ne próbálkozzatok állva."}
+  - {id: biztonsag-11, kat: biztonsag, kinek: paros, lecke: [L05, L19], cim: "Menstruáció alatt",
+     szoveg: "Lehet szexelni, ha mindkettőtöknek rendben van. Tegyetek alá sötét törölközőt. Óvszer ilyenkor is kell: a vérrel terjedő fertőzések esélye nagyobb, és teherbe esni is lehet."}
+  - {id: biztonsag-12, kat: biztonsag, kinek: paros, lecke: [L13], cim: "Fotó és videó",
+     szoveg: "Csak közös döntéssel készüljön, arc nélkül. Előre egyezzetek meg, hol tároljátok, és mikor törlitek. A másik képét az engedélye nélkül továbbadni súlyos bizalomtörés, és jogi következménye is lehet."}
+  - {id: biztonsag-13, kat: biztonsag, kinek: mind, lecke: [L19], eszkoz: szuresi-kalkulator, cim: "Szűrés rendszeresen",
+     szoveg: "Új partner előtt és után, több partner mellett három-hat havonta. A Szűrési kalkulátor megmutatja, melyik teszt mikortól megbízható."}
+  - {id: biztonsag-14, kat: biztonsag, kinek: mind, lecke: [L19], cim: "HPV-oltás felnőttként",
+     szoveg: "Az oltás felnőttkorban is beadható, és azok ellen a típusok ellen véd, amelyekkel még nem találkoztál. Kérdezd meg a háziorvost vagy a nőgyógyászt."}
+  - {id: biztonsag-15, kat: biztonsag, kinek: mind, lecke: [L24], cim: "Amivel azonnal orvoshoz kell menni",
+     szoveg: "Négy óránál tovább tartó merevedés, hirtelen herefájdalom, beszorult tárgy, HIV-kockázat az elmúlt 72 órában. A részletek a Segítség oldalon vannak."}
+  - {id: biztonsag-16, kat: biztonsag, kinek: paros, lecke: [L33, L13], cim: "Fojtogatás: nincs biztonságos módja",
+     szoveg: "A nyak szorítása néhány másodperc alatt eszméletvesztést okozhat, és külső nyom nélkül is sérülhet az ér vagy a gége. Biztonságos technikája nincs. Akinek elszorítják a torkát, az megállító szót sem tud mondani."}
+  - {id: biztonsag-17, kat: biztonsag, kinek: mind, lecke: [L20, L19], eszkoz: szuresi-kalkulator, cim: "Ha elszakadt vagy lecsúszott az óvszer",
+     szoveg: "A sürgősségi tabletta fajtától függően 72 vagy 120 óráig alkalmazható, a réz spirál öt napig. Minél előbb, annál jobb. HIV-kockázat esetén a megelőző kezelést 72 órán belül kell elkezdeni."}
+  - {id: biztonsag-18, kat: biztonsag, kinek: paros, lecke: [L20], eszkoz: fogamzasgatlas, cim: "Legyen terv arra, ha a módszer hibázik",
+     szoveg: "Beszéljétek meg előre: ki intézi a receptet, hol van ügyelet, mit jelentene most egy terhesség. Nyugodt fejjel könnyebb kitalálni, mint éjjel kettőkor."}
+
+  # ---------------------------------------------------------------- Különleges helyzetek
+  - {id: helyzetek-01, kat: helyzetek, kinek: paros, lecke: [L06, L39], cim: "Ha fáradtak vagytok",
+     szoveg: "Aludjatok. Egy kipihent reggel többet ad, mint egy kötelességből letudott este."}
+  - {id: helyzetek-02, kat: helyzetek, kinek: paros, lecke: [L39], cim: "Ha kevés az idő",
+     szoveg: "Tíz perc is elég egy kézzel, szájjal vagy vibrátorral adott orgazmushoz, vagy egy hosszú öleléshez. A rövid alkalom is számít."}
+  - {id: helyzetek-03, kat: helyzetek, kinek: paros, lecke: [L39], cim: "Ha a gyerek a szomszéd szobában van",
+     szoveg: "Zár az ajtón, halk zene, és olyan hely, amely nem nyikorog. A földre terített takaró csendesebb az ágynál."}
+  - {id: helyzetek-04, kat: helyzetek, kinek: paros, lecke: [L35], cim: "Ha fáj a derék vagy a térd",
+     szoveg: "Oldalfekvés, párna a térdek közé vagy a derék alá, és az mozogjon, akinek nem fáj."}
+  - {id: helyzetek-05, kat: helyzetek, kinek: paros, lecke: [L38], cim: "Várandósan",
+     szoveg: "Szövődménymentes várandósság alatt a szex biztonságos. A has növekedésével az oldalfekvés, a hátulról és a felül elhelyezkedő helyzet a legkényelmesebb."}
+  - {id: helyzetek-06, kat: helyzetek, kinek: paros, lecke: [L38], cim: "Szülés után",
+     szoveg: "Kezdjétek érintéssel, sok síkosítóval, és az anya irányítsa a mélységet. A szoptatás alatti szárazság hormonális, és elmúlik."}
+  - {id: helyzetek-07, kat: helyzetek, kinek: mind, lecke: [L40], cim: "Változókorban",
+     szoveg: "Síkosító minden alkalommal, hüvelyhidratáló hetente többször, és több idő az izgalomra. Ha ez kevés, a nőgyógyász helyi ösztrogént írhat fel."}
+  - {id: helyzetek-08, kat: helyzetek, kinek: mind, lecke: [L35], cim: "Antidepresszáns mellett",
+     szoveg: "Sok antidepresszáns nehezíti az orgazmust, és csökkenti a vágyat. Magadtól ne hagyd abba: az orvos tud adagot, időpontot vagy készítményt váltani."}
+  - {id: helyzetek-09, kat: helyzetek, kinek: paros, lecke: [L16], eszkoz: erzeki-fokusz, cim: "Hosszú szünet után",
+     szoveg: "Ne ott folytassátok, ahol abbahagytátok. Kezdjétek érintéssel, cél nélkül, és mondjátok ki, hogy mindketten izgultok. Az Érzéki fókusz eszköz lépésenként vezet."}
+  - {id: helyzetek-10, kat: helyzetek, kinek: paros, cim: "Távkapcsolatban",
+     szoveg: "Hívás előtt egyezzetek meg, mi fér bele. A hang sokszor többet ad a képnél, és kevesebb kockázattal jár."}
+  - {id: helyzetek-11, kat: helyzetek, kinek: paros, lecke: [L35, L42], cim: "Ha egyikőtök beteg vagy gyászol",
+     szoveg: "A testi közelség szex nélkül is megmarad: összebújás, simogatás, közös fürdő. A vágy visszatér, ha nem sürgetitek."}
+  - {id: helyzetek-12, kat: helyzetek, kinek: mind, lecke: [L37], cim: "Első alkalom új partnerrel",
+     szoveg: "Ne a legjobb formádat akard hozni. Mondd el, mit szeretsz, kérdezd meg, ő mit szeret, és legyen nálad óvszer."}
+  - {id: helyzetek-13, kat: helyzetek, kinek: paros, lecke: [L41], cim: "Hatvan felett",
+     szoveg: "A test lassabban és több közvetlen érintésre válaszol. Válasszatok olyan napszakot, amikor mindketten a legjobban vagytok. Legyen kéznél párna és síkosító, új partnerrel pedig óvszer."}
+
+  # ---------------------------------------------------------------- Ellenőrzőlisták
+  - {id: listak-01, kat: listak, kinek: mind, lecke: [L30], cim: "Az éjjeliszekrény fiókja",
+     szoveg: "Ami kéznél van, azért nem kell felkelni.",
+     lepesek: ["Síkosító: vízbázisú vagy szilikonos", "Óvszer a megfelelő méretben, lejárat előtt", "Törölköző vagy törlőkendő", "Egy pohár víz", "Ha használtok vibrátort: feltöltve"]}
+  - {id: listak-02, kat: listak, kinek: mind, lecke: [L37], cim: "Lista az első alkalomhoz új partnerrel",
+     szoveg: "Öt dolog, amelyet jobb előre tisztázni.",
+     lepesek: ["Van nálad óvszer", "Megbeszéltétek, hogyan védekeztek", "Tudod, mikor volt szűrésen, és ő is tudja rólad", "Elmondtad, mit szeretsz, és mit nem", "Megegyeztetek, hogy bármelyikőtök megállhat"]}
+  - {id: listak-03, kat: listak, kinek: paros, lecke: [L37, L19], cim: "Az óvszer elhagyása előtt",
+     szoveg: "Akkor biztonságos, ha mind a négy teljesül.",
+     lepesek: ["Mindketten voltatok szűrésen az utolsó másik partner után három hónappal", "Megállapodtatok a kizárólagosságban", "A fogamzásgátlás más módon megoldott", "Megbeszéltétek, mi történik, ha valamelyikőtök megszegi a megállapodást"]}
+  - {id: listak-04, kat: listak, kinek: paros, lecke: [L29], cim: "Anális első alkalom",
+     szoveg: "Ha bármelyik hiányzik, halasszátok el.",
+     lepesek: ["Mindketten akarjátok, nyomás nélkül", "Sok, sűrű síkosító", "Óvszer", "Előtte vécé és zuhany", "Megállító szó", "A befogadó fél irányít", "Külső érintéssel és ujjal kezdtek", "Van rá idő"]}
+  - {id: listak-05, kat: listak, kinek: paros, lecke: [L33], cim: "Kötözés vagy szerepjáték előtt",
+     szoveg: "A biztonság előkészület kérdése.",
+     lepesek: ["Megbeszéltétek, mi fér bele, és mi nem", "Van megállító szó és kézjel", "Tompa végű olló kéznél", "Józanok vagytok", "A kötés alá befér két ujj", "A nyakra nem kerül kötél", "Megbeszéltétek, mi esik jól utána"]}
+  - {id: listak-06, kat: listak, kinek: mind, lecke: [L30], cim: "Játékszer vásárlása előtt",
+     szoveg: "Hat kérdés, mielőtt fizetsz.",
+     lepesek: ["Mire szeretnéd: kívül, belül, párban", "Testbarát szilikon, üveg vagy acél", "A végbélbe szánt eszköznek széles talpa van", "Tölthető vagy elemes", "Mennyire hangos", "Van hozzá megfelelő síkosító"]}
+  - {id: listak-07, kat: listak, kinek: egyeni, lecke: [L24], eszkoz: vizit, cim: "Orvosi vizit előtt",
+     szoveg: "A Vizitfelkészítő eszköz ebből összefoglalót készít.",
+     lepesek: ["Mióta tart a panasz", "Mikor jelentkezik, és mikor nem", "Milyen gyógyszereket szedsz", "Mit próbáltál eddig", "Mit szeretnél elérni"]}
+  - {id: listak-08, kat: listak, kinek: paros, lecke: [L14], cim: "Nehéz beszélgetés előtt",
+     szoveg: "A hely és az első mondat dönti el a folytatást.",
+     lepesek: ["Semleges hely és idő, az ágyon kívül", "Egyetlen téma", "Azzal kezded, ami jó", "Első személyben beszélsz", "Konkrét kérésed van", "Végighallgatod a választ"]}
+  - {id: listak-09, kat: listak, kinek: egyeni, lecke: [L19], eszkoz: szuresi-kalkulator, cim: "Szűrésre menet",
+     szoveg: "Így kapsz teljes képet.",
+     lepesek: ["Tudod, mikor volt a kockázatos helyzet", "Tudod, mire kérsz szűrést: HIV, szifilisz, klamídia, gonorrhoea, hepatitis B és C", "Elmondod, milyen együttlét volt (orális, hüvelyi, anális), mert ettől függ a mintavétel helye", "Megkérdezed, mikor kell megismételni"]}
+  - {id: listak-10, kat: listak, kinek: paros, lecke: [L18], cim: "Randiest otthon",
+     szoveg: "Kevés kell hozzá, de azt előre el kell rendezni.",
+     lepesek: ["Időpont a naptárban", "A telefonok másik szobában", "A gyerek alszik, vagy más vigyáz rá", "Előtte zuhany és átöltözés", "Nincs kötelező program, csak az, hogy együtt vagytok"]}
+  - {id: listak-11, kat: listak, kinek: paros, lecke: [L34], cim: "Kapcsolat megnyitása előtt",
+     szoveg: "Egy megromlott kapcsolatot a megnyitás ritkán javít meg. Ha mégis ezen gondolkodtok, ezek legyenek meg.",
+     lepesek: ["Mindketten akarjátok, nyomás nélkül", "A kapcsolatotok most stabil", "Megegyeztetek, mi fér bele, és mi nem", "Megbeszéltétek, mit mondtok el egymásnak", "Mindenki mással óvszer, és rendszeres szűrés", "Van időpont, amikor újra átbeszélitek"]}

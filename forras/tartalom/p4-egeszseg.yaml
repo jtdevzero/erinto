@@ -1,0 +1,558 @@
+piller:
+  id: egeszseg
+  cim: "Egészség és problémák"
+  leiras: "Fertőzések és szűrés, fogamzásgátlás, a leggyakoribb szexuális zavarok, a fájdalom okai, és az, hogy mivel kihez érdemes fordulni."
+
+leckek:
+  - id: L19
+    slug: nemi-fertozesek
+    cim: "Nemi úton terjedő fertőzések: szűrés, védekezés"
+    osszefoglalo: "A nemi úton terjedő fertőzések többsége tünetmentes, ezért a szűrés az egyetlen biztos módja annak, hogy tudj róluk. A legtöbb gyógyítható vagy jól kezelhető."
+    kulcspontok:
+      - "A WHO becslése szerint naponta több mint egymillió gyógyítható nemi fertőzés történik a világon, a többségük tünetek nélkül."
+      - "Az óvszer a legtöbb fertőzés ellen jól véd. A bőrkontaktussal terjedő HPV és herpesz ellen csak részben."
+      - "Minden tesztnek van ablakperiódusa: túl korán végezve hamis negatív eredményt adhat."
+      - "A HPV és a hepatitis B ellen van védőoltás."
+    szakaszok:
+      - cim: "Melyek a leggyakoribbak"
+        szoveg: |
+          A WHO nyolc kórokozót tart a legjelentősebbnek. Négy gyógyítható: a klamídia, a gonorrhoea, a szifilisz és a trichomonas. Négy vírusos: a HIV, a HPV, a herpesz és a hepatitis B. Ezek tartósan a szervezetben maradhatnak, viszont kezelhetők, a HPV és a hepatitis B pedig oltással megelőzhető.
+
+          A fertőzések nagy része nem okoz tünetet. A klamídia hónapokig észrevétlen maradhat, közben továbbadható, nőknél pedig meddőséghez vezető gyulladást okozhat. Ezért a tünetmentesség semmit nem bizonyít.
+
+          A terjedés hüvelyi, anális és orális szexszel egyaránt lehetséges. A HPV fertőzések túlnyomó részét az immunrendszer két éven belül magától legyőzi, egyes típusai viszont évek múltán méhnyak-, végbél-, pénisz- és torokrákot okozhatnak.
+      - cim: "Hogyan védekezz"
+        szoveg: |
+          Az óvszer következetes használat mellett jól véd a testnedvekkel terjedő fertőzések ellen, ilyen a HIV, a klamídia és a gonorrhoea. A bőrről bőrre terjedő HPV és herpesz ellen csökkenti a kockázatot, de nem szünteti meg, mert nem fed le minden érintkező felületet. Orális szexnél is használható óvszer vagy védőkendő.
+
+          A HPV elleni oltást Magyarországon a hetedikes lányok 2014, a fiúk 2020 óta ingyen megkaphatják az iskolában. Felnőttként is beadatható, saját költségen, és akkor is érdemes megfontolni, ha már éltél szexuális életet.
+
+          A HIV megelőzésére két gyógyszeres lehetőség létezik. A PrEP folyamatosan vagy alkalmanként szedett megelőző gyógyszer a nagyobb kockázatnak kitett embereknek. A PEP kockázatos helyzet utáni sürgősségi kezelés, amelyet 72 órán belül kell elkezdeni. Mindkettőről infektológus dönt.
+
+          Aki HIV-vel él, és a kezelés hatására a vírusszintje tartósan kimutathatatlan, az szexuális úton nem adja tovább a fertőzést. Ezt több ezer pár adatai igazolják.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Kockázatos együttlét után a HIV elleni sürgősségi kezelést (PEP) 72 órán belül kell elkezdeni. Ilyenkor ne várj: keresd fel a legközelebbi infektológiai ügyeletet vagy sürgősségi osztályt."
+      - cim: "Mikor és hogyan szűress"
+        szoveg: |
+          Szűrés javasolt új partnernél, mielőtt elhagyjátok az óvszert, védekezés nélküli együttlét után, tünet esetén, és évente, ha több partnered van.
+
+          A tesztek a fertőzés után csak bizonyos idő elteltével megbízhatók. Az amerikai járványügyi központ adatai szerint a vénás vérből végzett kombinált HIV-teszt a fertőzést 18–45 nappal a kockázatos helyzet után mutatja ki, az ujjbegyből vett vérrel végzett gyorsteszt 18–90 nappal utána. A klamídia és a gonorrhoea kimutatásához nagyjából két hét kell, a szifiliszhez egy hónap, de biztos eredményt három hónap után ad. Ha korábban teszteltél, a negatív eredményt az ablakperiódus után meg kell ismételni.
+
+          Ha volt orális vagy anális együttléted, a vizelet- és vérvizsgálat mellé torok- és végbélmintára is szükség lehet. Ezt külön kérni kell.
+
+          Magyarországon a bőr- és nemibeteg-gondozókat beutaló nélkül felkeresheted. A HIV-szűrés anonim módon és ingyenesen is elérhető. Pozitív eredménynél a korábbi partnereket értesíteni kell, ebben a gondozó segít.
+    abrak:
+      - cim: "Ablakperiódusok idővonalon"
+        leiras: "Vízszintes idővonal a kockázatos helyzettől 90 napig. Sávok jelzik, melyik teszt mikortól megbízható: klamídia és gonorrhoea 2 hét; kombinált HIV-labor 18–45 nap; HIV-gyorsteszt 18–90 nap; szifilisz 1–3 hónap. A PEP 72 órás határa külön kiemelve az idővonal elején."
+    tevhitek:
+      - tevhit: "Ha nincs tünetem, nem vagyok fertőzött."
+        teny: "A nemi úton terjedő fertőzések többsége tünetmentes, és így is továbbadható. Bizonyosságot csak a teszt ad."
+      - tevhit: "Orális szexszel nem lehet elkapni semmit."
+        teny: "A gonorrhoea, a klamídia, a szifilisz, a herpesz és a HPV orális szexszel is terjed, a torokban pedig többnyire tünetmentes marad."
+    gyik:
+      - k: "Új partnerem van. Hogyan hozzam szóba a szűrést?"
+        v: "Egyszerűen és magadra vonatkoztatva: „Új kapcsolat elején mindig megnézetem magam, te is megtennéd?” Ha közös programként kezelitek, senki nem érzi vádnak. Amíg nincs eredmény, használjatok óvszert."
+      - k: "HPV-pozitív lett a partnerem. Megcsalt?"
+        v: "Ebből nem lehet erre következtetni. A HPV évekig lappanghat tünet nélkül, és a szexuálisan aktív emberek többsége élete során átesik rajta. Az időpontot és a forrást utólag nem lehet megállapítani."
+      - k: "Herpeszem van. Lehet így párkapcsolatom?"
+        v: "Igen. A felnőttek jelentős része hordozza valamelyik herpeszvírust. Tünetes időszakban kerüld az érintkezést, a tünetmentes időszakban az óvszer és szükség esetén a megelőző gyógyszer csökkenti az átadás esélyét. A partnerednek joga van tudni róla, mielőtt döntést hoz."
+    gyakorlat:
+      cim: "Saját szűrési terv"
+      tipus: egyeni
+      perc: 10
+      lepesek:
+        - "Írd fel, mikor voltál utoljára szűrésen, és mit néztek meg."
+        - "Gondold végig, volt-e azóta új partnered vagy védekezés nélküli együttléted."
+        - "Keresd meg a lakóhelyedhez legközelebbi bőr- és nemibeteg-gondozót vagy szűrőhelyet, és írd fel a rendelési időt."
+        - "Ha esedékes, foglalj időpontot, vagy tegyél emlékeztetőt a naptáradba."
+    kviz:
+      - k: "Mennyi időn belül kell elkezdeni a HIV elleni sürgősségi kezelést?"
+        v: ["24 órán belül", "72 órán belül", "Egy héten belül"]
+        helyes: 1
+        m: "A PEP-et a kockázatos helyzet után legkésőbb 72 órával el kell kezdeni, minél előbb, annál jobb."
+      - k: "Miért kell megismételni a túl korán végzett negatív tesztet?"
+        v: ["Mert a fertőzés az ablakperiódus alatt még nem mutatható ki", "Mert a tesztek fele hibás", "Mert a negatív eredmény egy hónap után érvényét veszti"]
+        helyes: 0
+        m: "Minden tesztnek időre van szüksége, hogy a fertőzést kimutassa."
+      - k: "Mely fertőzések ellen véd csak részben az óvszer?"
+        v: ["A HIV és a klamídia ellen", "A gonorrhoea ellen", "A HPV és a herpesz ellen"]
+        helyes: 2
+        m: "Ezek bőrkontaktussal terjednek, és az óvszer nem fed le minden érintkező felületet."
+    szakember:
+      mikor:
+        - "Folyás, égő érzés vizeléskor, seb, hólyag, szemölcs vagy kiütés a nemi szerveken, a végbélnél vagy a szájban."
+        - "Védekezés nélküli együttlét ismeretlen státuszú partnerrel."
+        - "A partnered fertőzést jelzett."
+      kihez: "Bőr- és nemibeteg-gondozó (beutaló nélkül). HIV-kockázat után 72 órán belül infektológiai ügyelet vagy sürgősségi osztály."
+    fogalmak:
+      - ["Ablakperiódus", "A fertőzés és az első megbízható teszteredmény között eltelő idő."]
+      - ["PrEP", "A HIV-fertőzés megelőzésére a kockázatos helyzet előtt szedett gyógyszer."]
+      - ["PEP", "A HIV-fertőzés megelőzésére a kockázatos helyzet után, 72 órán belül elkezdett kezelés."]
+    kapcsolodo: [L20, L13, L24]
+    forrasok:
+      - "World Health Organization (2026). Sexually transmitted infections (STIs). Fact sheet. | https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)"
+      - "Centers for Disease Control and Prevention. HIV Testing. | https://www.cdc.gov/hivpartners/php/hiv-testing/"
+      - "Workowski KA, Bachmann LH, Chan PA és mtsai (2021). Sexually transmitted infections treatment guidelines, 2021. MMWR Recommendations and Reports, 70(4), 1–187."
+      - "Sexual Health London. When do I take my samples? What are the window periods? | https://www.shl.uk/faq/22"
+      - "Rodger AJ, Cambiano V, Bruun T és mtsai (2019). Risk of HIV transmission through condomless sex in serodifferent gay couples with the HIV-positive partner taking suppressive antiretroviral therapy (PARTNER): final results of a multicentre, prospective, observational study. The Lancet, 393(10189), 2428–2438."
+      - "Nemzeti Népegészségügyi és Gyógyszerészeti Központ. HPV elleni védőoltás az iskolai kampányoltás keretében. | https://www.nnk.gov.hu"
+
+  - id: L20
+    slug: fogamzasgatlas
+    cim: "Fogamzásgátlás"
+    osszefoglalo: "A módszerek hatékonysága között nagyságrendi különbségek vannak, főleg azért, mert némelyiket könnyű elrontani. A fogamzásgátlás mindkét fél ügye."
+    kulcspontok:
+      - "A tipikus használat mellett mért hatékonyság számít, mert ebben a tévedések is benne vannak."
+      - "A spirál és az implantátum mellett évente százból kevesebb mint egy nő esik teherbe."
+      - "Az óvszer tipikus használat mellett évi 13%-os eséllyel hibázik, de egyedül ez véd a fertőzések ellen."
+      - "A sürgősségi fogamzásgátlás annál hatásosabb, minél előbb alkalmazzák."
+    szakaszok:
+      - cim: "Tökéletes és tipikus használat"
+        szoveg: |
+          Minden módszernek két hatékonysági adata van. A tökéletes használat azt mutatja, mi történik, ha mindig hibátlanul alkalmazod. A tipikus használat azt, ami a valóságban történik: kimaradt tabletta, későn felhúzott óvszer. Az adat azt jelenti, hogy száz nőből hányan esnek teherbe egy év alatt.
+
+          Az amerikai járványügyi központ összesítése szerint tipikus használat mellett az implantátum 0,1, a hormonális spirál 0,1–0,4, a réz spirál 0,8, az injekció 4, a tabletta 7, a férfi óvszer 13 százalékos eséllyel hibázik. A megszakítás mellett nagyjából minden ötödik nő teherbe esik egy év alatt. Védekezés nélkül százból 85.
+
+          A különbség oka egyszerű. A spirált és az implantátumot nem lehet elfelejteni. A tablettát és az óvszert igen.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Teherbe esés esélye egy év alatt, tipikus használat mellett: implantátum 0,1%, hormonális spirál 0,1–0,4%, réz spirál 0,8%, injekció 4%, tabletta 7%, férfi óvszer 13%, megszakítás kb. 20% (CDC; Contraceptive Technology)."
+      - cim: "A férfi része"
+        szoveg: |
+          Az óvszer akkor működik jól, ha a mérete megfelelő, nem járt le, és a behatolás előtt kerül fel. Felhúzáskor a csúcsát össze kell nyomni, hogy ne maradjon benne levegő. Latex óvszerhez csak vízbázisú vagy szilikonos síkosító használható, mert az olaj és a testápoló percek alatt meggyengíti az anyagot. Tökéletes használat mellett az óvszer hibaaránya 2%.
+
+          A vazektómia rövid, helyi érzéstelenítésben végzett beavatkozás, amely az ondóvezetéket zárja el. A hibaaránya 0,15%. Véglegesnek kell tekinteni, és nem azonnal hat: nagyjából három hónap múlva ondóvizsgálat igazolja, hogy már nincs spermium.
+
+          A nő termékeny időszaka ciklusonként körülbelül hat nap. A spermiumok akár öt napig életképesek a női szervezetben, a petesejt az ovuláció után 12–24 óráig termékenyíthető meg. A naptáras számolás ezért bizonytalan.
+      - cim: "Sürgősségi fogamzásgátlás"
+        szoveg: |
+          Ha a védekezés elmaradt vagy az óvszer elszakadt, három lehetőség van. A levonorgesztrel tartalmú tabletta 72 órán belül vehető be, az uliprisztál tartalmú 120 órán belül, és a réz spirált öt napon belül lehet felhelyezni. Ez utóbbi a leghatékonyabb. Mindegyik annál jobban véd, minél korábban alkalmazzák.
+
+          A sürgősségi tabletta az ovulációt késlelteti vagy akadályozza meg. Meglévő terhességet nem szakít meg.
+
+          Magyarországon a sürgősségi tabletta vényköteles, orvosnak kell felírnia. A vénykötelesség eltörlése 2026-ban napirenden volt, ezért érdemes megnézni az aktuális szabályt. Recept kérhető nőgyógyásztól, háziorvostól, ügyeleten és online orvosi szolgáltatóknál is.
+
+          A kombinált tabletta növeli a trombózis kockázatát, főleg 35 év felett és dohányzás mellett. A módszer kiválasztása ezért orvosi konzultációt igényel.
+    abrak:
+      - cim: "Módszerek hatékonysága"
+        leiras: "Vízszintes oszlopdiagram a tipikus használat melletti hibaarányokkal, a legmegbízhatóbbtól a legkevésbé megbízhatóig: implantátum, hormonális spirál, vazektómia, réz spirál, injekció, tabletta, óvszer, megszakítás, védekezés nélkül. Külön ikon jelzi, melyik véd fertőzések ellen (csak az óvszer)."
+    tevhitek:
+      - tevhit: "A megszakítás megbízható, ha odafigyelek."
+        teny: "Tipikus használat mellett évente nagyjából minden ötödik pár teherbe esik vele. Az előváladékban is lehet spermium, és az időzítés könnyen csúszik."
+      - tevhit: "A sürgősségi tabletta abortusztabletta."
+        teny: "A sürgősségi tabletta az ovulációt késlelteti, így megelőzi a megtermékenyítést. Meglévő terhességre nincs hatása."
+    gyik:
+      - k: "Elszakadt az óvszer. Mi a teendő?"
+        v: "Minél előbb intézzétek el a sürgősségi fogamzásgátlást: a tabletta annál hatásosabb, minél hamarabb veszi be a partnered. Ha a fertőzési státuszotok nem ismert, a szűrést is tervezzétek be az ablakperiódusok szerint, HIV-kockázat esetén pedig 72 órán belül orvos kell."
+      - k: "Melyik a legjobb módszer?"
+        v: "Az, amelyik megbízható, és amelyet a partnered teste jól visel. A legkevesebb hibát a spirál és az implantátum adja. Ha új a kapcsolat, vagy nincs friss szűrés, óvszer is kell mellé, mert a fertőzések ellen egyedül az véd."
+      - k: "Mit tehetek férfiként azon túl, hogy óvszert húzok?"
+        v: "Beszélj róla, mielőtt szükség lenne rá. Oszd meg a költségeket, kísérd el a partneredet az orvoshoz, ha szeretné, és tudd, hol tart a ciklusa. Ha biztosan nem szeretnél több gyereket, a vazektómia is a te lehetőséged."
+    gyakorlat:
+      cim: "Közös fogamzásgátlási megbeszélés"
+      tipus: paros
+      perc: 20
+      lepesek:
+        - "Mondjátok el egymásnak, mit jelentene most egy nem tervezett terhesség."
+        - "Nézzétek át, mit használtok, és mennyire vagytok vele elégedettek mindketten."
+        - "Beszéljétek meg, mi a teendő, ha a módszer hibázik: ki intézi a receptet, hol van ügyelet."
+        - "Ha változtatnátok, foglaljatok időpontot nőgyógyászhoz."
+    kviz:
+      - k: "Mekkora az óvszer hibaaránya tipikus használat mellett egy év alatt?"
+        v: ["Kb. 2%", "Kb. 13%", "Kb. 40%"]
+        helyes: 1
+        m: "Tökéletes használat mellett 2%, a valóságban a hibák miatt 13%."
+      - k: "Miért megbízhatóbb a spirál és az implantátum a tablettánál?"
+        v: ["Mert több hormont tartalmaznak", "Mert a férfi termékenységére is hatnak", "Mert nem lehet elfelejteni vagy rosszul használni őket"]
+        helyes: 2
+        m: "A felhasználói hiba kiesik, ezért a tipikus és a tökéletes használat adata szinte azonos."
+      - k: "Meddig alkalmazható a leghatékonyabb sürgősségi módszer, a réz spirál?"
+        v: ["Öt napon belül", "12 órán belül", "Két héten belül"]
+        helyes: 0
+        m: "A réz spirál öt napon belül felhelyezve véd, és utána hosszú távú fogamzásgátlóként is bent maradhat."
+    szakember:
+      mikor:
+        - "Módszert választanátok vagy váltanátok."
+        - "A védekezés elmaradt vagy hibázott: sürgősségi fogamzásgátlás, minél előbb."
+        - "Hormonális fogamzásgátló mellett lábdagadás, mellkasi fájdalom, erős fejfájás vagy látászavar jelentkezik: azonnal orvos."
+      kihez: "Nőgyógyász. Vazektómiához urológus. Sürgős esetben ügyelet."
+    fogalmak:
+      - ["Tipikus használat", "A módszer valós körülmények közötti hatékonysága, a használati hibákkal együtt."]
+      - ["Vazektómia", "Az ondóvezeték elzárása helyi érzéstelenítésben. Tartós férfi fogamzásgátló módszer."]
+      - ["Sürgősségi fogamzásgátlás", "Védekezés nélküli együttlét után alkalmazott módszer, amely megelőzi a terhességet."]
+    kapcsolodo: [L19, L02, L05]
+    forrasok:
+      - "Centers for Disease Control and Prevention. Contraception and birth control methods. | https://www.cdc.gov/contraception/about/index.html"
+      - "Bradley SEK, Polis CB, Micks EA, Steiner MJ (2023). Effectiveness, safety, and comparative side effects. In: Cason P és mtsai (szerk.), Contraceptive Technology, 22. kiadás. Jones & Bartlett Learning."
+      - "Guttmacher Institute (2020). Contraceptive effectiveness in the United States. Fact sheet. | https://www.guttmacher.org/fact-sheet/contraceptive-effectiveness-united-states"
+      - "Lőczi L és mtsai (2023). Esemény utáni fogamzásgátlás. Szisztematikus irodalmi áttekintés. Orvosi Hetilap, 164(44), 1736–1748."
+      - "HVG (2024. március 9.). Vényköteles marad az esemény utáni tabletta Magyarországon. | https://hvg.hu/elet/20240309_esemeny-utani-tabletta-venykoteles"
+
+  - id: L21
+    slug: merevedesi-gondok
+    cim: "Merevedési gondok"
+    osszefoglalo: "A merevedési zavar gyakori, minden életkorban előfordul, és jól kezelhető. Érdemes kivizsgáltatni, mert az érrendszer állapotáról is árulkodik."
+    kulcspontok:
+      - "Az alkalmi kudarc természetes. Zavarról akkor beszélünk, ha a gond hónapok óta, az alkalmak többségében fennáll."
+      - "Az újonnan diagnosztizált betegek negyede 40 évnél fiatalabb."
+      - "A merevedési zavar évekkel megelőzheti a szívbetegség tüneteit."
+      - "A kezelés lépcsői: életmód, medencefenék-torna, gyógyszer, szexuálterápia."
+    szakaszok:
+      - cim: "Mikor zavar, és mi okozza"
+        szoveg: |
+          Mindenkivel előfordul, hogy nem jön létre vagy nem marad meg a merevedés. A diagnózis feltétele, hogy ez legalább hat hónapja, az alkalmak nagy többségében így legyen, és szenvedést okozzon.
+
+          Az okok három csoportba sorolhatók. Testi okok: az erek állapota (cukorbetegség, magas vérnyomás, magas koleszterinszint, dohányzás), hormonális eltérések, idegrendszeri betegségek, gyógyszerek. Lelki okok: teljesítményszorongás, depresszió, stressz, kapcsolati feszültség. A legtöbb esetben a kettő keveredik: egy enyhe testi ok mellé szorongás társul, és felerősíti.
+
+          Lelki eredetre utal, ha a gond hirtelen kezdődött, helyzetfüggő, a reggeli merevedés megvan, és önkielégítéskor minden rendben. Testi eredetre, ha fokozatosan romlott, és minden helyzetben fennáll.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "Egy olasz klinika adatai szerint a merevedési zavarral először jelentkező férfiak 26%-a 40 évnél fiatalabb volt (Capogrosso és mtsai, 2013)."
+      - cim: "Miért érdemes orvoshoz menni"
+        szoveg: |
+          A pénisz artériái vékonyabbak a szív koszorúereinél, ezért az érelmeszesedés itt okoz először tünetet. Egy közel tízezer férfit követő vizsgálatban a merevedési zavar ugyanolyan erősen jelezte előre a későbbi szív- és érrendszeri eseményeket, mint a dohányzás vagy a családi halmozódás. A merevedési gond ezért korai figyelmeztetés lehet, amellyel éveket nyersz.
+
+          A kivizsgálás egyszerű: beszélgetés, vérnyomásmérés, vérvétel (vércukor, koleszterin, reggeli tesztoszteron). Az urológusok naponta találkoznak ezzel a panasszal.
+      - cim: "Mi segít"
+        szoveg: |
+          Életmód. A rendszeres aerob mozgás, a fogyás, a dohányzás elhagyása és a jobb alvás önmagában javulást hozhat.
+
+          Medencefenék-torna. Egy brit vizsgálatban hat hónap edzés után a résztvevők 40%-ának helyreállt a normális merevedése, további 35%-uknál javult.
+
+          Gyógyszer. A szildenafil, a tadalafil és társaik az erek tágulását segítik. Szexuális inger nélkül nem hatnak, a vágyat nem növelik. Vénykötelesek, és nitrát tartalmú szívgyógyszerrel együtt életveszélyes vérnyomásesést okozhatnak. Az interneten árult, ellenőrizetlen készítmények hatóanyaga és adagja bizonytalan.
+
+          Szexuálterápia. Ha szorongás áll a háttérben, az érzéki fókusz és a figyelem áthelyezése a tartós megoldás. Gyógyszerrel kombinálva is alkalmazható.
+
+          Ha ezek nem elegendők, az urológus vákuumpumpát, injekciós kezelést vagy implantátumot is ajánlhat.
+    tevhitek:
+      - tevhit: "Ha nem áll fel, nem kívánom a partneremet."
+        teny: "A merevedés az erek és az idegrendszer működésén múlik. Erős vonzalom mellett is elmaradhat fáradtság, szorongás, alkohol vagy betegség miatt."
+      - tevhit: "A potencianövelő gyógyszer vágyat csinál."
+        teny: "Ezek a szerek a véráramlást segítik. Vágy és szexuális inger nélkül nem történik semmi."
+    gyik:
+      - k: "Az óvszer felhúzása közben mindig elmegy a merevedésem. Mit tegyek?"
+        v: "Ez gyakori: megszakad az inger, és megjelenik a figyelés. Gyakorold egyedül, önkielégítés közben, hogy rutinná váljon. Kérd meg a partneredet, hogy ő tegye fel, vagy közben is érintsen. Nézd meg a méretet is: a túl szűk óvszer rontja a merevedést."
+      - k: "Mit mondjak a partneremnek?"
+        v: "Az igazat, röviden: „Néha nem megy, és ilyenkor nagyon izgulok miatta. Nem veled van baj.” A hallgatás azt a magyarázatot hagyja meg neki, hogy nem kívánod."
+      - k: "Fiatal vagyok, mégis előfordul. Normális ez?"
+        v: "Igen, gyakori. Fiatalon a leggyakoribb ok a szorongás, az alkohol, a kialvatlanság és az új partnerrel járó feszültség. Ha a reggeli merevedésed megvan, az erek rendben vannak. Ha a gond hónapok óta tart, egy kivizsgálás megnyugtat."
+    gyakorlat:
+      cim: "Helyzetnapló két hétig"
+      tipus: egyeni
+      perc: 3
+      lepesek:
+        - "Minden reggel jegyezd fel, volt-e merevedésed ébredéskor."
+        - "Minden szexuális helyzet után (egyedül vagy partnerrel) írd fel: milyen volt a merevedés 0–10 skálán, mennyit aludtál, ittál-e, mennyire izgultál."
+        - "Két hét után nézd meg, milyen helyzetekben jobb, és milyenekben gyengébb."
+        - "Ha orvoshoz mész, vidd magaddal a naplót."
+    kviz:
+      - k: "Mire utal, ha a reggeli merevedés megvan, partnerrel viszont nem megy?"
+        v: ["Inkább lelki eredetre", "Súlyos érbetegségre", "Alacsony tesztoszteronszintre"]
+        helyes: 0
+        m: "A reggeli merevedés azt mutatja, hogy az erek és az idegek működnek."
+      - k: "Miért lehet a merevedési zavar korai figyelmeztető jel?"
+        v: ["Mert mindig prosztatabetegséget jelez", "Mert a tesztoszteron hiánya okozza", "Mert a pénisz vékony erei hamarabb mutatják az érelmeszesedést, mint a szív erei"]
+        helyes: 2
+        m: "A merevedési zavar évekkel megelőzheti a szívbetegség tüneteit."
+      - k: "Mit kell tudni a szildenafil típusú gyógyszerekről?"
+        v: ["Vágyat keltenek", "Szexuális inger kell hozzájuk, és nitráttal együtt veszélyesek", "Recept nélkül, bárhonnan biztonságosan beszerezhetők"]
+        helyes: 1
+        m: "Vénykötelesek, és csak orvosi vizsgálat után szedhetők."
+    szakember:
+      mikor:
+        - "A gond három hónapja vagy régebb óta fennáll."
+        - "A reggeli merevedések is elmaradtak."
+        - "Cukorbetegséged, magas vérnyomásod van, dohányzol, vagy a családban korai szívbetegség fordult elő."
+        - "Gyógyszer mellett négy óránál tovább tartó merevedés: azonnal sürgősségi osztály."
+      kihez: "Urológus vagy andrológus (beutaló nélkül). Szorongásos háttérnél szexuálpszichológus is."
+    fogalmak:
+      - ["Merevedési zavar", "Tartós képtelenség a kielégítő együttléthez elegendő merevedés elérésére vagy megtartására."]
+      - ["PDE5-gátlók", "A merevedést a véráramlás fokozásával segítő gyógyszercsoport, például a szildenafil és a tadalafil."]
+    kapcsolodo: [L02, L11, L06]
+    forrasok:
+      - "Capogrosso P, Colicchia M, Ventimiglia E és mtsai (2013). One patient out of four with newly diagnosed erectile dysfunction is a young man – worrisome picture from the everyday clinical practice. Journal of Sexual Medicine, 10(7), 1833–1841."
+      - "Thompson IM, Tangen CM, Goodman PJ, Probstfield JL, Moinpour CM, Coltman CA (2005). Erectile dysfunction and subsequent cardiovascular disease. JAMA, 294(23), 2996–3002."
+      - "Dorey G, Speakman MJ, Feneley RCL, Swinkels A, Dunn CDR (2005). Pelvic floor exercises for erectile dysfunction. BJU International, 96(4), 595–597."
+      - "Salonia A és mtsai. EAU Guidelines on Sexual and Reproductive Health. European Association of Urology (évente frissül). | https://uroweb.org/guidelines/sexual-and-reproductive-health"
+
+  - id: L22
+    slug: korai-es-kesleltetett-magomles
+    cim: "Korai és késleltetett magömlés"
+    osszefoglalo: "A legtöbb férfi, aki túl gyorsnak tartja magát, az átlagos tartományba esik. A valódi korai magömlés tanulható technikákkal és gyógyszerrel is kezelhető."
+    kulcspontok:
+      - "A behatolástól a magömlésig eltelő idő mediánja 5,4 perc."
+      - "Korai magömlésről akkor beszélünk, ha ez tartósan egy perc körüli vagy rövidebb, nincs felette kontroll, és szenvedést okoz."
+      - "A stop–start módszer és a medencefenék-tréning mérhető javulást hoz."
+      - "A behatolás hossza keveset számít a partner kielégülésében."
+    szakaszok:
+      - cim: "Mi az átlagos"
+        szoveg: |
+          Egy öt országban végzett vizsgálatban 500 pár mérte stopperrel a behatolástól a magömlésig eltelő időt. A medián 5,4 perc volt, a szélső értékek fél perc és 44 perc. A harminc év alattiaknál az átlag hosszabb, az ötven felettieknél rövidebb volt.
+
+          Amerikai és kanadai szexuálterapeutákat is megkérdeztek, mit tartanak megfelelőnek. A válaszuk: a 3–7 perc megfelelő, a 7–13 perc kívánatos, a 10–30 perc már túl hosszú. A pornóban látott félórás jelenetek vágás eredményei.
+
+          A szakmai meghatározás szerint élethosszig tartó korai magömlésről akkor van szó, ha a magömlés az első szexuális élményektől kezdve szinte mindig egy percen belül bekövetkezik. A szerzett formánál a korábbi idő jelentősen lecsökken, gyakran három perc alá. Mindkettőhöz hozzátartozik, hogy a férfi nem tudja késleltetni, és ez szenvedést okoz neki. Ilyen szigorú értelemben a férfiak néhány százaléka érintett, miközben felmérésekben 20–30% mondja magáról, hogy túl gyors.
+        kiemeles:
+          tipus: kutatas
+          szoveg: "500 pár stopperes mérése alapján a behatolástól a magömlésig eltelő idő mediánja 5,4 perc (Waldinger és mtsai, 2005)."
+      - cim: "Mit tehetsz magad"
+        szoveg: |
+          Stop–start. Önkielégítés közben figyeld az izgalmadat tízes skálán. Hétnél állj meg, várd meg, amíg ötre csökken, és folytasd. Egy alkalommal három-négy megállás után jöhet az orgazmus. Ha egyedül megy, következik ugyanez a partner kezével, majd behatolással. A cél az, hogy megismerd a visszafordíthatatlan pont előtti érzeteket.
+
+          Medencefenék. Egy olasz vizsgálatban 40, élethosszig tartó korai magömléssel élő férfi 12 hétig végzett medencefenék-tréninget, és 33-an közülük megtanulták késleltetni a magömlést. A kulcs az izom tudatos ellazítása a kritikus pont közelében.
+
+          Tempó és helyzet. A lassabb, mélyebb mozgás, a szünetek és az olyan pozíció, ahol a partnered mozog, csökkenti az ingert. A vastagabb óvszer szintén.
+
+          Sorrend. Ha a partnered előbb jut el az orgazmusig kézzel vagy szájjal, a behatolás hossza elveszti a tétjét.
+      - cim: "Orvosi kezelés és a másik véglet"
+        szoveg: |
+          Ha a gyakorlatok nem elegendők, az urológus két dolgot ajánlhat. Az érzéstelenítő krém vagy spray a makk érzékenységét csökkenti, együttlét előtt kell alkalmazni. A dapoxetin szükség szerint, az együttlét előtt egy-három órával bevett tabletta, amely megnyújtja a magömlésig eltelő időt. Mindkettő vényköteles.
+
+          A késleltetett magömlés ritkább. Ilyenkor a magömlés megfelelő inger mellett is nagyon későn vagy egyáltalán nem következik be. Gyakori oka az antidepresszáns, az alkohol, az életkor, valamint az, ha valaki önkielégítéskor olyan erős vagy sajátos ingerhez szokott, amelyet a partnerrel való együttlét nem ad meg. A kezelés a gyógyszer felülvizsgálatából, az önkielégítési szokások megváltoztatásából és szexuálterápiából áll.
+    tevhitek:
+      - tevhit: "Az igazi férfi fél óráig bírja."
+        teny: "A mért medián öt és fél perc. A terapeuták a 7–13 percet tartják kívánatosnak, a fél órát már túl hosszúnak."
+      - tevhit: "Ha másra gondolok, tovább bírom."
+        teny: "A figyelem elterelése épp azokról az érzetekről von el, amelyekből megtanulhatnád a kontrollt, és az élményt is elveszi. A stop–start az érzetek megfigyelésére épít."
+    gyik:
+      - k: "Új partnerrel sokkal gyorsabb vagyok. Ez korai magömlés?"
+        v: "Valószínűleg nem. Új helyzetben az izgalom és az idegesség egyaránt magasabb, és ez gyorsít. Ha néhány alkalom után visszaáll a megszokott idő, nincs teendő."
+      - k: "Segít, ha együttlét előtt kielégítem magam?"
+        v: "Sokaknál igen, mert a refrakter idő után lassabban épül fel az izgalom. Tartós megoldásnak kevés, és idősebb korban a merevedést is nehezítheti. A stop–start hosszabb távon többet ad."
+      - k: "A partnerem azt mondja, nem zavarja, engem viszont igen. Kinek higgyek?"
+        v: "Neki. A nők többségének az orgazmushoz csiklóingerlés kell, és ebben a behatolás hossza keveset számít. Ha téged zavar, a saját kontrollérzésed miatt érdemes gyakorolni."
+    gyakorlat:
+      cim: "Stop–start, első szint"
+      tipus: egyeni
+      perc: 15
+      lepesek:
+        - "Önkielégítés közben figyeld az izgalmadat 0–10 skálán."
+        - "Amikor eléred a hetest, állj meg teljesen, lélegezz lassan, lazítsd el a medencefenék izmait."
+        - "Várd meg, amíg az izgalom ötösre csökken, majd folytasd. Ismételd háromszor."
+        - "A negyedik alkalommal engedd meg az orgazmust. Gyakorold hetente háromszor, négy héten át."
+    kviz:
+      - k: "Mennyi a behatolástól a magömlésig eltelő idő mediánja?"
+        v: ["Kb. 2 perc", "Kb. 5,4 perc", "Kb. 15 perc"]
+        helyes: 1
+        m: "500 pár stopperes mérése alapján."
+      - k: "Mi kell a korai magömlés diagnózisához a rövid időn kívül?"
+        v: ["A partner panasza", "Alacsony tesztoszteronszint", "A kontroll hiánya és az, hogy szenvedést okoz"]
+        helyes: 2
+        m: "A rövid idő önmagában nem zavar, ha a férfit és a párt nem terheli."
+      - k: "Mi a stop–start módszer lényege?"
+        v: ["Megismerni a visszafordíthatatlan pont előtti érzeteket, és ott megállni", "Elterelni a figyelmet az érzetekről", "Minél ritkábban szexelni"]
+        helyes: 0
+        m: "A módszer a testi jelek felismerésére tanít."
+    szakember:
+      mikor:
+        - "A magömlés szinte mindig egy percen belül bekövetkezik, és ez régóta így van."
+        - "A korábban megszokott idő hirtelen lerövidült, főleg ha merevedési gond is társul hozzá."
+        - "A magömlés rendszeresen elmarad vagy nagyon késik, és ez zavar."
+        - "Fájdalmas magömlés vagy véres ondó."
+      kihez: "Urológus vagy andrológus, mellette szexuálpszichológus."
+    fogalmak:
+      - ["Korai magömlés", "Tartósan nagyon rövid idő alatt bekövetkező magömlés, amely felett nincs kontroll, és szenvedést okoz."]
+      - ["Stop–start módszer", "Gyakorlat, amelyben az ingerlést a magömlés előtt megszakítod, majd az izgalom csökkenése után folytatod."]
+      - ["Visszafordíthatatlan pont", "Az a pillanat, amely után a magömlés már nem tartható vissza."]
+    kapcsolodo: [L02, L04, L11]
+    forrasok:
+      - "Waldinger MD, Quinn P, Dilleen M, Mundayat R, Schweitzer DH, Boolell M (2005). A multinational population survey of intravaginal ejaculation latency time. Journal of Sexual Medicine, 2(4), 492–497."
+      - "Serefoglu EC, McMahon CG, Waldinger MD és mtsai (2014). An evidence-based unified definition of lifelong and acquired premature ejaculation: report of the second International Society for Sexual Medicine Ad Hoc Committee for the Definition of Premature Ejaculation. Journal of Sexual Medicine, 11(6), 1423–1441."
+      - "Corty EW, Guardiani JM (2008). Canadian and American sex therapists' perceptions of normal and abnormal ejaculatory latencies: how long should intercourse last? Journal of Sexual Medicine, 5(5), 1251–1256."
+      - "Pastore AL, Palleschi G, Fuschi A és mtsai (2014). Pelvic floor muscle rehabilitation for patients with lifelong premature ejaculation: a novel therapeutic approach. Therapeutic Advances in Urology, 6(3), 83–88."
+      - "Althof SE, McMahon CG, Waldinger MD és mtsai (2014). An update of the International Society of Sexual Medicine's guidelines for the diagnosis and treatment of premature ejaculation (PE). Sexual Medicine, 2(2), 60–90."
+
+  - id: L23
+    slug: fajdalom-szarazsag-vaginizmus
+    cim: "Fájdalom, szárazság, vaginizmus"
+    osszefoglalo: "A fájdalmas szex mindig jelzés, amelyet komolyan kell venni. Szinte minden oka kezelhető, és az első lépés az, hogy fájdalom esetén megálltok."
+    kulcspontok:
+      - "A szex közbeni fájdalom gyakori, de eltűrni soha nem kell."
+      - "A leggyakoribb, könnyen orvosolható ok a kevés izgalom és a szárazság."
+      - "A vaginizmus akaratlan izomgörcs, amely gyógytornával és terápiával jól kezelhető."
+      - "A fájdalom eltűrése félelmet épít, és a következő alkalommal erősebb izomfeszülést okoz."
+    szakaszok:
+      - cim: "Mennyire gyakori, és mi okozza"
+        szoveg: |
+          Egy brit országos felmérésben a szexuálisan aktív nők 7,5%-a számolt be arról, hogy az előző évben legalább három hónapon át fájdalmas volt számára a szex. A fiatal felnőtteknél és a változókor körül volt a leggyakoribb.
+
+          A felszíni, a hüvelybemenetnél jelentkező fájdalom leggyakoribb okai: kevés izgalom, szárazság, gombás vagy bakteriális fertőzés, a hüvelybemenet túlérzékenysége, bőrbetegség, szülési sérülés hege. A mély, behatoláskor a medencében érzett fájdalom mögött endometriózis, ciszta vagy kismedencei gyulladás állhat.
+
+          Férfiaknál is előfordul fájdalom. Okozhatja szűk fityma, rövid fék, a pénisz görbületével járó Peyronie-kór, prosztatagyulladás vagy fertőzés.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Ha fáj, álljatok meg. A fájdalom eltűrésétől a test megtanulja, hogy a behatolás veszély, és legközelebb erősebb izomfeszüléssel védekezik."
+      - cim: "Szárazság és síkosítók"
+        szoveg: |
+          A szárazság nagyon gyakori. Okozhatja az, hogy a behatolás túl korán jön, a ciklus adott szakasza, hormonális fogamzásgátló, szoptatás, változókor, antihisztamin, antidepresszáns, stressz.
+
+          A síkosító az egyszerű megoldás. A vízbázisú minden óvszerrel és eszközzel használható, de hamarabb beszárad. A szilikonos tovább csúszik, és vízben is működik, a szilikon játékszereket viszont károsíthatja. Az olaj alapú a latex óvszert tönkreteszi. Érzékeny nyálkahártyánál érdemes illat- és glicerinmentes terméket választani.
+
+          Változókor után a helyileg alkalmazott ösztrogén és a rendszeresen használt hüvelyhidratáló a szövet állapotát is javítja. Ezt nőgyógyász írja fel.
+
+          Anális együttlétnél a síkosító mindig szükséges, mert a végbél nem termel nedvességet, a szövete pedig sérülékenyebb.
+      - cim: "Vaginizmus és a fájdalom köre"
+        szoveg: |
+          Vaginizmusnál a hüvelybemenet körüli izmok a behatolás kísérletére akaratlanul összehúzódnak. A behatolás ettől fájdalmas vagy lehetetlen, és ez gyakran tamponnal és nőgyógyászati vizsgálatnál is így van. A mai diagnosztika a fájdalmat, az izomfeszülést és a behatolástól való félelmet egyetlen állapotként kezeli, mert egymást erősítik: a fájdalom félelmet kelt, a félelemtől megfeszül az izom, a feszes izom miatt jobban fáj.
+
+          A kezelés ezt a kört bontja le. A medencefenék-gyógytornász megtanítja az izmok ellazítását. A fokozatos tágítás saját tempóban, egyre nagyobb méretű tágítókkal történik. A szexuálterápia a félelemmel dolgozik. A kombinált kezelés eredményei jók.
+
+          Partnerként annyit tehetsz, hogy leveszed a behatolást az asztalról, amíg a kezelés tart, és megmutatod, hogy az együttlét anélkül is teljes. A sürgetés minden formája ront a helyzeten.
+    tevhitek:
+      - tevhit: "Az első alkalmak mindig fájnak, ezt ki kell bírni."
+        teny: "Elegendő izgalommal, síkosítóval és türelemmel az első behatolásnak sem kell fájnia. A fájdalom azt jelzi, hogy valamin változtatni kell."
+      - tevhit: "A síkosító azoknak való, akikkel valami baj van."
+        teny: "A nedvesség mennyisége sok mindentől függ, és a vágyról keveset árul el. A síkosító kényelmesebbé és biztonságosabbá teszi a szexet, az óvszer is ritkábban szakad vele."
+    gyik:
+      - k: "A partneremnek fáj a behatolás, de azt mondja, folytassam. Mit tegyek?"
+        v: "Állj meg, és mondd el, hogy neked sem jó, ha neki fáj. Sok nő azért kéri a folytatást, mert nem akar csalódást okozni. Váltsatok másra, és beszéljétek meg, hogy megnézeti orvossal."
+      - k: "Hova forduljon, akinek vaginizmusa van?"
+        v: "Először nőgyógyászhoz, aki kizárja a fertőzést és az egyéb testi okokat. Utána medencefenékre szakosodott gyógytornász és szexuálpszichológus együtt adja a legjobb eredményt. Érdemes előre megkérdezni, van-e tapasztalatuk ezzel az állapottal."
+      - k: "Nekem fáj együttlét közben, férfiként. Mi lehet ez?"
+        v: "A leggyakoribb ok a szűk fityma vagy a rövid fék, amely merevedéskor megfeszül. Okozhatja fertőzés, a pénisz görbülete vagy prosztatagyulladás is. Urológus rövid vizsgálattal megállapítja, és a legtöbb ok egyszerűen kezelhető."
+    gyakorlat:
+      cim: "Fájdalomtérkép"
+      tipus: reflexio
+      perc: 10
+      lepesek:
+        - "Ha neked vagy a partnerednek fáj, írjátok le: pontosan hol (bemenetnél vagy mélyen), mikor (elején, közben, utána), milyen jellegű (égő, szúró, tompa)."
+        - "Jegyezzétek fel, mi enyhíti és mi rontja: síkosító, pozíció, ciklusnap, idő."
+        - "Írjátok fel, mióta tart, és volt-e előtte olyan időszak, amikor nem fájt."
+        - "Vigyétek a jegyzetet az orvoshoz, mert felgyorsítja a diagnózist."
+    kviz:
+      - k: "Mi a teendő, ha együttlét közben fájdalom jelentkezik?"
+        v: ["Megállni, és másra váltani", "Gyorsan befejezni", "Folytatni, mert idővel megszokja a test"]
+        helyes: 0
+        m: "A fájdalom eltűrése erősíti a félelmet és az izomfeszülést."
+      - k: "Melyik síkosító nem használható latex óvszerrel?"
+        v: ["A vízbázisú", "A szilikonos", "Az olaj alapú"]
+        helyes: 2
+        m: "Az olaj percek alatt meggyengíti a latexet."
+      - k: "Mi tartja fenn a vaginizmust?"
+        v: ["A túl kevés próbálkozás", "A fájdalom, a félelem és az izomfeszülés egymást erősítő köre", "A hüvely veleszületett szűkössége"]
+        helyes: 1
+        m: "A kezelés ezt a kört bontja le gyógytornával, fokozatos tágítással és terápiával."
+    szakember:
+      mikor:
+        - "A fájdalom több alkalommal visszatér, síkosító és elegendő idő mellett is."
+        - "Mély, medencei fájdalom, együttlét utáni vérzés, szokatlan folyás."
+        - "A behatolás egyáltalán nem lehetséges."
+        - "Férfiaknál: fájdalom merevedéskor vagy magömléskor, új görbület, a fityma nem húzható hátra."
+      kihez: "Nőgyógyász, illetve urológus. Vaginizmusnál medencefenék-gyógytornász és szexuálpszichológus."
+    fogalmak:
+      - ["Vaginizmus", "A hüvelybemenet körüli izmok akaratlan összehúzódása, amely fájdalmassá vagy lehetetlenné teszi a behatolást."]
+      - ["Diszpareunia", "Szexuális együttlét közben vagy után jelentkező fájdalom orvosi neve."]
+      - ["Hüvelytágító", "Fokozatosan növekvő méretű eszközkészlet, amellyel a hüvely izmai saját tempóban szoktathatók a behatoláshoz."]
+    kapcsolodo: [L01, L05, L24]
+    forrasok:
+      - "Mitchell KR, Geary R, Graham CA és mtsai (2017). Painful sex (dyspareunia) in women: prevalence and associated factors in a British population probability survey. BJOG, 124(11), 1689–1697."
+      - "Bergeron S, Corsini-Munt S, Aerts L, Rancourt K, Rosen NO (2015). Female sexual pain disorders: a review of the literature on etiology and treatment. Current Sexual Health Reports, 7(3), 159–169."
+      - "American Psychiatric Association (2013). Diagnostic and Statistical Manual of Mental Disorders, 5. kiadás (DSM-5): genito-pelvic pain/penetration disorder. Arlington: APA."
+      - "The North American Menopause Society (2020). The 2020 genitourinary syndrome of menopause position statement. Menopause, 27(9), 976–992."
+
+  - id: L24
+    slug: mikor-kell-szakember
+    cim: "Mikor kell szakember, és melyik"
+    osszefoglalo: "A szexuális gondok mögött testi és lelki okok egyaránt állhatnak, ezért az első lépés többnyire az orvosi kivizsgálás. Néhány helyzetben órák számítanak."
+    kulcspontok:
+      - "A négy óránál tovább tartó merevedés és a hirtelen herefájdalom sürgősségi eset."
+      - "Három hónapnál tovább tartó, szenvedést okozó gonddal érdemes szakemberhez menni."
+      - "Urológushoz, nőgyógyászhoz és bőr- és nemibeteg-gondozóba beutaló nélkül mehetsz."
+      - "A szexuálterápia beszélgetés és otthoni gyakorlatok sora. A rendelőben nincs vetkőzés és nincs érintés."
+    szakaszok:
+      - cim: "Amikor órák számítanak"
+        szoveg: |
+          Négy óránál tovább tartó, fájdalmas merevedés. A pangó vér károsítja a szövetet, és maradandó merevedési zavart okozhat. Azonnal sürgősségi osztályra kell menni.
+
+          Hirtelen, erős herefájdalom, hányingerrel vagy anélkül. Herecsavarodás lehet, amelynél a here vérellátása megszűnik. Hat órán belül műteni kell.
+
+          Roppanó hang és éles fájdalom merev péniszen, utána gyors duzzanat és elszíneződés. Ez a barlangos test szakadása, és sürgős műtétet igényel.
+
+          HIV-kockázattal járó együttlét. A megelőző kezelést 72 órán belül kell elkezdeni.
+
+          Szexuális erőszak után. Az orvosi ellátás a sérülések, a fertőzések és a terhesség megelőzése miatt sürgős, és a nyomok rögzítése is ekkor lehetséges, akkor is, ha a feljelentésről még nem döntöttél. Az Áldozatsegítő Vonal éjjel-nappal ingyen hívható.
+        kiemeles:
+          tipus: figyelem
+          szoveg: "Sürgős esetben: 112. Áldozatsegítő Vonal: 06 80 225 225 (ingyenes, 0–24). NANE segélyvonal bántalmazott nőknek: 06 80 505 101. Kríziskezelő és Információs Telefonszolgálat: 06 80 205 520. Lelki elsősegély: 116 123."
+      - cim: "Ki mivel foglalkozik"
+        szoveg: |
+          Háziorvos: első lépés, ha nem tudod, hova fordulj. Laborvizsgálatot kér, átnézi a gyógyszereidet, beutal.
+
+          Urológus, andrológus: merevedés, magömlés, here, prosztata, férfi hormonok, fájdalom.
+
+          Nőgyógyász: fájdalom, szárazság, vérzés, fogamzásgátlás, változókor.
+
+          Bőr- és nemigyógyász: fertőzések szűrése és kezelése.
+
+          Endokrinológus: hormonális eltérések.
+
+          Medencefenék-gyógytornász: izomfeszülés, vaginizmus, szülés utáni állapot, a medencefenék erősítése és lazítása mindkét nemnél.
+
+          Szexuálpszichológus, szexuálterapeuta: vágy, szorongás, orgazmus, szégyen, kényszeres viselkedés. Egyénnel és párral is dolgozik.
+
+          Párterapeuta: ha a szexuális gond a kapcsolat egészéből fakad.
+
+          Pszichiáter: ha depresszió, szorongásos zavar vagy a gyógyszerelés a kérdés.
+
+          Magyarországon az urológiát, a nőgyógyászatot és a bőrgyógyászatot beutaló nélkül is felkeresheted.
+      - cim: "Hogyan válassz, és mire számíts"
+        szoveg: |
+          A szexuálterapeuta megnevezést Magyarországon többféle végzettséggel használják. Kérdezz rá, mi az alapvégzettsége (pszichológus vagy orvos), van-e szexuálterápiás képzettsége, és dolgozott-e már a tiédhez hasonló problémával. A jó szakember ezekre szívesen válaszol.
+
+          Az első alkalom beszélgetés: mi a gond, mióta tart, mit próbáltál, milyen az egészséged és a kapcsolatod. A szexuálterápia jellemzően heti vagy kétheti ülésekből és otthoni gyakorlatokból áll. A rendelőben mindenki ruhában marad, a terapeuta nem érint meg.
+
+          Az orvosi vizithez készülj fel. Írd össze a tüneteket, az időpontokat, a szedett gyógyszereket és a kérdéseidet. Az orvosod hetente több ilyen panasszal találkozik, a te eseted neki a munkája része.
+
+          Ez a felület ismereteket ad, vizsgálatot és diagnózist nem pótol.
+    tevhitek:
+      - tevhit: "Szexuális gonddal orvoshoz menni kínos, és úgysem tudnak mit kezdeni vele."
+        teny: "A szexuális panaszok az urológiai és nőgyógyászati rendelések mindennapi részei, és a legtöbbre van hatásos kezelés."
+      - tevhit: "A szexuálterápián meztelenül kell gyakorolni a terapeuta előtt."
+        teny: "A szexuálterápia beszélgetésből áll. A gyakorlatokat otthon végzed, egyedül vagy a partnereddel."
+    gyik:
+      - k: "Honnan tudjam, hogy testi vagy lelki eredetű a gondom?"
+        v: "Sokszor mindkettő. Lelki eredetre utal a hirtelen kezdet és a helyzetfüggés. Testire a fokozatos romlás és az, hogy minden helyzetben fennáll. A biztos út, ha először orvos zárja ki a testi okokat, mert azok egy része más betegséget is jelezhet."
+      - k: "Mennyi idő után számít tartósnak egy probléma?"
+        v: "A legtöbb szexuális zavar diagnózisához hat hónapos fennállás kell. Szakemberhez viszont már három hónap után érdemes menni, vagy korábban, ha a gond szenvedést okoz, romlik, vagy fájdalommal jár."
+      - k: "A partnerem nem hajlandó terápiára jönni. Van értelme egyedül mennem?"
+        v: "Igen. Az egyéni munka is változtat a kettőtök közötti dinamikán, és sok partner később csatlakozik, amikor látja, hogy nem őt akarják hibáztatni."
+    gyakorlat:
+      cim: "Felkészülés a vizitre"
+      tipus: egyeni
+      perc: 15
+      lepesek:
+        - "Írd le egy mondatban, mi a gond, és mióta tart."
+        - "Sorold fel a szedett gyógyszereket és étrend-kiegészítőket, az ismert betegségeidet, a dohányzási és alkoholfogyasztási szokásaidat."
+        - "Jegyezd fel, mit próbáltál eddig, és mi lett az eredménye."
+        - "Írj fel három kérdést, amelyre választ szeretnél kapni."
+    kviz:
+      - k: "Mi a teendő négy óránál tovább tartó, fájdalmas merevedés esetén?"
+        v: ["Hideg zuhany, és várni reggelig", "Azonnal sürgősségi osztályra menni", "Időpontot kérni az urológushoz a következő hétre"]
+        helyes: 1
+        m: "A pangó vér órák alatt maradandóan károsítja a szövetet."
+      - k: "Mi történik egy szexuálterápiás ülésen?"
+        v: ["Testi vizsgálat", "Gyakorlatok a terapeuta jelenlétében", "Beszélgetés, a gyakorlatokat otthon végzed"]
+        helyes: 2
+        m: "A rendelőben mindenki ruhában marad, érintés nincs."
+      - k: "Mely szakrendelésekre mehetsz beutaló nélkül Magyarországon?"
+        v: ["Urológia, nőgyógyászat, bőrgyógyászat", "Csak a háziorvoshoz", "Endokrinológia és kardiológia"]
+        helyes: 0
+        m: "Ezeket közvetlenül is felkeresheted."
+    szakember:
+      mikor:
+        - "Bármelyik sürgős jel: tartós fájdalmas merevedés, hirtelen herefájdalom, sérülés, HIV-kockázat, erőszak."
+        - "Három hónapja fennálló, szenvedést okozó szexuális gond."
+        - "Fájdalom, vérzés, csomó, seb vagy szokatlan váladék."
+        - "A szexuális gond miatt romlik a hangulatod vagy a kapcsolatod."
+      kihez: "Sürgős esetben 112 vagy sürgősségi osztály. Egyébként háziorvos, urológus, nőgyógyász vagy szexuálpszichológus, a panasz jellegétől függően."
+    fogalmak:
+      - ["Szexuálterápia", "Beszélgetésre és otthoni gyakorlatokra épülő kezelés szexuális nehézségekre, egyéneknek és pároknak."]
+      - ["Tartós merevedés", "Négy óránál tovább fennálló, többnyire fájdalmas merevedés, amely sürgősségi ellátást igényel."]
+      - ["Herecsavarodás", "A here megcsavarodása a saját tengelye körül, amely elzárja a vérellátását. Órákon belül műteni kell."]
+    kapcsolodo: [L19, L21, L23]
+    forrasok:
+      - "Salonia A és mtsai. EAU Guidelines on Sexual and Reproductive Health. European Association of Urology (évente frissül). | https://uroweb.org/guidelines/sexual-and-reproductive-health"
+      - "Európai igazságügyi portál. A bűncselekmények áldozatainak jogai – Magyarország: támogatásra és segítségnyújtásra vonatkozó jogaim. | https://e-justice.europa.eu/topics/your-rights/victims-crime/victims-rights-country/5-my-rights-support-and-assistance/hu_en"
+      - "NANE Egyesület. Segélyvonal. | https://nane.hu"
+      - "McCabe MP, Sharlip ID, Lewis R és mtsai (2016). Incidence and prevalence of sexual dysfunction in women and men: a consensus statement from the Fourth International Consultation on Sexual Medicine 2015. Journal of Sexual Medicine, 13(2), 144–152."
