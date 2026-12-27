@@ -20,7 +20,10 @@ function foot(n){
 }
 function show(i){
  cancel();cancel=()=>{};mode=i;
- choices(names,i,show,$('#labnav'));
+ choices(names,i,j=>{
+  history.replaceState(null,'',['#atlasz','#paros','#elet','#mozgas'][j]);
+  show(j);
+ },$('#labnav'));
  [atlas,pair,cycle,motion][i]();
 }
 const parts=[
@@ -183,5 +186,10 @@ function motion(i=0){
  $('#reset').onclick=()=>{stop();slider.value=0;paint()};
  paint();
 }
-show(0);
+function openPanel(){
+ const tab=['#atlasz','#paros','#elet','#mozgas'].indexOf(location.hash);
+ show(Math.max(0,tab));
+}
+window.addEventListener('hashchange',openPanel);
+openPanel();
 })();

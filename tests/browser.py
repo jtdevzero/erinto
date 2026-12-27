@@ -17,7 +17,15 @@ with sync_playwright() as w:
         p.goto(url)
         p.click('[data-kapu-igen]')
         p.set_viewport_size({"width":375,"height":812})
-        p.goto(url+'eszkozok/labor.html')
+        p.click('#salon > summary')
+        p.wait_for_selector('#tabs button')
+        assert p.locator('#collection form').count()==1
+        assert p.locator('#stage article').count()>0
+        p.click('#salon > summary')
+        p.locator('a[href="eszkozok/labor.html#paros"]').click()
+        assert p.locator('#actions button').count()>0
+        p.goto(url+'eszkozok/labor.html#atlasz')
+        p.wait_for_selector('#models button')
         p.set_default_timeout(10000)
         def click(selector,i=0):
             p.locator('#elab '+selector).nth(i).evaluate('b=>b.click()')
@@ -55,6 +63,31 @@ with sync_playwright() as w:
         assert not errors,errors
         p.set_viewport_size({"width":1280,"height":800})
         p.goto(url)
+        p.goto(url+'beallitasok.html')
+        p.check('#diszkret')
+        p.goto(url+'leckek/L01.html')
+        assert not p.locator('.nyitany img').is_visible()
+        assert not p.locator('.vonalak').is_visible()
+        p.goto(url+'eszkozok/labor.html#atlasz')
+        assert p.locator('#elab canvas').count()==1
+        assert not p.locator('#elab canvas').is_visible()
+        p.goto(url+'beallitasok.html')
+        with p.expect_navigation(wait_until='load'):
+            p.uncheck('#diszkret')
+        for width in (320, 390, 1280):
+            p.set_viewport_size(dict(width=width,height=820))
+            for path in ('','leckek/L01.html','leckek/L02.html','leckek/L104.html'):
+                p.goto(url+path)
+                p.locator('img.kep').first.evaluate('el=>el.decode()')
+                assert p.locator('img.kep').first.is_visible()
+                assert p.evaluate("document.documentElement.scrollWidth <= innerWidth"), (path,width)
+        p.locator('body').press('Home')
+        p.goto(url+'leckek/L01.html')
+        p.locator('.terkep summary').first.click()
+        p.locator('.terkep button').first.click()
+        assert p.locator('dialog.nagyito[open]').is_visible()
+        p.keyboard.press('Escape')
+        assert not p.locator('dialog.nagyito[open]').count()
         p.goto(url+'beallitasok.html')
         p.select_option('#tema','sotet')
         p.reload()

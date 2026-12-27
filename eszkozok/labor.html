@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#faf7f1">
+<meta name="theme-color" content="#2c0e18">
 <title>A test belülről · Érintő</title>
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="icon" href="../assets/ikon/ikon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/ikon/ikon-180.png">
-<link rel="stylesheet" href="../assets/css/stilus.css?v=73769bea">
+<link rel="stylesheet" href="../assets/css/stilus.css?v=789db225">
 <script>(function(){var d=document.documentElement;try{var a=JSON.parse(localStorage.getItem('erinto.v1')||'{}')||{},b=a.beallitasok||{};d.dataset.tema=b.tema||'auto';if(b.betu)d.setAttribute('data-betu',b.betu);if(b.diszkret===true){d.setAttribute('data-diszkret','1');document.title='Érintő';}if(a.kor!==1&&a.kor!==true)d.setAttribute('data-kapu','1');}catch(e){d.setAttribute('data-kapu','1');}})();</script>
-<style>#elab{--peach:#ffca9e;--ice:#91e7dd;background:radial-gradient(ellipse at 85% 0,#562a48,transparent 58%),#181528;color:#fff4ed;padding:clamp(14px,3vw,42px);border-radius:26px;margin:1rem auto 5rem;line-height:1.6;overflow-wrap:anywhere}
+<style>#elab{--peach:#ffca9e;--ice:#91e7dd;background:radial-gradient(ellipse at 85% 0,#78263c,transparent 58%),#210e1b;color:#fff4ed;padding:clamp(14px,3vw,42px);border-radius:26px;margin:1rem auto 5rem;line-height:1.6;overflow-wrap:anywhere}
 #elab :is(h1,h2,h3,p,strong){color:inherit;margin:.65rem 0}
 #elab h1{font:clamp(2rem,6vw,4.4rem)/1.1 Georgia,serif;letter-spacing:-.04em}
 #elab h2{font:2rem Georgia,serif}
@@ -32,6 +32,9 @@
 #elab input,#elab progress{width:100%;accent-color:var(--ice)}
 #elab footer{color:#ebdbe5;background:none;border-top:1px solid #ffffff24;margin-top:1.4rem;padding:1rem 0;font-size:.92em}
 @media(max-width:780px){#elab .split{display:block}#labnav button{flex:1 1 43%;font-size:.92rem}}
+
+[data-diszkret="1"] #elab .plate,[data-diszkret="1"] #elab svg {display:none}
+[data-diszkret="1"] #elab #labview::before {content:"Az ábrák diszkrét módban rejtve vannak.";display:block;color:var(--peach)}
 </style></head>
 <body data-root="../" data-nev="Érintő">
 <a class="ugras" href="#tartalom">Ugrás a tartalomra</a>
@@ -40,7 +43,7 @@
 <svg viewBox="0 0 26 26" aria-hidden="true" class="jel"><circle cx="12" cy="15" r="7.5" fill="none" stroke="var(--sapphire)" stroke-width="2"/><line x1="5.2" y1="4.55" x2="23.6" y2="11.25" stroke="#b8860b" stroke-width="2" stroke-linecap="round"/><circle cx="14.57" cy="7.96" r="1.7" fill="#b8860b"/></svg>
 <div class="kapu-kerdes">
 <h1 id="kapu-cim">Ez a felület felnőtteknek szól</h1>
-<p>Szexuális ismeretterjesztő tartalmat találsz itt, szöveggel és sematikus ábrákkal. Elmúltál 18 éves?</p>
+<p>Szexuális ismeretterjesztő tartalmat találsz itt, érzéki illusztrációkkal és anatómiai rajzokkal. Elmúltál 18 éves?</p>
 <div class="gombsor" style="justify-content:center"><button type="button" class="gomb" data-kapu-igen>Igen, elmúltam</button><button type="button" class="gomb masodlagos" data-kapu-nem>Nem</button></div>
 <p class="apro">A válaszodat csak ez az eszköz jegyzi meg.</p>
 </div>
@@ -55,15 +58,15 @@
 <button type="button" class="fej-gomb" id="elrejt" aria-label="Képernyő elrejtése"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="2.8"/><line x1="4" y1="4" x2="20" y2="20"/></svg></button>
 </header>
 <main id="tartalom">
-<div id="elab"><small>ÉRINTŐ　 /　 FELFEDEZŐMŰHELY</small><h1>A test belülről</h1><div id="labnav"></div><section id="labview"></section></div>
+<div id="elab"><small>ÉRINTŐ　 /　 FELFEDEZŐMŰHELY</small><h1>A test belülről</h1><span id="atlasz"></span><span id="paros"></span><div id="labnav"></div><section id="labview"></section></div>
 </main>
 <footer class="lablec">
 <p>Ismeretterjesztő tartalom. Vizsgálatot, diagnózist és kezelést nem pótol. <a href="../segitseg.html">Sürgős helyzetek és segélyvonalak</a></p>
-<p>Érintő 7.0.0 · <a href="../forrasok.html">Források</a> · <a href="../beallitasok.html">Beállítások</a></p>
+<p>Érintő 8.0.0 · <a href="../forrasok.html">Források</a> · <a href="../beallitasok.html">Beállítások</a></p>
 </footer>
 <nav class="alsonav" aria-label="Alsó navigáció"><a href="../index.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6v14M12 6C10 4.6 7 4 4 4v14c3 0 6 .6 8 2M12 6c2-1.4 5-2 8-2v14c-3 0-6 .6-8 2"/></svg><span>Kurzus</span></a><a href="../tudastar.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.3 9.2a2.8 2.8 0 1 1 4.2 2.5c-.9.5-1.5 1.1-1.5 2.1"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg><span>Tudástár</span></a><a href="../eszkozok/index.html" aria-current="page"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="9" cy="7" r="2" fill="#faf7f1"/><circle cx="15" cy="12" r="2" fill="#faf7f1"/><circle cx="8" cy="17" r="2" fill="#faf7f1"/></svg><span>Eszközök</span></a><a href="../programok/index.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/></svg><span>Programok</span></a><a href="../menu.html"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="19" cy="12" r="1.4" fill="currentColor"/></svg><span>Több</span></a></nav>
 <div class="takaro" id="takaro" hidden><h2>Jegyzetek</h2><div class="ures"></div><button type="button" class="gomb masodlagos kicsi">Vissza</button></div>
-<script src="../assets/js/alap.js?v=73769bea"></script>
+<script src="../assets/js/alap.js?v=789db225"></script>
 <script>(()=>{
 'use strict';
 const $=s=>document.querySelector('#elab '+s), view=$('#labview');
@@ -86,7 +89,10 @@ function foot(n){
 }
 function show(i){
  cancel();cancel=()=>{};mode=i;
- choices(names,i,show,$('#labnav'));
+ choices(names,i,j=>{
+  history.replaceState(null,'',['#atlasz','#paros','#elet','#mozgas'][j]);
+  show(j);
+ },$('#labnav'));
  [atlas,pair,cycle,motion][i]();
 }
 const parts=[
@@ -249,7 +255,12 @@ function motion(i=0){
  $('#reset').onclick=()=>{stop();slider.value=0;paint()};
  paint();
 }
-show(0);
+function openPanel(){
+ const tab=['#atlasz','#paros','#elet','#mozgas'].indexOf(location.hash);
+ show(Math.max(0,tab));
+}
+window.addEventListener('hashchange',openPanel);
+openPanel();
 })();
 </script></body>
 </html>

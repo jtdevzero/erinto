@@ -64,3 +64,13 @@ tips=json.load(open('tartalom/praktikak.json'))['tippek']
 assert len({t['id'] for t in tips})==len(tips)>=500
 assert len(json.load(open('tartalom/fogalomtar.json')))>=300
 print('Feleletválasztós',len(questions),'Egyedi kérdésszöveg',len(set(t['k'] for t in questions)))
+
+# A borítók, a leckék és az offline lista összhangja
+art = sorted(Path('assets/art').glob('*.webp'))
+assert len(art) == len({p.read_bytes() for p in art}) == 113
+cache = Path('sw.js').read_text()
+for p in art:
+    assert p.read_bytes()[8:12] == b'WEBP' and str(p) in cache
+for i in range(1,105):
+    name = f'L{i:02}'
+    assert f'../assets/art/{name}.webp' in Path(f'leckek/{name}.html').read_text()

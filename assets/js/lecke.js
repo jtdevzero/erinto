@@ -147,3 +147,22 @@
     }, 400));
   }
 })();
+
+// A natív párbeszédablak kezeli az Esc billentyűt és a fókusz visszaadását.
+document.querySelectorAll('.metszet').forEach(figure => {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'gomb masodlagos';
+  button.textContent = 'Nagyítás';
+  const modal = document.createElement('dialog');
+  modal.className = 'nagyito kep';
+  modal.setAttribute('aria-label',figure.querySelector('svg').getAttribute('aria-label'));
+  const close = document.createElement('button');
+  close.className = 'gomb';
+  close.textContent = 'Bezárás';
+  close.onclick = () => modal.close();
+  modal.append(close,figure.cloneNode(true));
+  document.body.append(modal);
+  figure.after(button);
+  button.onclick = () => modal.showModal();
+});

@@ -94,9 +94,13 @@ Az öt önértékelési pontszám külön menthető. A mentett profil a fájlos 
 
 A forras/melyites.json tartalmazza a 48 egyedi esetet, a megállapítások értelmezését és az új kvízkérdéseket. A hivatkozások ellenőrzési szintje a forras/forrasjegyzek.json állományban szerepel. A forras/idezetek.json a bekezdések első 52 karakteréhez köti a szövegközi linkeket. Ha ezek a bekezdések változnak, a generátor ellenőrzi a kötéseket, hibánál megőrzi a korábbi kiadást.
 
-A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamattal vagy a python tests/live.py 7.0.0 paranccsal a közzététel után.
+A nyilvános kiadás külön ellenőrizhető a „Pages smoke” munkafolyamattal vagy a python tests/live.py 8.0.0 paranccsal a közzététel után.
 
 ## Változások
+
+**8.0.0**
+
+104 különböző leckekép, nyolc fejezetkép és egy borító. A képek hangulati illusztrációk. A nagyítható anatómiai rajzok sematikusak. A videók külső hivatkozásként nyílnak meg. Diszkrét módban a képek és az atlasz rejtve maradnak.
 
 **7.0.0 (2026. december 27.)**
 
