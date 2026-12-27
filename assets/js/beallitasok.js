@@ -39,49 +39,78 @@
   }
   osszesito();
 
-  /* Export */
-  document.getElementById('export').addEventListener('click', function () {
-    var blob = new Blob([JSON.stringify(E.Tar.olvas(), null, 2)], { type: 'application/json' });
-    var url = URL.createObjectURL(blob);
-    var a = E.el('a', { href: url, download: 'erinto-adatok-' + E.ma() + '.json' });
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-  });
-
-  /* Visszatöltés */
-  var fajl = document.getElementById('import');
-  fajl.addEventListener('change', function () {
-    var f = fajl.files && fajl.files[0];
+  const tema = document.querySelector('#tema');
+  tema.value = (E.Tar.olvas().beallitasok || {}).tema || 'auto';
+  tema.onchange = () => {
+    E.Tar.modosit(a => { a.beallitasok ||= {}; a.beallitasok.tema = tema.value; });
+    E.beallit();
+  };
+  const jelszo = document.querySelector('#jelszo');
+  const status = document.querySelector('#muvelet');
+  document.querySelector('#export').onclick = async function () {
+    const pw = jelszo.value;
+    if (pw && pw.length < 12) { status.textContent = 'Legalább 12 karakteres jelszót adj meg.'; return; }
+    if (!pw && !confirm('Jelszó nélkül a fájl minden adata olvasható lesz. Folytatod?')) return;
+    this.disabled = true;
+    try {
+      const data = E.Tar.olvas();
+      const blob = new Blob([JSON.stringify(pw ? await Mentes.zar(data,pw) : data)], {type:'application/json'});
+      const url = URL.createObjectURL(blob);
+      const a = E.el('a', {href:url,download:'erinto-' + E.ma() + '.json'});
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 3000);
+      status.textContent = pw ? 'Titkosított fájl elkészült.' : 'Titkosítatlan fájl elkészült.';
+    } catch { status.textContent = 'A mentés sikertelen. Ellenőrizd a böngésző támogatását.'; }
+    finally { jelszo.value = ''; this.disabled = false; }
+  };
+  function azonos(x,y) {
+    if (x === y) return true;
+    if (!x || !y || typeof x !== 'object' || typeof y !== 'object' || Array.isArray(x)!==Array.isArray(y)) return false;
+    return Object.keys(x).length === Object.keys(y).length &&
+      Object.keys(x).every(k => Object.prototype.hasOwnProperty.call(y,k) && azonos(x[k],y[k]));
+  }
+  document.querySelector('#import').onchange = async function () {
+    const f = this.files[0];
     if (!f) return;
-    if (f.size > 2000000) { E.uzen('Ez a fájl túl nagy egy Érintő-mentéshez'); fajl.value = ''; return; }
-    var olvaso = new FileReader();
-    olvaso.onload = function () {
-      try {
-        var adat = JSON.parse(String(olvaso.result));
-        adat = E.tisztit(adat);
-        if (!Object.keys(adat).length) throw new Error('nem Érintő-mentés');
-        if (!window.confirm('A visszatöltés felülírja az ezen az eszközön tárolt adatokat. Folytatod?')) return;
-        if (!E.Tar.ir(adat)) { E.uzen('Nem sikerült menteni: a tárhely megtelt vagy le van tiltva'); fajl.value = ''; return; }
-        E.uzen('Adatok visszatöltve');
-        osszesito(); betuKiir(); E.beallit();
-      } catch (e) {
-        E.uzen('Ez a fájl nem olvasható be');
+    try {
+      if (f.size > 16000000) throw Error();
+      const file = JSON.parse(await f.text());
+      const data = file.erinto === 2 ? await Mentes.nyit(file,jelszo.value) : file;
+      const clean = E.tisztit(data);
+      if (!Object.keys(clean).length || !azonos(clean,data)) throw Error();
+      if (!confirm('A visszatöltés felülírja a jelenlegi adatokat. Folytatod?')) return;
+      if (!E.Tar.ir(clean)) { status.textContent = 'Nem sikerült menteni. Ellenőrizd a tárhelyet.'; return; }
+      location.reload();
+    } catch { status.textContent = 'Hibás fájl vagy jelszó. A jelenlegi adatok megmaradtak.'; }
+    finally { this.value = ''; jelszo.value = ''; }
+  };
+  document.querySelector('#torles').onclick = () => {
+    if (!confirm('Minden helyi haladás, jegyzet és eszközadat törlődik. A letöltött fájlok megmaradnak. Törlöd?')) return;
+    if (E.Tar.torol()) location.reload();
+    else status.textContent = 'Nem sikerült törölni az adatokat.';
+  };
+  document.querySelector('#gyorsitotar').onclick = async function () {
+    const info = document.querySelector('#offline-allapot');
+    this.disabled = true;
+    info.textContent = 'A teljes offline csomag ellenőrzése…';
+    let timer;
+    try {
+      const reg = await navigator.serviceWorker.getRegistration();
+      if (!reg || !reg.active) throw Error();
+      await reg.update();
+      if (reg.installing || reg.waiting) {
+        info.textContent = 'Új verzió érkezett. Zárd be az Érintő összes lapját, majd nyisd meg újra.';
+        return;
       }
-      fajl.value = '';
-    };
-    olvaso.readAsText(f);
-  });
-
-  /* Törlés: csak a saját kulcsunkat és a saját gyorsítótárunkat töröljük */
-  document.getElementById('torles').addEventListener('click', function () {
-    if (!window.confirm('Minden haladás, jegyzet és eszközadat törlődik erről az eszközről. Ez nem vonható vissza. Törlöd?')) return;
-    E.Tar.torol();
-    location.reload();
-  });
-  document.getElementById('gyorsitotar').addEventListener('click', function () {
-    if (!window.caches) { E.uzen('Ezen az eszközön nincs offline tár'); return; }
-    caches.keys().then(function (nevek) {
-      return Promise.all(nevek.filter(function (n) { return n.indexOf('erinto-') === 0; }).map(function (n) { return caches.delete(n); }));
-    }).then(function () { location.reload(); });
-  });
+      const ok = await new Promise((resolve,reject) => {
+        const channel = new MessageChannel();
+        timer = setTimeout(reject, 90000);
+        channel.port1.onmessage = e => resolve(e.data);
+        reg.active.postMessage('frissit',[channel.port2]);
+      });
+      if (!ok) throw Error();
+      info.textContent = 'A teljes offline csomag frissült.';
+    } catch { info.textContent = 'Nem sikerült igazolni a frissítést. Próbáld újra internetkapcsolattal.'; }
+    finally { clearTimeout(timer); this.disabled = false; }
+  };
 })();

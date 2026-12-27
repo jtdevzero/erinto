@@ -13,9 +13,10 @@
     var LECKE = /^L\d{1,3}$/, NAP = /^\d{4}-\d\d-\d\d$/;
     function obj(x) { return !!x && typeof x === 'object' && !Array.isArray(x); }
     function szoveg(x) { return typeof x === 'string' ? x.slice(0, 20000) : undefined; }
-    function nap(x) { return typeof x === 'string' && NAP.test(x) ? x : undefined; }
-    function logikai(x) { return !!x; }
-    function jelzo(x) { return x ? 1 : 0; }
+    function nap(x) { return typeof x === 'string' && NAP.test(x) && Number.isFinite(Date.parse(x)) &&
+      new Date(x).toISOString().slice(0, 10) === x ? x : undefined; }
+    function logikai(x) { return typeof x === 'boolean' ? x : undefined; }
+    function jelzo(x) { return x === true || x === 1 ? 1 : x === false || x === 0 ? 0 : undefined; }
     function egesz(min, max) { return function (x) { return typeof x === 'number' && x >= min && x <= max && Math.floor(x) === x ? x : undefined; }; }
     function szam(min, max) { return function (x) { return typeof x === 'number' && x >= min && x <= max ? x : undefined; }; }
     function terkep(ertek, minta) {
@@ -23,7 +24,7 @@
         if (!obj(x)) return undefined;
         var ki = {};
         Object.keys(x).forEach(function (k) {
-          if (k === '__proto__' || k.length > 60 || (minta && !minta.test(k))) return;
+          if ((minta === NAP && !nap(k)) || k === '__proto__' || k.length > 60 || (minta && !minta.test(k))) return;
           var v = ertek(x[k]);
           if (v !== undefined) ki[k] = v;
         });
@@ -53,13 +54,13 @@
     var szintek = lista(egesz(1, 3));
     var gyoker = alak({
       kor: jelzo,
-      leckek: terkep(alak({ megnyitva: nap, utoljara: nap, kesz: logikai, keszDatum: nap, lepesek: lista(logikai), kviz: terkep(egesz(0, 20)), jegyzet: szoveg }), LECKE),
+      leckek: terkep(alak({ megnyitva: nap, utoljara: nap, kesz: logikai, keszDatum: nap, lepesek: lista(function (v) { return v === null ? false : logikai(v); }), kviz: terkep(egesz(0, 20)), jegyzet: szoveg }), LECKE),
       konyvjelzok: terkep(szoveg, LECKE),
       utolso: alak({
         id: szoveg, cim: szoveg,
         url: function (x) { return typeof x === 'string' && /^leckek\/L\d{1,3}\.html$/.test(x) ? x : undefined; }
       }, ['url', 'cim']),
-      beallitasok: alak({ betu: function (x) { return x === 'kicsi' || x === 'nagy' || x === '' ? x : undefined; }, diszkret: logikai }),
+      beallitasok: alak({ tema: function(x) { return ['auto','vilagos','sotet'].includes(x) ? x : undefined; }, betu: function (x) { return x === 'kicsi' || x === 'nagy' || x === '' ? x : undefined; }, diszkret: logikai }),
       praktikak: alak({ k: terkep(jelzo), p: terkep(jelzo) }),
       ismetles: terkep(alak({ d: egesz(0, 5), e: nap }, ['d', 'e'])),
       ismCsak: logikai,
@@ -79,20 +80,57 @@
     return function (a) { return gyoker(a) || {}; };
   })();
 
+  // Törlés után egy régi lap függő mentése se írhassa vissza a jegyzeteket.
+  var elavult = false, voltAdat = false;
+  function ervenytelenit() {
+    elavult = true;
+    tartalek = {};
+    if (fuggok) fuggok.forEach(function (f) { f.megse(); });
+  }
+  window.addEventListener('storage', function (e) {
+    if (e.key === null || (e.key === KULCS && e.newValue === null)) {
+      ervenytelenit();
+      location.reload();
+    }
+  });
+  window.addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); });
   var Tar = {
     olvas: function () {
+      if (elavult) return {};
       try {
-        var a = JSON.parse(localStorage.getItem(KULCS));
-        if (a && typeof a === 'object') { tartalek = tisztit(a); return tartalek; }
-      } catch (e) { /* a tárolás nem elérhető: a memóriában dolgozunk tovább */ }
+        var raw = localStorage.getItem(KULCS);
+        if (raw === null && voltAdat) { ervenytelenit(); return {}; }
+        voltAdat = raw !== null;
+        tartalek = raw === null ? {} : tisztit(JSON.parse(raw));
+      } catch (e) { /* nincs tartós tár */ }
       return tartalek;
     },
     ir: function (a) {
-      tartalek = a;
-      try { localStorage.setItem(KULCS, JSON.stringify(a)); return true; } catch (e) { return false; }
+      if (elavult) return false;
+      try {
+        if (voltAdat && localStorage.getItem(KULCS) === null) { ervenytelenit(); return false; }
+        localStorage.setItem(KULCS, JSON.stringify(a));
+        voltAdat = true;
+        tartalek = a;
+        return true;
+      } catch (e) { return false; }
     },
-    modosit: function (fn) { var a = this.olvas(); fn(a); this.ir(a); return a; },
-    torol: function () { tartalek = {}; try { localStorage.removeItem(KULCS); } catch (e) { /* nincs mit törölni */ } },
+    modosit: function (fn) {
+      var a = this.olvas();
+      if (elavult) return null;
+      fn(a);
+      if (this.ir(a)) return a;
+      uzen('Nem sikerült menteni. Ellenőrizd a böngésző tárhelyét.');
+      return null;
+    },
+    torol: function () {
+      try {
+        localStorage.removeItem(KULCS);
+        if (localStorage.getItem(KULCS) !== null) return false;
+        ervenytelenit();
+        return true;
+      } catch (e) { return false; }
+    },
     kulcs: KULCS
   };
 
@@ -132,6 +170,7 @@
   function kesleltet(fn, ms) {
     var ido = null;
     function fut() { if (ido === null) return; clearTimeout(ido); ido = null; fn(); }
+    fut.megse = function () { clearTimeout(ido); ido = null; };
     fuggok.push(fut);
     return function () { clearTimeout(ido); ido = setTimeout(fut, ms); };
   }
@@ -190,6 +229,7 @@
   /* Beállítások alkalmazása (a fejben lévő rövid szkript már megtette, itt a változásokat követjük) */
   function beallit() {
     var b = Tar.olvas().beallitasok || {};
+    gy.setAttribute('data-tema', b.tema || 'auto');
     if (b.betu) gy.setAttribute('data-betu', b.betu); else gy.removeAttribute('data-betu');
     if (b.diszkret) { gy.setAttribute('data-diszkret', '1'); document.title = document.body.getAttribute('data-nev') || document.title; }
     else gy.removeAttribute('data-diszkret');

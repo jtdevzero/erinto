@@ -13,6 +13,7 @@ import html
 import json
 import re
 import shutil
+import tempfile
 import sys
 import unicodedata
 from pathlib import Path
@@ -28,7 +29,7 @@ from abrak import ABRAK  # noqa: E402
 
 NEV = "Érintő"
 JELMONDAT = "Amit a szexről tudni érdemes, forrásokkal"
-VERZIO = "1.1.1"
+VERZIO = "2.0.0"
 
 # Négy színcsalád: test (zafír), lélek (burgundi), kapcsolat (smaragd), egészség és idő (arany)
 SZIN = {"test": "zafir", "technika": "zafir", "vagy": "burgundi", "melyebb": "burgundi",
@@ -47,7 +48,7 @@ HONAPOK = ["január", "február", "március", "április", "május", "június", "
 IK = {
     "konyv": '<path d="M12 6v14M12 6C10 4.6 7 4 4 4v14c3 0 6 .6 8 2M12 6c2-1.4 5-2 8-2v14c-3 0-6 .6-8 2"/>',
     "kerdes": '<circle cx="12" cy="12" r="9"/><path d="M9.3 9.2a2.8 2.8 0 1 1 4.2 2.5c-.9.5-1.5 1.1-1.5 2.1"/><circle cx="12" cy="17" r=".6" fill="currentColor"/>',
-    "eszkoz": '<line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="9" cy="7" r="2" fill="#f8fafc"/><circle cx="15" cy="12" r="2" fill="#f8fafc"/><circle cx="8" cy="17" r="2" fill="#f8fafc"/>',
+    "eszkoz": '<line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/><circle cx="9" cy="7" r="2" fill="#faf7f1"/><circle cx="15" cy="12" r="2" fill="#faf7f1"/><circle cx="8" cy="17" r="2" fill="#faf7f1"/>',
     "naptar": '<rect x="3.5" y="5" width="17" height="15" rx="2.5"/><line x1="3.5" y1="10" x2="20.5" y2="10"/><line x1="8" y1="3" x2="8" y2="7"/><line x1="16" y1="3" x2="16" y2="7"/>',
     "kartyak": '<rect x="3.5" y="7" width="13" height="13" rx="2.5"/><path d="M8 4h10.5A2.5 2.5 0 0 1 21 6.5V17"/>',
     "abc": '<path d="M3.5 18l4-11 4 11M5 14.5h5"/><path d="M15 6v12M15 13c0-1.6 1.1-2.8 2.6-2.8S20 11.4 20 13v2.2c0 1.6-.9 2.8-2.4 2.8S15 16.8 15 15.2"/>',
@@ -71,7 +72,7 @@ IK = {
     "kulso": '<path d="M14 5h5v5M19 5l-8.5 8.5M11 6H6.5A1.5 1.5 0 0 0 5 7.5v10A1.5 1.5 0 0 0 6.5 19h10a1.5 1.5 0 0 0 1.5-1.5V13"/>',
     "lista": '<line x1="8" y1="7" x2="20" y2="7"/><line x1="8" y1="12" x2="20" y2="12"/><line x1="8" y1="17" x2="20" y2="17"/><circle cx="4.5" cy="7" r=".9" fill="currentColor"/><circle cx="4.5" cy="12" r=".9" fill="currentColor"/><circle cx="4.5" cy="17" r=".9" fill="currentColor"/>',
 }
-LOGO = ('<svg viewBox="0 0 26 26" aria-hidden="true"{extra}><circle cx="12" cy="15" r="7.5" fill="none" stroke="#1e40af" stroke-width="2"/>'
+LOGO = ('<svg viewBox="0 0 26 26" aria-hidden="true"{extra}><circle cx="12" cy="15" r="7.5" fill="none" stroke="var(--sapphire)" stroke-width="2"/>'
         '<line x1="5.2" y1="4.55" x2="23.6" y2="11.25" stroke="#b8860b" stroke-width="2" stroke-linecap="round"/>'
         '<circle cx="14.57" cy="7.96" r="1.7" fill="#b8860b"/></svg>')
 
@@ -89,9 +90,9 @@ ALNAV = [("tudastar.html", "Kérdések", "tudastar"), ("praktikak.html", "Prakti
 TUDAS = {k for _, _, k in ALNAV}
 
 FEJ_SZKRIPT = ("(function(){var d=document.documentElement;try{var a=JSON.parse(localStorage.getItem('erinto.v1')||'{}')||{},"
-               "b=a.beallitasok||{};if(b.betu)d.setAttribute('data-betu',b.betu);"
-               "if(b.diszkret){d.setAttribute('data-diszkret','1');document.title='" + NEV + "';}"
-               "if(!a.kor)d.setAttribute('data-kapu','1');}catch(e){d.setAttribute('data-kapu','1');}})();")
+               "b=a.beallitasok||{};d.dataset.tema=b.tema||'auto';if(b.betu)d.setAttribute('data-betu',b.betu);"
+               "if(b.diszkret===true){d.setAttribute('data-diszkret','1');document.title='" + NEV + "';}"
+               "if(a.kor!==1&&a.kor!==true)d.setAttribute('data-kapu','1');}catch(e){d.setAttribute('data-kapu','1');}})();")
 
 hibak = []
 kiirt = []
@@ -305,7 +306,7 @@ def oldal(cim, torzs, root="", aktiv="", szkriptek=(), body_attr=""):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#f8fafc">
+<meta name="theme-color" content="#faf7f1">
 <title>{e(teljes)}</title>
 <link rel="manifest" href="{root}manifest.webmanifest">
 <link rel="icon" href="{root}assets/ikon/ikon.svg" type="image/svg+xml">
@@ -488,7 +489,7 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
         r.append('<section><h2>Fogalmak</h2><dl class="fogalmak">'
                  + "".join(f'<dt>{e(f["fogalom"])}</dt><dd>{e(f["meghatarozas"])}</dd>' for f in l["fogalmak"]) + "</dl></section>")
     r.append('<section><details class="jegyzet"><summary>Saját jegyzet</summary><div class="bent">'
-             '<label class="sr" for="jegyzet">Saját jegyzet ehhez a leckéhez</label><textarea id="jegyzet" placeholder="Amit ebből megjegyeznél vagy kipróbálnál"></textarea>'
+             '<label class="sr" for="jegyzet">Saját jegyzet ehhez a leckéhez</label><textarea id="jegyzet" maxlength="20000" placeholder="Amit ebből megjegyeznél vagy kipróbálnál"></textarea>'
              '<p class="apro">Csak ezen az eszközön tárolódik.</p></div></details></section>')
     r.append(f'<div class="gombsor"><button type="button" class="gomb" id="kesz-gomb" aria-pressed="false">{ikon("pipa")}<span>Késznek jelölöm</span></button></div>')
     lep = '<nav class="lepteto" aria-label="Előző és következő lecke">'
@@ -524,16 +525,19 @@ def piller_oldal(p, pillerek, L):
 
 
 def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
-    r = [f'<section class="hos"><hr class="aranyvonal"><h1>{e(JELMONDAT)}</h1>'
+    iv = "".join(f'<ellipse cx="160" cy="160" rx="{70+i*2}" ry="137" transform="rotate({i*5} 160 160)"/>' for i in range(32))
+    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>' 
          f'<p class="bev">{len(leckek)} rövid lecke, {len(tippek)} praktika, {len(eszkozok)} eszköz és {len(programok)} vezetett program. '
-         'Fiók nincs, minden adatod ezen az eszközön marad.</p></section>',
+         'Haladj a saját tempódban, vagy indulj el egy kérdésből.</p>'
+         '<div class="gombsor"><a class="gomb" href="#kurzus">Témát választok</a><a class="gomb masodlagos" href="kereses.html">Keresés</a></div></div>'
+         f'<svg class="rozetta" viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="151" fill="var(--deru)"/><g fill="none" stroke="currentColor" stroke-width="1">{iv}</g><circle cx="160" cy="160" r="16" fill="var(--gold)"/></svg></section>',
          '<div class="kartya" id="folytatom" hidden><span class="cimke">Itt tartottál</span><h3 class="folytatom-cim"></h3>'
          '<div class="gombsor" style="margin-bottom:0"><a class="gomb" href="#">Folytatom</a></div></div>',
          '<section class="kartya maitipp" id="maitipp" aria-labelledby="maitipp-fej"><span class="cimke" id="maitipp-fej">Mai praktika</span>'
          '<div aria-live="polite"><h2></h2><p></p></div><div class="gombsor" style="margin-bottom:0">'
          '<button type="button" class="gomb masodlagos kicsi" id="masik-tipp">Másik</button>'
          '<a class="gomb masodlagos kicsi" href="praktikak.html" data-tipp-link>Megnyitás a listában</a></div></section>',
-         f'<div class="szakaszfej"><h2>Kurzus</h2></div><div data-leckek="{",".join(l["id"] for l in leckek)}" style="max-width:26rem">'
+         f'<div class="szakaszfej"><h2 id="kurzus">Kurzus</h2></div><div data-leckek="{",".join(l["id"] for l in leckek)}" style="max-width:26rem">'
          '<div class="sav"><span></span></div><p class="sav-szoveg"></p></div>', '<div class="racs">']
     for p in pillerek:
         r.append(f'<a class="kartya pillerkartya p-{SZIN[p["id"]]}" href="pillerek/{p["id"]}.html" data-leckek="{",".join(p["leckek"])}">'
@@ -736,6 +740,8 @@ def segitseg_oldal(pillerek, L):
 
 def beallitasok_oldal():
     t = f"""<div class="olvaso" id="beallitasok"><h1>Beállítások</h1>
+<section class="kartya"><h2>Megjelenés</h2><label for="tema">Színséma</label>
+<select id="tema"><option value="auto">A rendszer szerint</option><option value="vilagos">Világos</option><option value="sotet">Sötét</option></select></section>
 <section class="kartya"><h2>Betűméret</h2><div class="chipek" role="group" aria-label="Betűméret">
 <button type="button" class="chip" data-betu-ertek="kicsi">Kisebb</button><button type="button" class="chip" data-betu-ertek="">Alap</button><button type="button" class="chip" data-betu-ertek="nagy">Nagyobb</button></div></section>
 <section class="kartya"><h2>Diszkrét mód</h2>
@@ -744,14 +750,17 @@ def beallitasok_oldal():
 <section class="kartya"><h2>Adataid</h2><p id="adat-osszesito"></p>
 <p class="apro">Minden adat csak ezen az eszközön, a böngésző tárolójában van. Fiók, szerver és látogatásmérés nincs. Ha törlöd a böngésző adatait, ezek is törlődnek, ezért érdemes időnként fájlba menteni.</p>
 <p class="apro">A jegyzetek és a napló érzékeny adatok: aki ezt az eszközt és böngészőt használja, láthatja őket, és az előzményekben az oldal webcíme is megmarad. Közös eszközön használj privát ablakot, vagy a végén töröld az adatokat.</p>
-<div class="gombsor"><button type="button" class="gomb masodlagos" id="export">Mentés fájlba</button>
+<label for="jelszo">Jelszó a fájlhoz (opcionális)</label>
+<input id="jelszo" type="password" autocomplete="off" aria-describedby="jelszo-sugo">
+<p id="jelszo-sugo" class="apro">Titkosításhoz adj meg legalább 12 karaktert. Visszatöltés előtt ide írd be ugyanazt a jelszót. Elfelejtett jelszó esetén a fájl nem állítható helyre. Üresen hagyva olvasható fájl készül. A böngésző helyi adatait ez nem titkosítja.</p>
+<p id="muvelet" role="status"></p><div class="gombsor"><button type="button" class="gomb masodlagos" id="export">Mentés fájlba</button>
 <label class="gomb masodlagos">Visszatöltés fájlból<input type="file" id="import" accept="application/json,.json" class="sr"></label>
 <button type="button" class="gomb veszely" id="torles">Minden adat törlése</button></div></section>
-<section class="kartya"><h2>Offline működés</h2><p>Az első megnyitás után az oldal internet nélkül is működik. Telefonon a böngésző menüjéből a kezdőképernyőre teheted.</p>
-<div class="gombsor"><button type="button" class="gomb masodlagos" id="gyorsitotar">Offline tár frissítése</button></div></section>
+<section class="kartya"><h2>Offline működés</h2><p>A teljes csomag sikeres letöltése után az oldal internet nélkül is működik. Telefonon a böngésző menüjéből a kezdőképernyőre teheted.</p>
+<div class="gombsor"><button type="button" class="gomb masodlagos" id="gyorsitotar">Offline tár frissítése</button></div><p role="status" id="offline-allapot"></p></section>
 <section class="kartya"><h2>Névjegy</h2><p>{e(NEV)} {VERZIO}. Ismeretterjesztő tartalom felnőtteknek. Vizsgálatot, diagnózist és kezelést nem pótol.</p>
 <p class="apro">A tartalmat szakember nem lektorálta. A források a <a href="forrasok.html">Források</a> oldalon találhatók.</p></section></div>"""
-    return oldal("Beállítások", t, "", "beallitasok", ("js/beallitasok.js",))
+    return oldal("Beállítások", t, "", "beallitasok", ("js/mentes.js", "js/beallitasok.js"))
 
 
 def menu_oldal():
@@ -835,7 +844,7 @@ def program_oldal(pr):
 
 # ---------------------------------------------------------------- futtatás
 
-def main():
+def general():
     global AVER
     pillerek, leckek = betolt()
     L = {l["id"]: l for l in leckek}
@@ -858,12 +867,6 @@ def main():
                     hibak.append(f"program {pr['id']}: hibás link {cel}")
 
     statisztika = [(l["id"], l.pop("_szavak"), l["perc"], l["cim"]) for l in leckek]
-
-    # régi generált fájlok törlése
-    for mappa in ("leckek", "pillerek", "eszkozok", "programok", "tartalom", "assets/adat"):
-        shutil.rmtree(KI / mappa, ignore_errors=True)
-    for f in KI.glob("*.html"):
-        f.unlink()
 
     # adatfájlok
     fogalmak = fogalmak_gyujt(leckek)
@@ -929,7 +932,7 @@ def main():
 
     ir("manifest.webmanifest", json.dumps({
         "name": NEV, "short_name": NEV, "description": "Ismeretterjesztő kurzus felnőtteknek", "lang": "hu",
-        "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f8fafc", "theme_color": "#f8fafc",
+        "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#faf7f1", "theme_color": "#faf7f1",
         "icons": [{"src": "assets/ikon/ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
                   {"src": "assets/ikon/ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
                   {"src": "assets/ikon/ikon-maszk-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]},
@@ -941,7 +944,9 @@ def main():
     fajlok = ["./"] + sorted(x for x in kiirt if x.endswith((".html", ".webmanifest")))
     fajlok += sorted(str(f.relative_to(KI)).replace("\\", "/") for f in (KI / "assets").rglob("*") if f.is_file())
     h = hashlib.sha1()
+    h.update((F / "sw.sablon.js").read_bytes())
     for x in fajlok[1:]:
+        h.update(x.encode())
         h.update((KI / x).read_bytes())
     sver = h.hexdigest()[:10]
     sw = (F / "sw.sablon.js").read_text(encoding="utf-8").replace("__VERZIO__", sver).replace("__FAJLOK__", json.dumps(fajlok, ensure_ascii=False))
@@ -961,6 +966,27 @@ def main():
             print("  -", x)
         sys.exit(1)
     print("Nincs hiba.")
+
+
+def main():
+    global KI
+    root = KI
+    # A hibás bemenet nem érintheti az utolsó működő kiadást.
+    with tempfile.TemporaryDirectory(dir=root.parent) as tmp:
+        KI = Path(tmp)
+        try:
+            shutil.copytree(root / "assets", KI / "assets", ignore=shutil.ignore_patterns("adat"))
+            general()
+            for name in sorted(kiirt, key=lambda x: x == "sw.js"):
+                target = root / name
+                target.parent.mkdir(parents=True, exist_ok=True)
+                (KI / name).replace(target)
+            for folder in ("leckek", "pillerek", "eszkozok", "programok"):
+                for file in (root / folder).glob("*.html"):
+                    if file.relative_to(root).as_posix() not in kiirt:
+                        file.unlink()
+        finally:
+            KI = root
 
 
 if __name__ == "__main__":

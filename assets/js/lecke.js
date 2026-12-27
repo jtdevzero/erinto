@@ -135,6 +135,15 @@
   if (j) {
     j.value = sajat().jegyzet || '';
     if (j.value) j.closest('details').open = true;
-    j.addEventListener('input', E.kesleltet(function () { E.Tar.modosit(function (a) { L(a).jegyzet = j.value; }); }, 400));
+    var szamlalo = E.el('small', { class: 'apro' });
+    var allapot = E.el('span', { role: 'status' });
+    j.after(szamlalo, allapot);
+    function meret() { szamlalo.textContent = j.value.length + ' / 20 000 karakter · '; }
+    meret();
+    j.addEventListener('input', function () { meret(); allapot.textContent = 'Mentés…'; });
+    j.addEventListener('input', E.kesleltet(function () {
+      var ok = E.Tar.modosit(function (a) { L(a).jegyzet = j.value; });
+      allapot.textContent = ok ? 'Mentve' : 'Sikertelen mentés';
+    }, 400));
   }
 })();
