@@ -1,18 +1,30 @@
-name: Pages smoke
+name: Érintő 8.5 Pages ellenőrzés
 on:
-  workflow_dispatch:
-    inputs:
-      version:
-        description: Elvárt verzió
-        required: true
-        default: '8.5.0'
+  push:
+    branches: [codex/erinto-85-pages-check]
 permissions:
   contents: read
 jobs:
   public:
     runs-on: ubuntu-latest
+    timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
-      - run: python tests/live.py "$VERSION"
-        env:
-          VERSION: ${{ inputs.version }}
+      - name: A kiadott oldalak és képek összevetése a tesztelt fájlokkal
+        run: |
+          python - <<'PY'
+          import time, urllib.request, pathlib
+          for n in range(10):
+              try:
+                  for path in ['sw.js','index.html','eszkozok/labor.html','assets/media.mjs','beallitasok.html','assets/js/privat.js','leckek/L01.html','leckek/L104.html','assets/art/cover.webp','assets/art/L104.webp']:
+                      url='https://jtdevzero.github.io/erinto/'+path+'?release=777e8dc7&check='+str(n)
+                      with urllib.request.urlopen(url,timeout=15) as result:
+                          assert result.read()==pathlib.Path(path).read_bytes(),path
+                      print('OK',path,flush=True)
+                  break
+              except Exception as e:
+                  print(e,flush=True)
+                  if n==9: raise
+                  time.sleep(12)
+          PY
+          python tests/live.py 8.5.0
