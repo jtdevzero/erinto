@@ -22,7 +22,8 @@ with sync_playwright() as w:
         assert not p.locator('.nyitany img').is_visible()
         assert not p.locator('.vonalak').is_visible()
         p.goto(url+'beallitasok.html')
-        p.uncheck('#diszkret')
+        with p.expect_navigation(wait_until='load'):
+            p.uncheck('#diszkret')
         for width in (320, 390, 1280):
             p.set_viewport_size(dict(width=width,height=820))
             for path in ('','leckek/L01.html','leckek/L02.html','leckek/L104.html'):
