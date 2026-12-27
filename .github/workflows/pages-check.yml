@@ -1,5 +1,7 @@
 name: Pages smoke
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [codex/erinto-2-pages-check]
 jobs:
