@@ -29,7 +29,8 @@ from abrak import ABRAK  # noqa: E402
 
 NEV = "Érintő"
 JELMONDAT = "Amit a szexről tudni érdemes, forrásokkal"
-VERZIO = "3.0.0"
+import muhely
+VERZIO = "7.0.0"
 
 # Négy színcsalád: test (zafír), lélek (burgundi), kapcsolat (smaragd), egészség és idő (arany)
 SZIN = {"test": "zafir", "technika": "zafir", "vagy": "burgundi", "melyebb": "burgundi",
@@ -401,6 +402,7 @@ def torzs_bekezdes(b, hivatkozasok, forrasok):
 
 def hatokor(lid):
     n = int(lid[1:])
+    if n >= 49: return "Szerkesztett eset. A hivatkozás az alaplecke hátterére vonatkozik."
     if n in (19,20,27): return "Intézményi ajánlás · az egyéni teendőket az ellátó pontosítja"
     if n in (7,8,11,31): return "Értelmezési modell · egyéni előrejelzésre nem alkalmas"
     if n in (22,24,40): return "Szakmai konszenzus · a feltételek és a célcsoport számítanak"
@@ -506,7 +508,7 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
          '<nav class="leckeugras" aria-label="A lecke részei"><a href="#kp">Lényeg</a><a href="#melyites">Eset és kutatás</a><a href="#kviz">Kvíz</a><a href="#irodalom">Források</a></nav>',
          '<section class="kartya kulcspontok" aria-labelledby="kp"><h2 id="kp">Kulcspontok</h2><ol>'
          + "".join(f"<li>{e(k)}</li>" for k in l["kulcspontok"]) + "</ol></section>", '<div class="torzs">']
-    jeloles = IDEZETEK[l["id"]].copy()
+    jeloles = IDEZETEK.get(l["id"], {l["szakaszok"][0]["bekezdesek"][0][:52]:[l["melyites"]["alap"]]}).copy()
     abrak = ABRAK.get(l["id"], [])
     for i, s in enumerate(l["szakaszok"]):
         r.append(f'<h2>{e(s["cim"])}</h2>' + "".join(torzs_bekezdes(b, jeloles, l["forrasok"]) for b in s["bekezdesek"]))
@@ -521,6 +523,7 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
     if jeloles:
         hibak.append(f"{l['id']}: elmozdult forráshivatkozás {list(jeloles)}")
     r.append(melyites(l))
+    r.append('<section class="kartya ut" id="dontes"></section>')
     r.append('<section id="tevhitek"><h2>Tévhitek</h2>' + "".join(
         f'<details class="tevhit"><summary><span class="jel">Tévhit</span><span>{e(t["tevhit"])}</span></summary>'
         f'<div class="bent"><span class="teny-jel">Tény</span><p>{e(t["teny"])}</p></div></details>' for t in l["tevhitek"]) + "</section>")
@@ -568,7 +571,7 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek):
              + "".join(forras_li(f) for f in l["forrasok"])
              + f'</ul><p class="apro">Szerkesztői frissítés: {e(l["felulvizsgalva"])}</p></div></details></section>')
     r.append("</article>")
-    return oldal(l["cim"], "\n".join(r), root, "kurzus", ("js/lecke.js",),
+    return oldal(l["cim"], "\n".join(r), root, "kurzus", ("js/lecke.js","js/utak.js"),
                  f' data-lecke-id="{l["id"]}" data-lecke-cim="{e(l["cim"])}"')
 
 
@@ -590,11 +593,12 @@ def piller_oldal(p, pillerek, L):
 
 def kezdolap(pillerek, leckek, eszkozok, programok, kat, tippek, ajanlo):
     iv = "".join(f'<ellipse cx="160" cy="160" rx="{70+i*2}" ry="137" transform="rotate({i*5} 160 160)"/>' for i in range(32))
-    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ 3.0  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>'
+    r = [f'<section class="hos"><div><span class="kiadas">ÉRINTŐ 7.0  /  KURZUS  •  18+</span><h1>Test, vágy és kapcsolatok</h1>'
          f'<p class="bev">{len(leckek)} lecke saját esettanulmánnyal, {len(tippek)} praktika, {len(eszkozok)} eszköz és {len(programok)} vezetett program. '
          'Haladj a saját tempódban, vagy indulj el egy kérdésből.</p>'
          '<div class="gombsor"><a class="gomb" href="#kurzus">Témát választok</a><a class="gomb masodlagos" href="kereses.html">Keresés</a></div></div>'
          f'<svg class="rozetta" viewBox="0 0 320 320" aria-hidden="true"><circle cx="160" cy="160" r="151" fill="var(--deru)"/><g fill="none" stroke="currentColor" stroke-width="1">{iv}</g><circle cx="160" cy="160" r="16" fill="var(--gold)"/></svg></section>',
+         '<div class="gombsor"><a class="gomb" href="utak.html">Saját tanulási út</a><a class="gomb masodlagos" href="utak.html#par">Páros műhely</a><a class="gomb masodlagos" href="ismetles.html">Ismétlés</a></div>',
          '<div class="kartya" id="folytatom" hidden><span class="cimke">Itt tartottál</span><h3 class="folytatom-cim"></h3>'
          '<div class="gombsor" style="margin-bottom:0"><a class="gomb" href="#">Folytatom</a></div></div>',
          '<section class="kartya maitipp" id="maitipp" aria-labelledby="maitipp-fej"><span class="cimke" id="maitipp-fej">Mai praktika</span>'
@@ -838,7 +842,7 @@ def beallitasok_oldal():
 
 
 def menu_oldal():
-    elemek = [("praktikak.html", "tipp", "Praktikák", "Rövid, kipróbálható tippek, kész mondatok, ellenőrzőlisták"),
+    elemek = [("utak.html","ketto","Saját út és páros műhely","Önértékelés, beszélgetőkártyák és közös témák"), ("praktikak.html", "tipp", "Praktikák", "Rövid, kipróbálható tippek, kész mondatok, ellenőrzőlisták"),
               ("ajanlo.html", "csillag", "Ajánló", "Könyvek, videók, podcastok, weboldalak, magyar segítő helyek"),
               ("ismetles.html", "kartyak", "Ismétlés", "Időzített ismétlés a kvízkérdésekből és a tévhitekből"),
               ("fogalomtar.html", "abc", "Fogalomtár", "Minden szakszó rövid magyarázattal"),
@@ -926,6 +930,8 @@ def general():
     eszkozok = betolt_lista("eszkozok.yaml") or []
     programok = betolt_lista("programok.yaml") or []
     kat, tippek = betolt_praktikak(L, eszkozok)
+    muhely.bovit(P,L,kat,tippek,programok)
+    leckek = list(L.values())
     ajanlo, ellenorizve = betolt_ajanlo(pillerek)
     for es in eszkozok:
         for x in es.get("leckek", []):
@@ -969,6 +975,7 @@ def general():
     for l in leckek:
         ism += [{"id": q["id"], "l": l["id"], "lc": l["cim"], "t": "k", "k": q["kerdes"], "v": q["valaszok"], "h": q["helyes"], "m": q["magyarazat"]} for q in l["kviz"]]
         ism += [{"id": f"{l['id']}-T{n}", "l": l["id"], "lc": l["cim"], "t": "t", "k": t["tevhit"], "m": t["teny"]} for n, t in enumerate(l["tevhitek"], start=1)]
+    muhely.bank(ism,L,fogalmak)
     ir("assets/adat/ismetles.js", "window.ERINTO_ISM=" + js_json(ism) + ";\n")
     # a kezdőlap „Mai praktika” kártyájához: az ellenőrzőlisták kimaradnak
     ir("assets/adat/tippek.js", "window.ERINTO_TIPPEK=" + js_json([{"i": t["id"], "c": t["cim"], "s": t["szoveg"]} for t in tippek if not t.get("lepesek")]) + ";\n")
@@ -994,6 +1001,7 @@ def general():
     ir("forrasok.html", forrasok_oldal(pillerek, L))
     ir("segitseg.html", segitseg_oldal(pillerek, L))
     ir("beallitasok.html", beallitasok_oldal())
+    ir("utak.html",oldal("Saját tanulási út", '<div class="olvaso ut"><h1>Saját tanulási út</h1><section id="profil" class="kartya"></section><section id="par" class="kartya"></section></div>', szkriptek=("js/utak.js",)))
     ir("menu.html", menu_oldal())
     ir("ismetles.html", ismetles_oldal())
     ir("kereses.html", kereses_oldal())

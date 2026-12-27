@@ -56,3 +56,11 @@ for lesson in l:
 assert len(cases)==len(l)
 print('Esetek',len(cases),'Kvízek',len(ids),'Ismétlés',len(review))
 print(Counter(t['statusz'] for t in r))
+
+questions=[t for t in review if t['t']=='k']
+assert len(l)==104 and len(set(t['k'] for t in questions))>=1000
+assert all(len(set(t['v']))==len(t['v']) and 0<=t['h']<len(t['v']) for t in questions)
+tips=json.load(open('tartalom/praktikak.json'))['tippek']
+assert len({t['id'] for t in tips})==len(tips)>=500
+assert len(json.load(open('tartalom/fogalomtar.json')))>=300
+print('Feleletválasztós',len(questions),'Egyedi kérdésszöveg',len(set(t['k'] for t in questions)))

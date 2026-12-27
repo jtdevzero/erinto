@@ -41,6 +41,9 @@ with sync_playwright() as w:
                     p.locator(selector+' summary').click()
                     assert p.locator(selector).evaluate('d=>d.open')
                 assert p.locator('.muhely .forraslista a').first.is_visible()
+                p.locator('#dontes button').first.evaluate('b=>b.click()')
+                p.locator('#dontes button').first.evaluate('b=>b.click()')
+                assert p.locator('.agak[data-path]').count()==1
                 questions=p.locator('.kviz-kerdes')
                 assert questions.count()==4
                 for q in questions.all():
@@ -64,6 +67,23 @@ with sync_playwright() as w:
                 if p.evaluate('document.documentElement.scrollWidth>innerWidth+1'):
                     errors.append((str(f),width))
         print(engine.name, 'Oldalak és kvízek rendben',flush=True)
+        p.goto(url+'utak.html')
+        for field in p.locator('#profil select').all():
+            field.select_option('3')
+        p.get_by_text('Profil mentése',exact=True).click()
+        p.reload()
+        assert p.locator('#profil meter').count()==5
+        p.locator('#par input').first.check()
+        p.get_by_text('Kijelölt témáim megosztása',exact=True).click()
+        p.fill('#par input[placeholder]','E1-13')
+        p.get_by_text('Közös témák megmutatása',exact=True).click()
+        assert p.locator('#par h3').all_text_contents()==['Kérések']
+        assert p.evaluate("!localStorage['erinto.v1'].includes('E1-13')")
+        p.get_by_text('Páros adatok ürítése',exact=True).click()
+        assert p.locator('#par input:checked,#par h3').count()==0
+        p.get_by_text('Profil törlése',exact=True).click()
+        p.reload()
+        assert p.locator('#profil meter').count()==0
         p.goto(url+'kereses.html?q=stopperórából')
         p.locator('#talalatok a[href*="L22.html"]').first.wait_for()
         p.goto(url+'leckek/L48.html')
@@ -89,7 +109,7 @@ with sync_playwright() as w:
         with p.expect_navigation():
             p.set_input_files('#import',file)
         p.wait_for_function("document.documentElement.dataset.tema==='sotet'")
-        assert p.evaluate("Object.keys(JSON.parse(localStorage['erinto.v1']).leckek).length===48")
+        assert p.evaluate("Object.keys(JSON.parse(localStorage['erinto.v1']).leckek).length===104")
         assert not errors,errors
         if engine==w.chromium:
             c=browser.new_context()
@@ -102,7 +122,7 @@ with sync_playwright() as w:
             p.click('#gyorsitotar')
             p.wait_for_function("document.querySelector('#offline-allapot').textContent.includes('frissült')",timeout=90000)
             c.set_offline(True)
-            for i in range(1,49):
+            for i in range(1,105):
                 assert p.goto(url+f'leckek/L{i:02}.html').ok
                 assert p.locator('#melyites').count()==1
         browser.close()

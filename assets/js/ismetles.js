@@ -61,7 +61,7 @@
   function kor(es) {
     var a = allapot();
     var regi = kever(es.filter(function (t) { return a[t.id]; })), uj = kever(es.filter(function (t) { return !a[t.id]; }));
-    var sor = regi.concat(uj).slice(0, HOSSZ), osszes = sor.length, elsore = 0, hibas = {}, ujrakerdezve = {}, n = 0;
+    var sor = regi.sort(function(x,y){ return a[x.id].d - a[y.id].d || a[x.id].e.localeCompare(a[y.id].e); }).concat(uj).slice(0, HOSSZ), osszes = sor.length, elsore = 0, hibas = {}, ujrakerdezve = {}, n = 0;
 
     function kovetkezo() {
       if (!sor.length) return vege();

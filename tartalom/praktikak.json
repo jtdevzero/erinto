@@ -94,6 +94,46 @@
    "id": "listak",
    "cim": "Ellenőrzőlisták",
    "piller": "egeszseg"
+  },
+  {
+   "id": "eset-test",
+   "piller": "test",
+   "cim": "Műhely · Test és élettan"
+  },
+  {
+   "id": "eset-vagy",
+   "piller": "vagy",
+   "cim": "Műhely · Vágy és pszichológia"
+  },
+  {
+   "id": "eset-kommunikacio",
+   "piller": "kommunikacio",
+   "cim": "Műhely · Kommunikáció és beleegyezés"
+  },
+  {
+   "id": "eset-egeszseg",
+   "piller": "egeszseg",
+   "cim": "Műhely · Egészség és problémák"
+  },
+  {
+   "id": "eset-technika",
+   "piller": "technika",
+   "cim": "Műhely · Érintés és technika"
+  },
+  {
+   "id": "eset-sokfeleseg",
+   "piller": "sokfeleseg",
+   "cim": "Műhely · Sokféleség"
+  },
+  {
+   "id": "eset-eletszakaszok",
+   "piller": "eletszakaszok",
+   "cim": "Műhely · Életszakaszok"
+  },
+  {
+   "id": "eset-melyebb",
+   "piller": "melyebb",
+   "cim": "Műhely · Mélyebb rétegek"
   }
  ],
  "tippek": [
@@ -2567,6 +2607,2806 @@
     "Mindenki mással óvszer, és rendszeres szűrés",
     "Van időpont, amikor újra átbeszélitek"
    ]
+  },
+  {
+   "id": "eset-test-01",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L49"
+   ],
+   "cim": "Megfigyelés · Pontos szavak a rendelőben",
+   "szoveg": "Rajzolj körvonalat, és jelöld be a bizonytalan határokat is."
+  },
+  {
+   "id": "eset-test-02",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L49"
+   ],
+   "cim": "Mondatpróba · Pontos szavak a rendelőben",
+   "szoveg": "Megmutatná az ábrán, melyik részt érti ezen?"
+  },
+  {
+   "id": "eset-test-03",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L49"
+   ],
+   "cim": "Következő lépés · Pontos szavak a rendelőben",
+   "szoveg": "Mondd el a saját szavaiddal, mit értettél meg a válaszból."
+  },
+  {
+   "id": "eset-test-04",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L49"
+   ],
+   "cim": "Határ · Pontos szavak a rendelőben",
+   "szoveg": "Kérj időt a vizsgálat előtt, ha még nem világos a célja."
+  },
+  {
+   "id": "eset-test-05",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L49"
+   ],
+   "cim": "Visszatekintés · Pontos szavak a rendelőben",
+   "szoveg": "Ellenőrizd, ugyanarra a helyre mutatnátok-e."
+  },
+  {
+   "id": "eset-test-06",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L50"
+   ],
+   "cim": "Megfigyelés · A kiragadott százalék",
+   "szoveg": "Takard le a hirdetést és keresd meg a minta leírását."
+  },
+  {
+   "id": "eset-test-07",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L50"
+   ],
+   "cim": "Mondatpróba · A kiragadott százalék",
+   "szoveg": "Pontosan mit mértek, és kiknél?"
+  },
+  {
+   "id": "eset-test-08",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L50"
+   ],
+   "cim": "Következő lépés · A kiragadott százalék",
+   "szoveg": "Hasonlíts össze két azonos mértékegységet használó táblázatot."
+  },
+  {
+   "id": "eset-test-09",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L50"
+   ],
+   "cim": "Határ · A kiragadott százalék",
+   "szoveg": "Ne küldj intim képet egy reklámban kínált értékeléshez."
+  },
+  {
+   "id": "eset-test-10",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L50"
+   ],
+   "cim": "Visszatekintés · A kiragadott százalék",
+   "szoveg": "Írd le, maradt-e konkrét panasz a rangsor nélkül."
+  },
+  {
+   "id": "eset-test-11",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L51"
+   ],
+   "cim": "Megfigyelés · Amikor az élmény késik",
+   "szoveg": "Nevezz meg egy figyelemelterelő gondolatot részletezés nélkül."
+  },
+  {
+   "id": "eset-test-12",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L51"
+   ],
+   "cim": "Mondatpróba · Amikor az élmény késik",
+   "szoveg": "Most nem vagyok igazán itt, szeretnék megállni."
+  },
+  {
+   "id": "eset-test-13",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L51"
+   ],
+   "cim": "Következő lépés · Amikor az élmény késik",
+   "szoveg": "Tartsatok külön szünetet a beszélgetésnek és a pihenésnek."
+  },
+  {
+   "id": "eset-test-14",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L51"
+   ],
+   "cim": "Határ · Amikor az élmény késik",
+   "szoveg": "A folytatáshoz kérjetek új, szabad döntést."
+  },
+  {
+   "id": "eset-test-15",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L51"
+   ],
+   "cim": "Visszatekintés · Amikor az élmény késik",
+   "szoveg": "Figyeld meg, könnyebb lett-e nemet mondani."
+  },
+  {
+   "id": "eset-test-16",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L52"
+   ],
+   "cim": "Megfigyelés · Az elégedettség két mércéje",
+   "szoveg": "Írjatok fel külön egy jó és egy bizonytalan pillanatot."
+  },
+  {
+   "id": "eset-test-17",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L52"
+   ],
+   "cim": "Mondatpróba · Az elégedettség két mércéje",
+   "szoveg": "Neked mi volt az este legjobb része?"
+  },
+  {
+   "id": "eset-test-18",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L52"
+   ],
+   "cim": "Következő lépés · Az elégedettség két mércéje",
+   "szoveg": "Válasszatok a következő alkalomhoz egy folyamatcélt, például a nyugodt tempót."
+  },
+  {
+   "id": "eset-test-19",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L52"
+   ],
+   "cim": "Határ · Az elégedettség két mércéje",
+   "szoveg": "Engedjétek el az egymásnak adott pontszámokat."
+  },
+  {
+   "id": "eset-test-20",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L52"
+   ],
+   "cim": "Visszatekintés · Az elégedettség két mércéje",
+   "szoveg": "Keressetek két eltérő, de összeegyeztethető élményt."
+  },
+  {
+   "id": "eset-test-21",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L53"
+   ],
+   "cim": "Megfigyelés · Egy hónap adata kevés",
+   "szoveg": "A dátum mellé írj egy szót a terhelésedről."
+  },
+  {
+   "id": "eset-test-22",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L53"
+   ],
+   "cim": "Mondatpróba · Egy hónap adata kevés",
+   "szoveg": "Ma mire lenne energiám, függetlenül a naptártól?"
+  },
+  {
+   "id": "eset-test-23",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L53"
+   ],
+   "cim": "Következő lépés · Egy hónap adata kevés",
+   "szoveg": "Hasonlíts össze azonos időszakokat eltérő munkaterhelés mellett."
+  },
+  {
+   "id": "eset-test-24",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L53"
+   ],
+   "cim": "Határ · Egy hónap adata kevés",
+   "szoveg": "A napló ne váljon a partner számára elváráslistává."
+  },
+  {
+   "id": "eset-test-25",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L53"
+   ],
+   "cim": "Visszatekintés · Egy hónap adata kevés",
+   "szoveg": "Jelöld külön azokat a napokat, amikor a várakozásod nem igazolódott."
+  },
+  {
+   "id": "eset-test-26",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L54"
+   ],
+   "cim": "Megfigyelés · Éjszakai műszak után",
+   "szoveg": "Színezzétek be a héten a valóban éber közös órákat."
+  },
+  {
+   "id": "eset-test-27",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L54"
+   ],
+   "cim": "Mondatpróba · Éjszakai műszak után",
+   "szoveg": "Reggel jobban tudnék rád figyelni, megfelel egy közös kávé?"
+  },
+  {
+   "id": "eset-test-28",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L54"
+   ],
+   "cim": "Következő lépés · Éjszakai műszak után",
+   "szoveg": "Egyetlen találkozást tegyetek át másik napszakra."
+  },
+  {
+   "id": "eset-test-29",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L54"
+   ],
+   "cim": "Határ · Éjszakai műszak után",
+   "szoveg": "Az alvás rovására ne szervezzetek pótlást."
+  },
+  {
+   "id": "eset-test-30",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L54"
+   ],
+   "cim": "Visszatekintés · Éjszakai műszak után",
+   "szoveg": "Hasonlítsátok össze, mikor volt könnyebb beszélgetni."
+  },
+  {
+   "id": "eset-vagy-01",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L55"
+   ],
+   "cim": "Megfigyelés · Közeledés ígéret nélkül",
+   "szoveg": "Nevezz meg egy önmagában teljes közös programot."
+  },
+  {
+   "id": "eset-vagy-02",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L55"
+   ],
+   "cim": "Mondatpróba · Közeledés ígéret nélkül",
+   "szoveg": "Most egy ölelést szeretnék, és utána aludni."
+  },
+  {
+   "id": "eset-vagy-03",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L55"
+   ],
+   "cim": "Következő lépés · Közeledés ígéret nélkül",
+   "szoveg": "Beszéljétek meg előre, hogyan ér véget az este."
+  },
+  {
+   "id": "eset-vagy-04",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L55"
+   ],
+   "cim": "Határ · Közeledés ígéret nélkül",
+   "szoveg": "Ne tekintsétek kihívásnak a kimondott határt."
+  },
+  {
+   "id": "eset-vagy-05",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L55"
+   ],
+   "cim": "Visszatekintés · Közeledés ígéret nélkül",
+   "szoveg": "Másnap kérdezz rá, kiszámíthatónak érződött-e a helyzet."
+  },
+  {
+   "id": "eset-vagy-06",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L56"
+   ],
+   "cim": "Megfigyelés · Mi marad a csendben?",
+   "szoveg": "Írj külön egy külső zajforrást és egy visszatérő gondolatot."
+  },
+  {
+   "id": "eset-vagy-07",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L56"
+   ],
+   "cim": "Mondatpróba · Mi marad a csendben?",
+   "szoveg": "Most pihenésre lenne szükségem, nem új tervre."
+  },
+  {
+   "id": "eset-vagy-08",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L56"
+   ],
+   "cim": "Következő lépés · Mi marad a csendben?",
+   "szoveg": "A félbehagyott feladathoz jelöld ki a következő munkalépést."
+  },
+  {
+   "id": "eset-vagy-09",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L56"
+   ],
+   "cim": "Határ · Mi marad a csendben?",
+   "szoveg": "Ne kérj ígéretet arra, hogyan fogja érezni magát a másik pihenés után."
+  },
+  {
+   "id": "eset-vagy-10",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L56"
+   ],
+   "cim": "Visszatekintés · Mi marad a csendben?",
+   "szoveg": "Ellenőrizd, csökkent-e a terhelés akkor is, ha a vágy nem változott."
+  },
+  {
+   "id": "eset-vagy-11",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L57"
+   ],
+   "cim": "Megfigyelés · A megosztás célja",
+   "szoveg": "A beszélgetés előtt válassz célt, például meghallgatást."
+  },
+  {
+   "id": "eset-vagy-12",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L57"
+   ],
+   "cim": "Mondatpróba · A megosztás célja",
+   "szoveg": "Csak mesélek, nem szeretnék ebből tervet."
+  },
+  {
+   "id": "eset-vagy-13",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L57"
+   ],
+   "cim": "Következő lépés · A megosztás célja",
+   "szoveg": "A hallgató egy mondatban foglalja össze a kérést."
+  },
+  {
+   "id": "eset-vagy-14",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L57"
+   ],
+   "cim": "Határ · A megosztás célja",
+   "szoveg": "A történetet ne oszd meg harmadik személlyel engedély nélkül."
+  },
+  {
+   "id": "eset-vagy-15",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L57"
+   ],
+   "cim": "Visszatekintés · A megosztás célja",
+   "szoveg": "Kérdezd meg, maradt-e félreértett részlet."
+  },
+  {
+   "id": "eset-vagy-16",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L58"
+   ],
+   "cim": "Megfigyelés · A családi mondat visszhangja",
+   "szoveg": "Írd le az örökölt mondatot idézőjelben."
+  },
+  {
+   "id": "eset-vagy-17",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L58"
+   ],
+   "cim": "Mondatpróba · A családi mondat visszhangja",
+   "szoveg": "Szeretnék kérni valamit, amire nyugodtan mondhatsz nemet."
+  },
+  {
+   "id": "eset-vagy-18",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L58"
+   ],
+   "cim": "Következő lépés · A családi mondat visszhangja",
+   "szoveg": "Gyakorolj egy kis tétű kérést egy hétköznapi helyzetben."
+  },
+  {
+   "id": "eset-vagy-19",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L58"
+   ],
+   "cim": "Határ · A családi mondat visszhangja",
+   "szoveg": "Ne kérj bocsánatot pusztán azért, hogy van igényed."
+  },
+  {
+   "id": "eset-vagy-20",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L58"
+   ],
+   "cim": "Visszatekintés · A családi mondat visszhangja",
+   "szoveg": "Hasonlítsd össze a várt és a tényleges reakciót."
+  },
+  {
+   "id": "eset-vagy-21",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L59"
+   ],
+   "cim": "Megfigyelés · A megnyugtatás csapdája",
+   "szoveg": "Különítsd el a saját szorongásodat a másik komfortjától."
+  },
+  {
+   "id": "eset-vagy-22",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L59"
+   ],
+   "cim": "Mondatpróba · A megnyugtatás csapdája",
+   "szoveg": "Jó így, változtassunk vagy tartsunk szünetet?"
+  },
+  {
+   "id": "eset-vagy-23",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L59"
+   ],
+   "cim": "Következő lépés · A megnyugtatás csapdája",
+   "szoveg": "Beszéljétek meg, hogyan jeleztek változást egymásnak."
+  },
+  {
+   "id": "eset-vagy-24",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L59"
+   ],
+   "cim": "Határ · A megnyugtatás csapdája",
+   "szoveg": "A másiknak ne kelljen bizonygatnia a te értékedet."
+  },
+  {
+   "id": "eset-vagy-25",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L59"
+   ],
+   "cim": "Visszatekintés · A megnyugtatás csapdája",
+   "szoveg": "Gondold át, sikerült-e meghallanod a tényleges választ."
+  },
+  {
+   "id": "eset-vagy-26",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L60"
+   ],
+   "cim": "Megfigyelés · A kimaradt jelenetek",
+   "szoveg": "Keress egy hétköznapi főzővideóban három kihagyott lépést."
+  },
+  {
+   "id": "eset-vagy-27",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L60"
+   ],
+   "cim": "Mondatpróba · A kimaradt jelenetek",
+   "szoveg": "Melyik elvárásom származik kizárólag képernyőről?"
+  },
+  {
+   "id": "eset-vagy-28",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L60"
+   ],
+   "cim": "Következő lépés · A kimaradt jelenetek",
+   "szoveg": "Készíts listát a felvételen kívül maradó egyeztetésekről."
+  },
+  {
+   "id": "eset-vagy-29",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L60"
+   ],
+   "cim": "Határ · A kimaradt jelenetek",
+   "szoveg": "Ne kérj egy valós partnertől filmes teljesítményt."
+  },
+  {
+   "id": "eset-vagy-30",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L60"
+   ],
+   "cim": "Visszatekintés · A kimaradt jelenetek",
+   "szoveg": "Nevezz meg egy összehasonlítást, amelyet ezután elengednél."
+  },
+  {
+   "id": "eset-kommunikacio-01",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L61"
+   ],
+   "cim": "Megfigyelés · Megváltozott a válasz",
+   "szoveg": "Állítsd le az előkészületet, mielőtt újra kérdeznél."
+  },
+  {
+   "id": "eset-kommunikacio-02",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L61"
+   ],
+   "cim": "Mondatpróba · Megváltozott a válasz",
+   "szoveg": "Rendben, köszönöm, hogy most szóltál."
+  },
+  {
+   "id": "eset-kommunikacio-03",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L61"
+   ],
+   "cim": "Következő lépés · Megváltozott a válasz",
+   "szoveg": "Gondolj ki önálló esti elfoglaltságot tartalékba."
+  },
+  {
+   "id": "eset-kommunikacio-04",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L61"
+   ],
+   "cim": "Határ · Megváltozott a válasz",
+   "szoveg": "Ne számold fel tartozásként az előkészületet."
+  },
+  {
+   "id": "eset-kommunikacio-05",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L61"
+   ],
+   "cim": "Visszatekintés · Megváltozott a válasz",
+   "szoveg": "Figyeld meg, valóban lezárult-e az alkudozás."
+  },
+  {
+   "id": "eset-kommunikacio-06",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L62"
+   ],
+   "cim": "Megfigyelés · A homályos kérés fordítása",
+   "szoveg": "Cserélj ki egy melléknevet egy konkrét igére."
+  },
+  {
+   "id": "eset-kommunikacio-07",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L62"
+   ],
+   "cim": "Mondatpróba · A homályos kérés fordítása",
+   "szoveg": "Meghallgatnál tíz percig a telefonod nélkül?"
+  },
+  {
+   "id": "eset-kommunikacio-08",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L62"
+   ],
+   "cim": "Következő lépés · A homályos kérés fordítása",
+   "szoveg": "Kérdezd meg, mikor fér bele a kérés."
+  },
+  {
+   "id": "eset-kommunikacio-09",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L62"
+   ],
+   "cim": "Határ · A homályos kérés fordítása",
+   "szoveg": "A másik javasolhasson eltérő időpontot."
+  },
+  {
+   "id": "eset-kommunikacio-10",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L62"
+   ],
+   "cim": "Visszatekintés · A homályos kérés fordítása",
+   "szoveg": "Nézzétek meg, ugyanazt értettétek-e figyelmen."
+  },
+  {
+   "id": "eset-kommunikacio-11",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L63"
+   ],
+   "cim": "Megfigyelés · A nem utáni csend",
+   "szoveg": "Nevezd meg magadnak, mitől tartasz nemet mondáskor."
+  },
+  {
+   "id": "eset-kommunikacio-12",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L63"
+   ],
+   "cim": "Mondatpróba · A nem utáni csend",
+   "szoveg": "Most időre van szükségem, este visszatérek a beszélgetéshez."
+  },
+  {
+   "id": "eset-kommunikacio-13",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L63"
+   ],
+   "cim": "Következő lépés · A nem utáni csend",
+   "szoveg": "Ha biztonságos, tisztázzátok, mikor ér véget a szünet."
+  },
+  {
+   "id": "eset-kommunikacio-14",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L63"
+   ],
+   "cim": "Határ · A nem utáni csend",
+   "szoveg": "Fenyegetés esetén hagyd ki a páros gyakorlatot."
+  },
+  {
+   "id": "eset-kommunikacio-15",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L63"
+   ],
+   "cim": "Visszatekintés · A nem utáni csend",
+   "szoveg": "Gondold át, kivel tudsz négyszemközt beszélni."
+  },
+  {
+   "id": "eset-kommunikacio-16",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L64"
+   ],
+   "cim": "Megfigyelés · A kezdeményezés jelentése",
+   "szoveg": "Írd le, mi esne jól akkor is, ha semmi nem követné."
+  },
+  {
+   "id": "eset-kommunikacio-17",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L64"
+   ],
+   "cim": "Mondatpróba · A kezdeményezés jelentése",
+   "szoveg": "Sokat jelentene, ha néha elmondanád, mi tetszik bennem."
+  },
+  {
+   "id": "eset-kommunikacio-18",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L64"
+   ],
+   "cim": "Következő lépés · A kezdeményezés jelentése",
+   "szoveg": "Válasszatok egy közeledést, amely nem követel választ."
+  },
+  {
+   "id": "eset-kommunikacio-19",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L64"
+   ],
+   "cim": "Határ · A kezdeményezés jelentése",
+   "szoveg": "Kerüljétek az alkalmak kötelező heti számát."
+  },
+  {
+   "id": "eset-kommunikacio-20",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L64"
+   ],
+   "cim": "Visszatekintés · A kezdeményezés jelentése",
+   "szoveg": "Beszéljetek arról, csökkent-e a találgatás."
+  },
+  {
+   "id": "eset-kommunikacio-21",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L65"
+   ],
+   "cim": "Megfigyelés · Kétféle lezárás",
+   "szoveg": "Most csak egy emlékezetes pillanatot nevezz meg."
+  },
+  {
+   "id": "eset-kommunikacio-22",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L65"
+   ],
+   "cim": "Mondatpróba · Kétféle lezárás",
+   "szoveg": "Reggeli mellett visszatérhetünk arra, amit mondtál?"
+  },
+  {
+   "id": "eset-kommunikacio-23",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L65"
+   ],
+   "cim": "Következő lépés · Kétféle lezárás",
+   "szoveg": "Válasszatok másnapra egy rövid beszélgetési ablakot."
+  },
+  {
+   "id": "eset-kommunikacio-24",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L65"
+   ],
+   "cim": "Határ · Kétféle lezárás",
+   "szoveg": "Késő este ne erőltessetek részletes értékelést."
+  },
+  {
+   "id": "eset-kommunikacio-25",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L65"
+   ],
+   "cim": "Visszatekintés · Kétféle lezárás",
+   "szoveg": "Nézzétek meg, mi változott egy éjszaka alatt a megfogalmazásban."
+  },
+  {
+   "id": "eset-kommunikacio-26",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L66"
+   ],
+   "cim": "Megfigyelés · Újdonság költség nélkül",
+   "szoveg": "Keressetek egy ismeretlen utcát a közelben."
+  },
+  {
+   "id": "eset-kommunikacio-27",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L66"
+   ],
+   "cim": "Mondatpróba · Újdonság költség nélkül",
+   "szoveg": "Ma te mutatnál valamit, amit szeretsz?"
+  },
+  {
+   "id": "eset-kommunikacio-28",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L66"
+   ],
+   "cim": "Következő lépés · Újdonság költség nélkül",
+   "szoveg": "A szokásos szervező ezúttal legyen vendég."
+  },
+  {
+   "id": "eset-kommunikacio-29",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L66"
+   ],
+   "cim": "Határ · Újdonság költség nélkül",
+   "szoveg": "Állapodjatok meg előre egy kiadási plafonban."
+  },
+  {
+   "id": "eset-kommunikacio-30",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L66"
+   ],
+   "cim": "Visszatekintés · Újdonság költség nélkül",
+   "szoveg": "Mondjatok egymásnak egy újonnan felfedezett tulajdonságot."
+  },
+  {
+   "id": "eset-egeszseg-01",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L67"
+   ],
+   "cim": "Megfigyelés · Mit fed le a lelet?",
+   "szoveg": "Keresd ki a leleten a vizsgálat nevét és dátumát."
+  },
+  {
+   "id": "eset-egeszseg-02",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L67"
+   ],
+   "cim": "Mondatpróba · Mit fed le a lelet?",
+   "szoveg": "Mire nem ad választ ez a vizsgálat?"
+  },
+  {
+   "id": "eset-egeszseg-03",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L67"
+   ],
+   "cim": "Következő lépés · Mit fed le a lelet?",
+   "szoveg": "Kérdezz rá, szükséges-e másik mintavétel vagy kontroll."
+  },
+  {
+   "id": "eset-egeszseg-04",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L67"
+   ],
+   "cim": "Határ · Mit fed le a lelet?",
+   "szoveg": "Ne ígérj teljes kockázatmentességet egyetlen eredmény alapján."
+  },
+  {
+   "id": "eset-egeszseg-05",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L67"
+   ],
+   "cim": "Visszatekintés · Mit fed le a lelet?",
+   "szoveg": "Fogalmazd meg, melyik bizonytalanságot tisztázta a lelet."
+  },
+  {
+   "id": "eset-egeszseg-06",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L68"
+   ],
+   "cim": "Megfigyelés · Elfelejtett adag és ismeretlen készítmény",
+   "szoveg": "Készítsd elő a saját készítmény pontos nevét."
+  },
+  {
+   "id": "eset-egeszseg-07",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L68"
+   ],
+   "cim": "Mondatpróba · Elfelejtett adag és ismeretlen készítmény",
+   "szoveg": "Az én készítményemnél mit jelent ez a kihagyás?"
+  },
+  {
+   "id": "eset-egeszseg-08",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L68"
+   ],
+   "cim": "Következő lépés · Elfelejtett adag és ismeretlen készítmény",
+   "szoveg": "Írd fel az utolsó bevétel és a kihagyás időpontját a konzultációhoz."
+  },
+  {
+   "id": "eset-egeszseg-09",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L68"
+   ],
+   "cim": "Határ · Elfelejtett adag és ismeretlen készítmény",
+   "szoveg": "Ne alkalmazd automatikusan más gyógyszerének szabályát."
+  },
+  {
+   "id": "eset-egeszseg-10",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L68"
+   ],
+   "cim": "Visszatekintés · Elfelejtett adag és ismeretlen készítmény",
+   "szoveg": "Mielőbb tisztázd szakemberrel, kell-e sürgősségi megoldás."
+  },
+  {
+   "id": "eset-egeszseg-11",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L69"
+   ],
+   "cim": "Megfigyelés · Egy klinika nem az egész ország",
+   "szoveg": "Húzd alá, kikből áll a teljes vizsgált csoport."
+  },
+  {
+   "id": "eset-egeszseg-12",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L69"
+   ],
+   "cim": "Mondatpróba · Egy klinika nem az egész ország",
+   "szoveg": "Száz betegből hány fiatal, vagy száz fiatalból hány beteg?"
+  },
+  {
+   "id": "eset-egeszseg-13",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L69"
+   ],
+   "cim": "Következő lépés · Egy klinika nem az egész ország",
+   "szoveg": "Rajzolj két egymást metsző halmazt a példához."
+  },
+  {
+   "id": "eset-egeszseg-14",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L69"
+   ],
+   "cim": "Határ · Egy klinika nem az egész ország",
+   "szoveg": "Ne használj egy rendelői arányt öndiagnózishoz."
+  },
+  {
+   "id": "eset-egeszseg-15",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L69"
+   ],
+   "cim": "Visszatekintés · Egy klinika nem az egész ország",
+   "szoveg": "Írd újra a címet a ténylegesen vizsgált csoportra szűkítve."
+  },
+  {
+   "id": "eset-egeszseg-16",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L70"
+   ],
+   "cim": "Megfigyelés · Kinek az idejét mérjük?",
+   "szoveg": "Rendezd sorba az 1, 2, 4, 8, 20 számokat."
+  },
+  {
+   "id": "eset-egeszseg-17",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L70"
+   ],
+   "cim": "Mondatpróba · Kinek az idejét mérjük?",
+   "szoveg": "Melyik érték van középen, és ettől jobb-e a többinél?"
+  },
+  {
+   "id": "eset-egeszseg-18",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L70"
+   ],
+   "cim": "Következő lépés · Kinek az idejét mérjük?",
+   "szoveg": "A mérési helyzetet írd a szám mellé."
+  },
+  {
+   "id": "eset-egeszseg-19",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L70"
+   ],
+   "cim": "Határ · Kinek az idejét mérjük?",
+   "szoveg": "Ne használd a kutatási mediánt kötelező időhatárként."
+  },
+  {
+   "id": "eset-egeszseg-20",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L70"
+   ],
+   "cim": "Visszatekintés · Kinek az idejét mérjük?",
+   "szoveg": "Nevezz meg egy fontos körülményt, amelyet az óra nem mér."
+  },
+  {
+   "id": "eset-egeszseg-21",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L71"
+   ],
+   "cim": "Megfigyelés · Mit vigyek a fájdalomambulanciára?",
+   "szoveg": "Rögzítsd a már megtörtént epizód kezdetét és hosszát."
+  },
+  {
+   "id": "eset-egeszseg-22",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L71"
+   ],
+   "cim": "Mondatpróba · Mit vigyek a fájdalomambulanciára?",
+   "szoveg": "Elmondaná előre, mi lesz a következő vizsgálati lépés?"
+  },
+  {
+   "id": "eset-egeszseg-23",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L71"
+   ],
+   "cim": "Következő lépés · Mit vigyek a fájdalomambulanciára?",
+   "szoveg": "Írd fel, mi vált nehezebbé a hétköznapokban."
+  },
+  {
+   "id": "eset-egeszseg-24",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L71"
+   ],
+   "cim": "Határ · Mit vigyek a fájdalomambulanciára?",
+   "szoveg": "Ne ismételj meg fájdalmas helyzetet pusztán adatgyűjtésért."
+  },
+  {
+   "id": "eset-egeszseg-25",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L71"
+   ],
+   "cim": "Visszatekintés · Mit vigyek a fájdalomambulanciára?",
+   "szoveg": "Egyeztesd, milyen változásnál kérj ismét segítséget."
+  },
+  {
+   "id": "eset-egeszseg-26",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L72"
+   ],
+   "cim": "Megfigyelés · Amikor a kérdés csak hazafelé jut eszedbe",
+   "szoveg": "Írd fel, melyik rendelés kérte a vizsgálatot."
+  },
+  {
+   "id": "eset-egeszseg-27",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L72"
+   ],
+   "cim": "Mondatpróba · Amikor a kérdés csak hazafelé jut eszedbe",
+   "szoveg": "Kit keressek, ha a megbeszélt időpontig nem kapok választ?"
+  },
+  {
+   "id": "eset-egeszseg-28",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L72"
+   ],
+   "cim": "Következő lépés · Amikor a kérdés csak hazafelé jut eszedbe",
+   "szoveg": "Készíts emlékeztetőt a megbeszélt kontrollra."
+  },
+  {
+   "id": "eset-egeszseg-29",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L72"
+   ],
+   "cim": "Határ · Amikor a kérdés csak hazafelé jut eszedbe",
+   "szoveg": "Sürgős rosszulléttel ne várj a tervezett visszahívásig."
+  },
+  {
+   "id": "eset-egeszseg-30",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L72"
+   ],
+   "cim": "Visszatekintés · Amikor a kérdés csak hazafelé jut eszedbe",
+   "szoveg": "A vizit végén mondd vissza a teendőket sorrendben."
+  },
+  {
+   "id": "eset-technika-01",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L73"
+   ],
+   "cim": "Megfigyelés · A váratlan érintés",
+   "szoveg": "Jelezd előre, hogy a közelben vagy."
+  },
+  {
+   "id": "eset-technika-02",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L73"
+   ],
+   "cim": "Mondatpróba · A váratlan érintés",
+   "szoveg": "Jólesne most egy ölelés?"
+  },
+  {
+   "id": "eset-technika-03",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L73"
+   ],
+   "cim": "Következő lépés · A váratlan érintés",
+   "szoveg": "Hagyj időt a válaszra a mozdulat előtt."
+  },
+  {
+   "id": "eset-technika-04",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L73"
+   ],
+   "cim": "Határ · A váratlan érintés",
+   "szoveg": "Ne kezeld sértésként az összerezzenést."
+  },
+  {
+   "id": "eset-technika-05",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L73"
+   ],
+   "cim": "Visszatekintés · A váratlan érintés",
+   "szoveg": "Kérdezd meg, változtatott-e valamit az előrejelzés."
+  },
+  {
+   "id": "eset-technika-06",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L74"
+   ],
+   "cim": "Megfigyelés · Amikor az iránymutatás nehéz",
+   "szoveg": "Válassz rövid, könnyen kimondható szünetjelzést."
+  },
+  {
+   "id": "eset-technika-07",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L74"
+   ],
+   "cim": "Mondatpróba · Amikor az iránymutatás nehéz",
+   "szoveg": "Ezt most hagyjuk, még keresem a szavakat."
+  },
+  {
+   "id": "eset-technika-08",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L74"
+   ],
+   "cim": "Következő lépés · Amikor az iránymutatás nehéz",
+   "szoveg": "Gyakoroljátok az első jelzésre megállást egy beszélgetésben."
+  },
+  {
+   "id": "eset-technika-09",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L74"
+   ],
+   "cim": "Határ · Amikor az iránymutatás nehéz",
+   "szoveg": "Ne kínálj újabb lehetőségeket gyors egymásutánban."
+  },
+  {
+   "id": "eset-technika-10",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L74"
+   ],
+   "cim": "Visszatekintés · Amikor az iránymutatás nehéz",
+   "szoveg": "Figyeld meg, lett-e több idő a gondolkodásra."
+  },
+  {
+   "id": "eset-technika-11",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L75"
+   ],
+   "cim": "Megfigyelés · Amit a kérdőív nem kérdez meg",
+   "szoveg": "Nézd meg, szerepel-e a beutalón a mintavétel helye."
+  },
+  {
+   "id": "eset-technika-12",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L75"
+   ],
+   "cim": "Mondatpróba · Amit a kérdőív nem kérdez meg",
+   "szoveg": "Szükséges-e külön torokminta a leírt helyzetben?"
+  },
+  {
+   "id": "eset-technika-13",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L75"
+   ],
+   "cim": "Következő lépés · Amit a kérdőív nem kérdez meg",
+   "szoveg": "Kérj négyszemközti lehetőséget az érzékeny kérdésekhez."
+  },
+  {
+   "id": "eset-technika-14",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L75"
+   ],
+   "cim": "Határ · Amit a kérdőív nem kérdez meg",
+   "szoveg": "Ne írj intim részleteket nyilvános ügyfélszolgálati felületre."
+  },
+  {
+   "id": "eset-technika-15",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L75"
+   ],
+   "cim": "Visszatekintés · Amit a kérdőív nem kérdez meg",
+   "szoveg": "Vesd össze az elvégzett vizsgálatokat a megbeszélt tervvel."
+  },
+  {
+   "id": "eset-technika-16",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L76"
+   ],
+   "cim": "Megfigyelés · Kényelmes az elején, fárasztó később",
+   "szoveg": "Figyeld meg ülés közben, hová helyezed a testsúlyt."
+  },
+  {
+   "id": "eset-technika-17",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L76"
+   ],
+   "cim": "Mondatpróba · Kényelmes az elején, fárasztó később",
+   "szoveg": "Szeretnék helyzetet változtatni, kérek egy pillanatot."
+  },
+  {
+   "id": "eset-technika-18",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L76"
+   ],
+   "cim": "Következő lépés · Kényelmes az elején, fárasztó később",
+   "szoveg": "Próbáld ki, melyik kartámaszból könnyű felállni."
+  },
+  {
+   "id": "eset-technika-19",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L76"
+   ],
+   "cim": "Határ · Kényelmes az elején, fárasztó később",
+   "szoveg": "Zsibbadásnál szüntesd meg a terhelést."
+  },
+  {
+   "id": "eset-technika-20",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L76"
+   ],
+   "cim": "Visszatekintés · Kényelmes az elején, fárasztó később",
+   "szoveg": "Válassz olyan támaszt, amelyet egyedül is el tudsz mozdítani."
+  },
+  {
+   "id": "eset-technika-21",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L77"
+   ],
+   "cim": "Megfigyelés · A gyakori panasz nem kötelező",
+   "szoveg": "Húzd alá, hol vált a fórum leírásból felszólításba."
+  },
+  {
+   "id": "eset-technika-22",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L77"
+   ],
+   "cim": "Mondatpróba · A gyakori panasz nem kötelező",
+   "szoveg": "Fáj, most megállunk."
+  },
+  {
+   "id": "eset-technika-23",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L77"
+   ],
+   "cim": "Következő lépés · A gyakori panasz nem kötelező",
+   "szoveg": "Gondold át, kitől kérhetsz bizalmas szakmai segítséget."
+  },
+  {
+   "id": "eset-technika-24",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L77"
+   ],
+   "cim": "Határ · A gyakori panasz nem kötelező",
+   "szoveg": "A másik tapasztalata ne írja felül a saját jelzésedet."
+  },
+  {
+   "id": "eset-technika-25",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L77"
+   ],
+   "cim": "Visszatekintés · A gyakori panasz nem kötelező",
+   "szoveg": "Különítsd el a panasz tényét az interneten talált magyarázattól."
+  },
+  {
+   "id": "eset-technika-26",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L78"
+   ],
+   "cim": "Megfigyelés · Eltűnt a csomagolás",
+   "szoveg": "Tartsd meg a termék használati útmutatóját."
+  },
+  {
+   "id": "eset-technika-27",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L78"
+   ],
+   "cim": "Mondatpróba · Eltűnt a csomagolás",
+   "szoveg": "Ellenőrizhető, hogy ez a két anyag együtt használható?"
+  },
+  {
+   "id": "eset-technika-28",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L78"
+   ],
+   "cim": "Következő lépés · Eltűnt a csomagolás",
+   "szoveg": "Párosítsd a csomagolást a gyártói leírással."
+  },
+  {
+   "id": "eset-technika-29",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L78"
+   ],
+   "cim": "Határ · Eltűnt a csomagolás",
+   "szoveg": "Ne kísérletezz jelöletlen anyaggal."
+  },
+  {
+   "id": "eset-technika-30",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L78"
+   ],
+   "cim": "Visszatekintés · Eltűnt a csomagolás",
+   "szoveg": "Nézd meg, olvasható-e még a lejárati idő."
+  },
+  {
+   "id": "eset-sokfeleseg-01",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L79"
+   ],
+   "cim": "Megfigyelés · Egy név két közegben",
+   "szoveg": "Kérdezz még az esemény előtt négyszemközt."
+  },
+  {
+   "id": "eset-sokfeleseg-02",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L79"
+   ],
+   "cim": "Mondatpróba · Egy név két közegben",
+   "szoveg": "Hogyan mutassalak be ezen a találkozón?"
+  },
+  {
+   "id": "eset-sokfeleseg-03",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L79"
+   ],
+   "cim": "Következő lépés · Egy név két közegben",
+   "szoveg": "Egyeztessétek a csoportképek megosztását is."
+  },
+  {
+   "id": "eset-sokfeleseg-04",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L79"
+   ],
+   "cim": "Határ · Egy név két közegben",
+   "szoveg": "Ne magyarázd el másnak a névválasztás okát."
+  },
+  {
+   "id": "eset-sokfeleseg-05",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L79"
+   ],
+   "cim": "Visszatekintés · Egy név két közegben",
+   "szoveg": "Utólag privát csatornán tisztázd a bizonytalan helyzetet."
+  },
+  {
+   "id": "eset-sokfeleseg-06",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L80"
+   ],
+   "cim": "Megfigyelés · A közös szótár hiánya",
+   "szoveg": "Nevezz meg három különféle közös időtöltést."
+  },
+  {
+   "id": "eset-sokfeleseg-07",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L80"
+   ],
+   "cim": "Mondatpróba · A közös szótár hiánya",
+   "szoveg": "Neked mit jelent ma este a közelség?"
+  },
+  {
+   "id": "eset-sokfeleseg-08",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L80"
+   ],
+   "cim": "Következő lépés · A közös szótár hiánya",
+   "szoveg": "Válasszatok egy mindkettőtöknek megfelelő formát."
+  },
+  {
+   "id": "eset-sokfeleseg-09",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L80"
+   ],
+   "cim": "Határ · A közös szótár hiánya",
+   "szoveg": "Ne tegyétek feltétellé egy identitáscímke választását."
+  },
+  {
+   "id": "eset-sokfeleseg-10",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L80"
+   ],
+   "cim": "Visszatekintés · A közös szótár hiánya",
+   "szoveg": "Keressetek olyan közös élményt, amely mindkettőtök szótárában szerepel."
+  },
+  {
+   "id": "eset-sokfeleseg-11",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L81"
+   ],
+   "cim": "Megfigyelés · Ha a jelzés elmarad",
+   "szoveg": "Beszéljetek át egy helyzetet, amelyben nem érthető a válasz."
+  },
+  {
+   "id": "eset-sokfeleseg-12",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L81"
+   ],
+   "cim": "Mondatpróba · Ha a jelzés elmarad",
+   "szoveg": "Ha bizonytalan vagyok, azonnal megállok."
+  },
+  {
+   "id": "eset-sokfeleseg-13",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L81"
+   ],
+   "cim": "Következő lépés · Ha a jelzés elmarad",
+   "szoveg": "Határozzátok meg, mi az, ami eleve kizárt."
+  },
+  {
+   "id": "eset-sokfeleseg-14",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L81"
+   ],
+   "cim": "Határ · Ha a jelzés elmarad",
+   "szoveg": "A légzés akadályozását és a nyak szorítását kerüljétek."
+  },
+  {
+   "id": "eset-sokfeleseg-15",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L81"
+   ],
+   "cim": "Visszatekintés · Ha a jelzés elmarad",
+   "szoveg": "Nézzétek meg, figyelembe vettétek-e a jelzésképtelenséget."
+  },
+  {
+   "id": "eset-sokfeleseg-16",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L82"
+   ],
+   "cim": "Megfigyelés · A harmadik ember adatai",
+   "szoveg": "Jelöld meg egy példában, kihez tartozik az információ."
+  },
+  {
+   "id": "eset-sokfeleseg-17",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L82"
+   ],
+   "cim": "Mondatpróba · A harmadik ember adatai",
+   "szoveg": "A saját részemről szívesen mesélek, az üzenetet nem adom tovább."
+  },
+  {
+   "id": "eset-sokfeleseg-18",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L82"
+   ],
+   "cim": "Következő lépés · A harmadik ember adatai",
+   "szoveg": "Egyeztessétek külön az egészségi és az érzelmi szempontból szükséges információkat."
+  },
+  {
+   "id": "eset-sokfeleseg-19",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L82"
+   ],
+   "cim": "Határ · A harmadik ember adatai",
+   "szoveg": "Ne továbbíts képernyőképet külön engedély nélkül."
+  },
+  {
+   "id": "eset-sokfeleseg-20",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L82"
+   ],
+   "cim": "Visszatekintés · A harmadik ember adatai",
+   "szoveg": "Kérdezd meg, ugyanaz a cél elérhető-e kevesebb adattal."
+  },
+  {
+   "id": "eset-sokfeleseg-21",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L83"
+   ],
+   "cim": "Megfigyelés · Segítség kérés nélkül",
+   "szoveg": "Kérdezd meg, miben segíthetsz a helyszínen."
+  },
+  {
+   "id": "eset-sokfeleseg-22",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L83"
+   ],
+   "cim": "Mondatpróba · Segítség kérés nélkül",
+   "szoveg": "Szeretnéd, hogy jegyzeteljek, vagy inkább várjak kint?"
+  },
+  {
+   "id": "eset-sokfeleseg-23",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L83"
+   ],
+   "cim": "Következő lépés · Segítség kérés nélkül",
+   "szoveg": "Kérj előre megfelelően hozzáférhető vizsgálóhelyet."
+  },
+  {
+   "id": "eset-sokfeleseg-24",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L83"
+   ],
+   "cim": "Határ · Segítség kérés nélkül",
+   "szoveg": "Ne válaszolj személyes kérdésre más nevében felkérés nélkül."
+  },
+  {
+   "id": "eset-sokfeleseg-25",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L83"
+   ],
+   "cim": "Visszatekintés · Segítség kérés nélkül",
+   "szoveg": "Ellenőrizzétek, az érintett minden saját kérdésére jutott-e idő."
+  },
+  {
+   "id": "eset-sokfeleseg-26",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L84"
+   ],
+   "cim": "Megfigyelés · Kétféle családi ünnep",
+   "szoveg": "Találj két érintés nélküli köszöntést."
+  },
+  {
+   "id": "eset-sokfeleseg-27",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L84"
+   ],
+   "cim": "Mondatpróba · Kétféle családi ünnep",
+   "szoveg": "Nagyon örülök, hogy látlak, most inkább intek."
+  },
+  {
+   "id": "eset-sokfeleseg-28",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L84"
+   ],
+   "cim": "Következő lépés · Kétféle családi ünnep",
+   "szoveg": "Az érkezés előtt egyeztessetek egy kényelmes megoldást."
+  },
+  {
+   "id": "eset-sokfeleseg-29",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L84"
+   ],
+   "cim": "Határ · Kétféle családi ünnep",
+   "szoveg": "A nemet ne fordítsd le az egész család elutasítására."
+  },
+  {
+   "id": "eset-sokfeleseg-30",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L84"
+   ],
+   "cim": "Visszatekintés · Kétféle családi ünnep",
+   "szoveg": "Figyeld meg, működött-e a saját választásod magyarázkodás nélkül."
+  },
+  {
+   "id": "eset-eletszakaszok-01",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L85"
+   ],
+   "cim": "Megfigyelés · A randevú vége",
+   "szoveg": "Döntsd el előre, hogyan tudsz önállóan hazajutni."
+  },
+  {
+   "id": "eset-eletszakaszok-02",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L85"
+   ],
+   "cim": "Mondatpróba · A randevú vége",
+   "szoveg": "Jól éreztem magam, most hazaindulok."
+  },
+  {
+   "id": "eset-eletszakaszok-03",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L85"
+   ],
+   "cim": "Következő lépés · A randevú vége",
+   "szoveg": "Hagyjatok néhány percet a nyugodt elköszönésre."
+  },
+  {
+   "id": "eset-eletszakaszok-04",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L85"
+   ],
+   "cim": "Határ · A randevú vége",
+   "szoveg": "A meghívás vagy a számla kifizetése nem teremt tartozást."
+  },
+  {
+   "id": "eset-eletszakaszok-05",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L85"
+   ],
+   "cim": "Visszatekintés · A randevú vége",
+   "szoveg": "Másnap saját érdeklődésed alapján dönts a folytatásról."
+  },
+  {
+   "id": "eset-eletszakaszok-06",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L86"
+   ],
+   "cim": "Megfigyelés · A kontroll utáni beszélgetés",
+   "szoveg": "Külön írd fel az orvosi kérdésedet és a személyes igényedet."
+  },
+  {
+   "id": "eset-eletszakaszok-07",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L86"
+   ],
+   "cim": "Mondatpróba · A kontroll utáni beszélgetés",
+   "szoveg": "Most az segítene, ha lenne időm zavartalanul pihenni."
+  },
+  {
+   "id": "eset-eletszakaszok-08",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L86"
+   ],
+   "cim": "Következő lépés · A kontroll utáni beszélgetés",
+   "szoveg": "Válasszatok önmagában is örömteli, kötetlen közös időt."
+  },
+  {
+   "id": "eset-eletszakaszok-09",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L86"
+   ],
+   "cim": "Határ · A kontroll utáni beszélgetés",
+   "szoveg": "Fájdalom esetén álljatok meg és kérjetek szakmai segítséget."
+  },
+  {
+   "id": "eset-eletszakaszok-10",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L86"
+   ],
+   "cim": "Visszatekintés · A kontroll utáni beszélgetés",
+   "szoveg": "Kérdezd meg, mennyi beleszólása volt az érintettnek az időzítésbe."
+  },
+  {
+   "id": "eset-eletszakaszok-11",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L87"
+   ],
+   "cim": "Megfigyelés · Ki tartja fejben?",
+   "szoveg": "Bontsd a teendőt észlelésre, tervezésre és végrehajtásra."
+  },
+  {
+   "id": "eset-eletszakaszok-12",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L87"
+   ],
+   "cim": "Mondatpróba · Ki tartja fejben?",
+   "szoveg": "Ezen a héten átvennéd a teljes bevásárlást a tervezéstől kezdve?"
+  },
+  {
+   "id": "eset-eletszakaszok-13",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L87"
+   ],
+   "cim": "Következő lépés · Ki tartja fejben?",
+   "szoveg": "Tegyétek elérhetővé a szükséges információkat mindkét félnek."
+  },
+  {
+   "id": "eset-eletszakaszok-14",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L87"
+   ],
+   "cim": "Határ · Ki tartja fejben?",
+   "szoveg": "A munkamegosztásért ne várjatok intim viszonzást."
+  },
+  {
+   "id": "eset-eletszakaszok-15",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L87"
+   ],
+   "cim": "Visszatekintés · Ki tartja fejben?",
+   "szoveg": "Számoljátok össze, hány emlékeztetőre volt ténylegesen szükség."
+  },
+  {
+   "id": "eset-eletszakaszok-16",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L88"
+   ],
+   "cim": "Megfigyelés · Egy laborérték története",
+   "szoveg": "Jegyezd fel a mintavétel idejét és körülményeit."
+  },
+  {
+   "id": "eset-eletszakaszok-17",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L88"
+   ],
+   "cim": "Mondatpróba · Egy laborérték története",
+   "szoveg": "Milyen feltételek mellett lenne értelme kontrollmérésnek?"
+  },
+  {
+   "id": "eset-eletszakaszok-18",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L88"
+   ],
+   "cim": "Következő lépés · Egy laborérték története",
+   "szoveg": "Vidd magaddal a korábbi leleteket dátum szerint."
+  },
+  {
+   "id": "eset-eletszakaszok-19",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L88"
+   ],
+   "cim": "Határ · Egy laborérték története",
+   "szoveg": "Ne módosíts önállóan hormonkezelést egyetlen szám alapján."
+  },
+  {
+   "id": "eset-eletszakaszok-20",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L88"
+   ],
+   "cim": "Visszatekintés · Egy laborérték története",
+   "szoveg": "Külön jelöld, mit közölt az orvos és mit feltételeztél te."
+  },
+  {
+   "id": "eset-eletszakaszok-21",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L89"
+   ],
+   "cim": "Megfigyelés · Magánszféra közös háztartásban",
+   "szoveg": "Jelöljétek ki a közös és a személyes tereket."
+  },
+  {
+   "id": "eset-eletszakaszok-22",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L89"
+   ],
+   "cim": "Mondatpróba · Magánszféra közös háztartásban",
+   "szoveg": "Szeretnénk, ha belépés előtt mindenki kopogna."
+  },
+  {
+   "id": "eset-eletszakaszok-23",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L89"
+   ],
+   "cim": "Következő lépés · Magánszféra közös háztartásban",
+   "szoveg": "Beszéljetek meg kölcsönösen tiszteletben tartott csendes időszakokat."
+  },
+  {
+   "id": "eset-eletszakaszok-24",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L89"
+   ],
+   "cim": "Határ · Magánszféra közös háztartásban",
+   "szoveg": "Senki ne legyen köteles elmagyarázni, mire használja a saját idejét."
+  },
+  {
+   "id": "eset-eletszakaszok-25",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L89"
+   ],
+   "cim": "Visszatekintés · Magánszféra közös háztartásban",
+   "szoveg": "Egy hét után kérdezzétek meg minden lakótól, működik-e a megállapodás."
+  },
+  {
+   "id": "eset-eletszakaszok-26",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L90"
+   ],
+   "cim": "Megfigyelés · Két érzés egyszerre",
+   "szoveg": "Nevezz meg két érzést anélkül, hogy rangsorolnád őket."
+  },
+  {
+   "id": "eset-eletszakaszok-27",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L90"
+   ],
+   "cim": "Mondatpróba · Két érzés egyszerre",
+   "szoveg": "Szívesen találkozom, de most csak egy rövid sétára vagyok kész."
+  },
+  {
+   "id": "eset-eletszakaszok-28",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L90"
+   ],
+   "cim": "Következő lépés · Két érzés egyszerre",
+   "szoveg": "Válassz olyan programot, amelyet könnyű korábban befejezni."
+  },
+  {
+   "id": "eset-eletszakaszok-29",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L90"
+   ],
+   "cim": "Határ · Két érzés egyszerre",
+   "szoveg": "Ne mások időrendjéhez mérd a gyászodat."
+  },
+  {
+   "id": "eset-eletszakaszok-30",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L90"
+   ],
+   "cim": "Visszatekintés · Két érzés egyszerre",
+   "szoveg": "Utána jegyezd fel, mennyire érezted sajátodnak a döntést."
+  },
+  {
+   "id": "eset-melyebb-01",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L91"
+   ],
+   "cim": "Megfigyelés · Szünet visszatérési tervvel",
+   "szoveg": "Vita előtt találjatok szót az időkérésre."
+  },
+  {
+   "id": "eset-melyebb-02",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L91"
+   ],
+   "cim": "Mondatpróba · Szünet visszatérési tervvel",
+   "szoveg": "Fél nyolckor jelzek, hogy készen állok-e folytatni."
+  },
+  {
+   "id": "eset-melyebb-03",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L91"
+   ],
+   "cim": "Következő lépés · Szünet visszatérési tervvel",
+   "szoveg": "Állíts be saját emlékeztetőt a vállalt visszajelzéshez."
+  },
+  {
+   "id": "eset-melyebb-04",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L91"
+   ],
+   "cim": "Határ · Szünet visszatérési tervvel",
+   "szoveg": "A szünet alatt ne küldj újabb érveket üzenetben."
+  },
+  {
+   "id": "eset-melyebb-05",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L91"
+   ],
+   "cim": "Visszatekintés · Szünet visszatérési tervvel",
+   "szoveg": "Visszatéréskor először azt nézzétek meg, alkalmas-e még az időpont."
+  },
+  {
+   "id": "eset-melyebb-06",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L92"
+   ],
+   "cim": "Megfigyelés · A segítő első mondata",
+   "szoveg": "Ellenőrizd, hogy most biztonságos-e a beszélgetés helye."
+  },
+  {
+   "id": "eset-melyebb-07",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L92"
+   ],
+   "cim": "Mondatpróba · A segítő első mondata",
+   "szoveg": "Nem kell többet mondanod. Mit szeretnél most tőlem?"
+  },
+  {
+   "id": "eset-melyebb-08",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L92"
+   ],
+   "cim": "Következő lépés · A segítő első mondata",
+   "szoveg": "Kínálj két lehetőséget, köztük a csendben maradást."
+  },
+  {
+   "id": "eset-melyebb-09",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L92"
+   ],
+   "cim": "Határ · A segítő első mondata",
+   "szoveg": "Ne érintsd meg a másikat előzetes beleegyezés nélkül."
+  },
+  {
+   "id": "eset-melyebb-10",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L92"
+   ],
+   "cim": "Visszatekintés · A segítő első mondata",
+   "szoveg": "Kérdezd meg, szeretne-e később külön visszajelentkezést."
+  },
+  {
+   "id": "eset-melyebb-11",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L93"
+   ],
+   "cim": "Megfigyelés · A látott jel és a történet",
+   "szoveg": "Írd le a látottakat értékelő melléknevek nélkül."
+  },
+  {
+   "id": "eset-melyebb-12",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L93"
+   ],
+   "cim": "Mondatpróba · A látott jel és a történet",
+   "szoveg": "Bizonytalan lettem, beszélhetünk arról, mit jelent ez neked?"
+  },
+  {
+   "id": "eset-melyebb-13",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L93"
+   ],
+   "cim": "Következő lépés · A látott jel és a történet",
+   "szoveg": "Keress két egymástól különböző, lehetséges magyarázatot."
+  },
+  {
+   "id": "eset-melyebb-14",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L93"
+   ],
+   "cim": "Határ · A látott jel és a történet",
+   "szoveg": "Ne kérj jelszót a bizalom bizonyítékaként."
+  },
+  {
+   "id": "eset-melyebb-15",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L93"
+   ],
+   "cim": "Visszatekintés · A látott jel és a történet",
+   "szoveg": "Ellenőrizd, milyen tényt tudtál meg, és mi maradt feltételezés."
+  },
+  {
+   "id": "eset-melyebb-16",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L94"
+   ],
+   "cim": "Megfigyelés · Mi szükséges a mai döntéshez?",
+   "szoveg": "Rendezd a kérdéseket mai és későbbi csoportba."
+  },
+  {
+   "id": "eset-melyebb-17",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L94"
+   ],
+   "cim": "Mondatpróba · Mi szükséges a mai döntéshez?",
+   "szoveg": "Most csak azt szeretném tudni, ami a mai döntésemhez kell."
+  },
+  {
+   "id": "eset-melyebb-18",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L94"
+   ],
+   "cim": "Következő lépés · Mi szükséges a mai döntéshez?",
+   "szoveg": "Jelölj ki egy megállási pontot a beszélgetésben."
+  },
+  {
+   "id": "eset-melyebb-19",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L94"
+   ],
+   "cim": "Határ · Mi szükséges a mai döntéshez?",
+   "szoveg": "Ne hárítsd át a saját döntésedért viselt felelősséget a másikra."
+  },
+  {
+   "id": "eset-melyebb-20",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L94"
+   ],
+   "cim": "Visszatekintés · Mi szükséges a mai döntéshez?",
+   "szoveg": "Húzd alá, melyik válasz változtatott ténylegesen a következő lépésen."
+  },
+  {
+   "id": "eset-melyebb-21",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L95"
+   ],
+   "cim": "Megfigyelés · A tanács előtt",
+   "szoveg": "Fogalmazd meg egy mondatban a hallott érzést."
+  },
+  {
+   "id": "eset-melyebb-22",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L95"
+   ],
+   "cim": "Mondatpróba · A tanács előtt",
+   "szoveg": "Most meghallgatást szeretnél, vagy ötleteljünk együtt?"
+  },
+  {
+   "id": "eset-melyebb-23",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L95"
+   ],
+   "cim": "Következő lépés · A tanács előtt",
+   "szoveg": "Várd meg a pontosítást az első javaslat előtt."
+  },
+  {
+   "id": "eset-melyebb-24",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L95"
+   ],
+   "cim": "Határ · A tanács előtt",
+   "szoveg": "Ne javítsd ki a beszélőt abban, mit érez."
+  },
+  {
+   "id": "eset-melyebb-25",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L95"
+   ],
+   "cim": "Visszatekintés · A tanács előtt",
+   "szoveg": "Kérdezd meg, melyik részt értetted félre."
+  },
+  {
+   "id": "eset-melyebb-26",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L96"
+   ],
+   "cim": "Megfigyelés · Saját este mindkét félnek",
+   "szoveg": "Karikázd be a valóban megszakításmentes időt a naptárban."
+  },
+  {
+   "id": "eset-melyebb-27",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L96"
+   ],
+   "cim": "Mondatpróba · Saját este mindkét félnek",
+   "szoveg": "Melyik estéden tudnál teljesen a saját terveiddel foglalkozni?"
+  },
+  {
+   "id": "eset-melyebb-28",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L96"
+   ],
+   "cim": "Következő lépés · Saját este mindkét félnek",
+   "szoveg": "Tervezzetek mindkét félnek szabadon alakítható idősávot."
+  },
+  {
+   "id": "eset-melyebb-29",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L96"
+   ],
+   "cim": "Határ · Saját este mindkét félnek",
+   "szoveg": "A saját programhoz ne kelljen részletes elszámolás."
+  },
+  {
+   "id": "eset-melyebb-30",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L96"
+   ],
+   "cim": "Visszatekintés · Saját este mindkét félnek",
+   "szoveg": "A megvalósult órákat vessétek össze a tervezettel."
+  },
+  {
+   "id": "eset-test-31",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L97"
+   ],
+   "cim": "Megfigyelés · Mit takar az átlag?",
+   "szoveg": "Rajzold fel mindkét számsort közös tengelyre."
+  },
+  {
+   "id": "eset-test-32",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L97"
+   ],
+   "cim": "Mondatpróba · Mit takar az átlag?",
+   "szoveg": "Mekkora volt a legkisebb és a legnagyobb érték?"
+  },
+  {
+   "id": "eset-test-33",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L97"
+   ],
+   "cim": "Következő lépés · Mit takar az átlag?",
+   "szoveg": "Számold ki külön a két sor terjedelmét."
+  },
+  {
+   "id": "eset-test-34",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L97"
+   ],
+   "cim": "Határ · Mit takar az átlag?",
+   "szoveg": "Ne minősíts egy embert az átlagtól való távolsága alapján."
+  },
+  {
+   "id": "eset-test-35",
+   "kat": "eset-test",
+   "kinek": "mind",
+   "lecke": [
+    "L97"
+   ],
+   "cim": "Visszatekintés · Mit takar az átlag?",
+   "szoveg": "Fogalmazd meg, melyik különbséget rejtette el az átlag."
+  },
+  {
+   "id": "eset-vagy-31",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L98"
+   ],
+   "cim": "Megfigyelés · Egyetlen változó próbája",
+   "szoveg": "Sorolj fel három különbséget a nyaralás és a hétköznap között."
+  },
+  {
+   "id": "eset-vagy-32",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L98"
+   ],
+   "cim": "Mondatpróba · Egyetlen változó próbája",
+   "szoveg": "Mi az a kis változtatás, amit itthon is szívesen megtartanál?"
+  },
+  {
+   "id": "eset-vagy-33",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L98"
+   ],
+   "cim": "Következő lépés · Egyetlen változó próbája",
+   "szoveg": "Egy közös reggelit próbáljatok ki változatlan munkarend mellett."
+  },
+  {
+   "id": "eset-vagy-34",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L98"
+   ],
+   "cim": "Határ · Egyetlen változó próbája",
+   "szoveg": "A próba ne legyen kötelező teljesítményteszt."
+  },
+  {
+   "id": "eset-vagy-35",
+   "kat": "eset-vagy",
+   "kinek": "mind",
+   "lecke": [
+    "L98"
+   ],
+   "cim": "Visszatekintés · Egyetlen változó próbája",
+   "szoveg": "A végén külön értékeld a megvalósíthatóságot és az élményt."
+  },
+  {
+   "id": "eset-kommunikacio-31",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L99"
+   ],
+   "cim": "Megfigyelés · Beleegyezés digitális térben",
+   "szoveg": "Nevezd meg, kik férhetnének hozzá egy továbbított fájlhoz."
+  },
+  {
+   "id": "eset-kommunikacio-32",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L99"
+   ],
+   "cim": "Mondatpróba · Beleegyezés digitális térben",
+   "szoveg": "Csak nekem szántad ezt az üzenetet?"
+  },
+  {
+   "id": "eset-kommunikacio-33",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L99"
+   ],
+   "cim": "Következő lépés · Beleegyezés digitális térben",
+   "szoveg": "Ha nincs világos engedély, tartsd meg magadnak a felvételt."
+  },
+  {
+   "id": "eset-kommunikacio-34",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L99"
+   ],
+   "cim": "Határ · Beleegyezés digitális térben",
+   "szoveg": "Ne kérj újra engedélyt mások jelenlétében nyomást gyakorolva."
+  },
+  {
+   "id": "eset-kommunikacio-35",
+   "kat": "eset-kommunikacio",
+   "kinek": "mind",
+   "lecke": [
+    "L99"
+   ],
+   "cim": "Visszatekintés · Beleegyezés digitális térben",
+   "szoveg": "Nézd át, milyen automatikus megosztások működnek az eszközödön."
+  },
+  {
+   "id": "eset-egeszseg-31",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L100"
+   ],
+   "cim": "Megfigyelés · Rövid konzultációra készülve",
+   "szoveg": "Jelöld csillaggal a legfontosabb kérdésedet."
+  },
+  {
+   "id": "eset-egeszseg-32",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L100"
+   ],
+   "cim": "Mondatpróba · Rövid konzultációra készülve",
+   "szoveg": "Mielőtt befejezzük, visszamondhatom, mit értettem meg?"
+  },
+  {
+   "id": "eset-egeszseg-33",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L100"
+   ],
+   "cim": "Következő lépés · Rövid konzultációra készülve",
+   "szoveg": "Írj rövid összefoglalót a panasz mindennapi hatásáról."
+  },
+  {
+   "id": "eset-egeszseg-34",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L100"
+   ],
+   "cim": "Határ · Rövid konzultációra készülve",
+   "szoveg": "Ne halassz sürgős tünetet egy későbbi rutinbeszélgetésre."
+  },
+  {
+   "id": "eset-egeszseg-35",
+   "kat": "eset-egeszseg",
+   "kinek": "mind",
+   "lecke": [
+    "L100"
+   ],
+   "cim": "Visszatekintés · Rövid konzultációra készülve",
+   "szoveg": "Kérj írásos tájékoztatást arról, ami nem fért bele."
+  },
+  {
+   "id": "eset-technika-31",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L101"
+   ],
+   "cim": "Megfigyelés · Érintés helyett más gesztus",
+   "szoveg": "Gyűjts három érintés nélküli kedvességet."
+  },
+  {
+   "id": "eset-technika-32",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L101"
+   ],
+   "cim": "Mondatpróba · Érintés helyett más gesztus",
+   "szoveg": "Hozzak egy teát, vagy inkább hagyjalak most pihenni?"
+  },
+  {
+   "id": "eset-technika-33",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L101"
+   ],
+   "cim": "Következő lépés · Érintés helyett más gesztus",
+   "szoveg": "Kínálj egy konkrét segítséget hosszú felsorolás nélkül."
+  },
+  {
+   "id": "eset-technika-34",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L101"
+   ],
+   "cim": "Határ · Érintés helyett más gesztus",
+   "szoveg": "A felajánlást is lehessen visszautasítani."
+  },
+  {
+   "id": "eset-technika-35",
+   "kat": "eset-technika",
+   "kinek": "mind",
+   "lecke": [
+    "L101"
+   ],
+   "cim": "Visszatekintés · Érintés helyett más gesztus",
+   "szoveg": "Különítsd el, mi esett volna jól neked és mi a másiknak."
+  },
+  {
+   "id": "eset-sokfeleseg-31",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L102"
+   ],
+   "cim": "Megfigyelés · Csoportkép a közös eseményről",
+   "szoveg": "Ellenőrizd, kik láthatják az albumot."
+  },
+  {
+   "id": "eset-sokfeleseg-32",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L102"
+   ],
+   "cim": "Mondatpróba · Csoportkép a közös eseményről",
+   "szoveg": "Milyen formában fér bele neked ez a kép, ha egyáltalán belefér?"
+  },
+  {
+   "id": "eset-sokfeleseg-33",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L102"
+   ],
+   "cim": "Következő lépés · Csoportkép a közös eseményről",
+   "szoveg": "Válasszatok olyan képet, amelyen csak a hozzájárulók szerepelnek."
+  },
+  {
+   "id": "eset-sokfeleseg-34",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L102"
+   ],
+   "cim": "Határ · Csoportkép a közös eseményről",
+   "szoveg": "Ne jelölj meg senkit előzetes egyeztetés nélkül."
+  },
+  {
+   "id": "eset-sokfeleseg-35",
+   "kat": "eset-sokfeleseg",
+   "kinek": "mind",
+   "lecke": [
+    "L102"
+   ],
+   "cim": "Visszatekintés · Csoportkép a közös eseményről",
+   "szoveg": "Nézd meg a kép hátterét is, nincs-e rajta azonosító részlet."
+  },
+  {
+   "id": "eset-eletszakaszok-31",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L103"
+   ],
+   "cim": "Megfigyelés · A pihenőidő próbája",
+   "szoveg": "Sorolj fel három gyakori megszakítást."
+  },
+  {
+   "id": "eset-eletszakaszok-32",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L103"
+   ],
+   "cim": "Mondatpróba · A pihenőidő próbája",
+   "szoveg": "Mihez kell tényleg azonnali döntés, és mi várhat estig?"
+  },
+  {
+   "id": "eset-eletszakaszok-33",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L103"
+   ],
+   "cim": "Következő lépés · A pihenőidő próbája",
+   "szoveg": "Adjátok át előre az önálló döntéshez szükséges információkat."
+  },
+  {
+   "id": "eset-eletszakaszok-34",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L103"
+   ],
+   "cim": "Határ · A pihenőidő próbája",
+   "szoveg": "A valódi sürgősségnek maradjon elérhető csatornája."
+  },
+  {
+   "id": "eset-eletszakaszok-35",
+   "kat": "eset-eletszakaszok",
+   "kinek": "mind",
+   "lecke": [
+    "L103"
+   ],
+   "cim": "Visszatekintés · A pihenőidő próbája",
+   "szoveg": "A végén nézzétek meg, melyik megszakítás volt elkerülhető."
+  },
+  {
+   "id": "eset-melyebb-31",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L104"
+   ],
+   "cim": "Megfigyelés · Javítás egy félresikerült válasz után",
+   "szoveg": "Nevezd meg a saját konkrét viselkedésedet."
+  },
+  {
+   "id": "eset-melyebb-32",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L104"
+   ],
+   "cim": "Mondatpróba · Javítás egy félresikerült válasz után",
+   "szoveg": "Elvicceltem valamit, ami neked fontos volt. Sajnálom."
+  },
+  {
+   "id": "eset-melyebb-33",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L104"
+   ],
+   "cim": "Következő lépés · Javítás egy félresikerült válasz után",
+   "szoveg": "Kérdezd meg, szeretne-e még most beszélni róla."
+  },
+  {
+   "id": "eset-melyebb-34",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L104"
+   ],
+   "cim": "Határ · Javítás egy félresikerült válasz után",
+   "szoveg": "Ne követelj megnyugtatást attól, akit megbántottál."
+  },
+  {
+   "id": "eset-melyebb-35",
+   "kat": "eset-melyebb",
+   "kinek": "mind",
+   "lecke": [
+    "L104"
+   ],
+   "cim": "Visszatekintés · Javítás egy félresikerült válasz után",
+   "szoveg": "A következő beszélgetésben mutasd meg, min változtattál."
   }
  ]
 }
