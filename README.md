@@ -86,6 +86,25 @@ python3 forras/build.py        # -v kapcsolóval leckénkénti szószámot is ki
 
 ## Változások
 
+**2.0.0 (2026. december 27.)**
+
+- Új kezdőlap, egységes kártyák és navigáció, automatikus, világos és sötét téma.
+- Mentési állapot, 20 000 karakteres jegyzetmező, többlapos törlés, szigorúbb visszatöltés.
+- A letöltött JSON választhatóan jelszóval védhető (PBKDF2-SHA256, 600 000 iteráció, AES-GCM 256). A böngésző helyi tárolója továbbra is olvasható azonos originen. Közös eszközön használj privát ablakot. A helyi törlés a letöltött fájlokat nem törli.
+- Teljes offline csomag frissítése egy műveletben. Új verzió telepítésekor zárd be a régi lapokat.
+- A generátor ideiglenes mappában dolgozik. Csak sikeres ellenőrzés után cserél kimenetet.
+- Ellenőrzés a gyökérből Python 3.12 és Node 24 mellett
+
+```sh
+pip install pyyaml jsonschema lxml playwright
+python forras/build.py
+python tests/pages.py
+node --test tests/regression.cjs
+python -m playwright install chromium webkit
+python tests/browser.py
+```
+
+
 **1.1.1 (2026. december 27.)**
 
 - Biztonság: a visszatöltött és tárolt adatok típus- és formátumszűrőn mennek át (egy preparált mentésfájl korábban kódot futtathatott).
@@ -104,3 +123,4 @@ python3 forras/build.py        # -v kapcsolóval leckénkénti szószámot is ki
 - Új tárolt adat az `erinto.v1` kulcs alatt: `praktikak.k` (kedvencek) és `praktikak.p` (kipróbáltak). A korábbi adatokhoz nem nyúl.
 
 **1.0.0 (2026. december 25.)**: 48 lecke, 10 eszköz, 4 program, tudástár, fogalomtár, kereső, ismétlés.
+

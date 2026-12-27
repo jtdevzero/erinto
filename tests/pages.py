@@ -1,0 +1,27 @@
+from lxml import html
+from pathlib import Path
+import json,collections
+from urllib.parse import urlsplit
+pages={f.resolve():html.fromstring(f.read_bytes().decode()) for f in Path('.').rglob('*.html')}
+bad=[];n=0;dup=[];ext=set()
+for f,d in pages.items():
+ ids=d.xpath('//@id')
+ if len(set(ids))!=len(ids):dup.append(f)
+ for u in d.xpath('//@href|//@src'):
+  a=urlsplit(u)
+  if a.scheme or a.netloc:ext.add(u);continue
+  t=(f.parent/a.path).resolve() if a.path else f
+  n+=1
+  if not t.exists() or a.fragment and t in pages and a.fragment not in pages[t].xpath('//@id'):bad.append((f.name,u))
+print(len(pages),n,len(bad),bad[:6],len(dup),len(ext))
+l=json.load(open('tartalom/tartalom.json'))['leckek']
+r=[s for x in l for s in x['forrasok']]
+print(len(r),len(set(x['hivatkozas'] for x in r)),sum('url'in x for x in r),sum(not any('url'in s for s in x['forrasok']) for x in l))
+assert not bad and not dup and len(pages)>=83
+assert len(l)>=48
+settings=pages[Path('beallitasok.html').resolve()]
+for field in ('tema','jelszo','export','import','gyorsitotar','torles','muvelet','offline-allapot'):
+ assert settings.xpath('//*[@id=$id]',id=field),field
+for f,d in pages.items():
+ if f.parent.name=='leckek':
+  assert d.xpath('//textarea[@id="jegyzet"]/@maxlength')==['20000']
