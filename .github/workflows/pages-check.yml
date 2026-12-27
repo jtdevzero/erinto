@@ -1,0 +1,12 @@
+name: Pages smoke
+on:
+  push:
+    branches: [codex/erinto-2-pages-check]
+jobs:
+  public:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tests/live.py 2.0.0
