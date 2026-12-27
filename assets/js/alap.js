@@ -126,6 +126,8 @@
     },
     torol: function () {
       try {
+        localStorage.removeItem('erinto.media.v1');
+        localStorage.removeItem('erinto.privat.v1');
         localStorage.removeItem(KULCS);
         if (localStorage.getItem(KULCS) !== null) return false;
         ervenytelenit();

@@ -130,3 +130,10 @@ $('form').onsubmit=async e=>{
  status.textContent=$('#hits').childElementCount+' új jelölt a szűrés után.'
  }catch{status.textContent='A Commons keresése nem sikerült. Próbáld újra később.'}finally{b.disabled=false}
 }
+window.addEventListener('storage',e=>{
+ if(e.key===key||e.key===null){
+  saved=[]
+  try{const a=JSON.parse(localStorage.getItem(key));if(Array.isArray(a))saved=a.filter(x=>x&&/^https:\/\/commons\.wikimedia\.org\//.test(x.page))}catch{}
+  render()
+ }
+})

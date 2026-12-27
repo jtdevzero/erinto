@@ -37,6 +37,19 @@ with sync_playwright() as w:
                 click('#parts button',part)
                 assert p.locator('#desc h2').inner_text()
                 fits()
+        click('#solo')
+        assert p.locator('#solo').get_attribute('aria-pressed')=='true'
+        click('#resetView')
+        assert p.locator('#solo').get_attribute('aria-pressed')=='false'
+        click('#labnav button',4)
+        assert p.locator('#day option').count()==30
+        for day in range(30):
+            p.select_option('#day',str(day))
+            assert p.locator('#labview h2').inner_text()
+            fits()
+        click('#match')
+        assert p.locator('#set').input_value()=='19'
+        assert p.locator('#set option').count()==20
         before=p.evaluate("JSON.stringify(localStorage)")
         click('#labnav button',1)
         for who in range(2):
@@ -64,6 +77,26 @@ with sync_playwright() as w:
         p.set_viewport_size({"width":1280,"height":800})
         p.goto(url)
         p.goto(url+'beallitasok.html')
+        p.evaluate("localStorage.setItem('erinto.media.v1','[]')")
+        secret='szilva-felho-mero'
+        p.fill('#kulcs',secret)
+        p.click('#nyitas')
+        p.fill('#lap','Ezt nem mentjük nyílt szövegként.')
+        p.fill('#kulcs',secret)
+        p.fill('#megerosit',secret)
+        p.click('#zaras')
+        p.wait_for_selector('#lap',state='hidden')
+        assert 'Ezt nem mentjük' not in p.evaluate("JSON.stringify(localStorage)")
+        p.fill('#kulcs','rossz-jelszo-000')
+        p.click('#nyitas')
+        p.wait_for_function("document.querySelector('#allapot').textContent.startsWith('Nem sikerült')")
+        assert p.locator('#lap').is_hidden()
+        p.fill('#kulcs',secret)
+        p.click('#nyitas')
+        p.wait_for_selector('#lap')
+        assert p.input_value('#lap')=='Ezt nem mentjük nyílt szövegként.'
+        p.click('#eldob')
+        assert p.input_value('#lap')==''
         p.check('#diszkret')
         p.goto(url+'leckek/L01.html')
         assert not p.locator('.nyitany img').is_visible()
@@ -102,6 +135,8 @@ with sync_playwright() as w:
         q.click('#torles')
         p.wait_for_selector('#kapu',state='visible')
         assert p.evaluate("localStorage.getItem('erinto.v1')") is None
+        for key in ['erinto.media.v1','erinto.privat.v1']:
+            assert p.evaluate('k=>localStorage.getItem(k)',key) is None
         p.click('[data-kapu-igen]')
         print(engine.name, 'Törlés és állapot rendben',flush=True)
         for f in sorted(Path('.').rglob('*.html')):
@@ -133,7 +168,7 @@ with sync_playwright() as w:
                 p.reload()
                 assert field.is_checked()
             if f.as_posix()=='eszkozok/labor.html':
-                assert p.locator('#labnav button').count()==4
+                assert p.locator('#labnav button').count()==5
             elif f.parent.name=='eszkozok' and f.stem!='index':
                 assert p.locator('#eszkoz').inner_text().strip(),f
             for width in (320,390,768,1440):
