@@ -506,6 +506,7 @@ def lecke_oldal(l, p, elozo, kov, L, eszkozok, tippek, videok):
          f'<span class="cimke">{ikon(ik)} {nev} gyakorlat</span>'
          f'<button type="button" class="gomb masodlagos kicsi" id="konyvjelzo" aria-pressed="false">{ikon("jelzo")}<span>Könyvjelző</span></button></div>',
          f'<p class="osszefoglalo">{e(l["osszefoglalo"])}</p>',
+         '<details id="muvek"><summary>Leckegaléria · képek és mozgóképek</summary></details><script type="module" src="../assets/tarlat.mjs"></script>',
          '<nav class="leckeugras" aria-label="A lecke részei"><a href="#kp">Lényeg</a><a href="#melyites">Eset és kutatás</a><a href="#kviz">Kvíz</a><a href="#irodalom">Források</a></nav>',
          '<section class="kartya kulcspontok" aria-labelledby="kp"><h2 id="kp">Kulcspontok</h2><ol>'
          + "".join(f"<li>{e(k)}</li>" for k in l["kulcspontok"]) + "</ol></section>", '<div class="torzs">']
